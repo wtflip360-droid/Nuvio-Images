@@ -1,282 +1,343 @@
 {
   "target_visible_width": 2212,
-  "tallest_pretrim_height": 1120,
+  "target_canvas_height": 1382,
+  "side_padding": 40,
   "final_canvas": [
-    2252,
+    2292,
     1382
   ],
-  "side_padding": 20,
   "alpha_threshold": 0,
+  "overflow_policy": "fit inside 2212x1382 proportionally; center both axes if too tall",
   "logos": {
-    "Apple-TV.png": {
+    "Logos/Anime.png": {
       "pretrim": [
-        1960,
-        1120
+        600,
+        257
+      ],
+      "trim_box": [
+        43,
+        59,
+        556,
+        204
+      ],
+      "trimmed": [
+        513,
+        145
+      ],
+      "resized": [
+        2212,
+        625
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 378,
+      "bottom": 379,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "367e7a09dcecba019343990d258f712f5863fe6905f3490ed2dfa29e361ff27f"
+    },
+    "Logos/Apple TV+.png": {
+      "pretrim": [
+        2252,
+        1382
       ],
       "trim_box": [
         20,
-        84,
-        1940,
-        1036
+        142,
+        2232,
+        1239
       ],
       "trimmed": [
-        1920,
-        952
+        2212,
+        1097
       ],
       "resized": [
         2212,
         1097
       ],
+      "left": 40,
+      "right": 40,
       "top": 142,
       "bottom": 143,
+      "height_limited": false,
       "final": [
+        2292,
+        1382
+      ],
+      "sha256": "7ede1e3cf1dc104bef464a14a7a8832d1250c51c3c9dbf7c6e846becb099e3a8"
+    },
+    "Logos/Archive/Netflix Movies.png": {
+      "pretrim": [
         2252,
         1382
       ],
-      "sha256": "f95a0a34c1826c1bf5e8281e89b6cbe658cc4a476198c9fb31fe9edb09a3f963"
-    },
-    "Disney-Plus.png": {
-      "pretrim": [
-        1960,
-        1120
-      ],
       "trim_box": [
         20,
-        37,
-        1940,
-        1084
+        321,
+        2232,
+        1061
       ],
       "trimmed": [
-        1920,
-        1047
-      ],
-      "resized": [
         2212,
-        1206
-      ],
-      "top": 88,
-      "bottom": 88,
-      "final": [
-        2252,
-        1382
-      ],
-      "sha256": "687d8920493ba91de94a41b2f41ebee5102238f3b4f1e17dbd7fa86b8e4d1a11"
-    },
-    "HBO-Max.png": {
-      "pretrim": [
-        1960,
-        1120
-      ],
-      "trim_box": [
-        20,
-        407,
-        1940,
-        712
-      ],
-      "trimmed": [
-        1920,
-        305
-      ],
-      "resized": [
-        2212,
-        351
-      ],
-      "top": 515,
-      "bottom": 516,
-      "final": [
-        2252,
-        1382
-      ],
-      "sha256": "80217dd0466326100650b99653e78d7d848ecc1b6a34c3c89927a6a4b4c40114"
-    },
-    "Netflix Movies Red Logo.png": {
-      "pretrim": [
-        2212,
-        764
-      ],
-      "trim_box": [
-        20,
-        27,
-        2162,
-        744
-      ],
-      "trimmed": [
-        2142,
-        717
+        740
       ],
       "resized": [
         2212,
         740
       ],
+      "left": 40,
+      "right": 40,
       "top": 321,
       "bottom": 321,
+      "height_limited": false,
       "final": [
+        2292,
+        1382
+      ],
+      "sha256": "71891c117c3c77fc1bae91a2a02c3192a2b553b23758565ed1427584217f9f31"
+    },
+    "Logos/Archive/Netflix Series.png": {
+      "pretrim": [
         2252,
         1382
       ],
-      "sha256": "aed006d519e74d25dc2a790860821efc4b858e714e55c8ed8ddc8776a0641c85"
-    },
-    "Netflix.png": {
-      "pretrim": [
-        1960,
-        1120
-      ],
       "trim_box": [
         20,
-        302,
-        1940,
-        818
+        324,
+        2232,
+        1057
       ],
       "trimmed": [
-        1920,
-        516
-      ],
-      "resized": [
         2212,
-        594
-      ],
-      "top": 394,
-      "bottom": 394,
-      "final": [
-        2252,
-        1382
-      ],
-      "sha256": "8ebbf9e4a2fc72716d892726a2c9324adde6835908b8e019958ffdd222cd323c"
-    },
-    "Prime-Blue.png": {
-      "pretrim": [
-        440,
-        291
-      ],
-      "trim_box": [
-        20,
-        21,
-        420,
-        271
-      ],
-      "trimmed": [
-        400,
-        250
-      ],
-      "resized": [
-        2212,
-        1382
-      ],
-      "top": 0,
-      "bottom": 0,
-      "final": [
-        2252,
-        1382
-      ],
-      "sha256": "77587d6e3efd4b9517a67cf76fc66919ffe7fe5589312ed2e87cebb1a5cd7b71"
-    },
-    "Prime-Video-Landscape.png": {
-      "pretrim": [
-        1840,
-        859
-      ],
-      "trim_box": [
-        20,
-        21,
-        1820,
-        839
-      ],
-      "trimmed": [
-        1800,
-        818
-      ],
-      "resized": [
-        2212,
-        1005
-      ],
-      "top": 188,
-      "bottom": 189,
-      "final": [
-        2252,
-        1382
-      ],
-      "sha256": "e82345efb4d6d7dd838576d8329b018e8a52851e7f30dc61675b2894ecbd1860"
-    },
-    "Prime-Video.png": {
-      "pretrim": [
-        1704,
-        552
-      ],
-      "trim_box": [
-        20,
-        20,
-        1684,
-        532
-      ],
-      "trimmed": [
-        1664,
-        512
-      ],
-      "resized": [
-        2212,
-        681
-      ],
-      "top": 350,
-      "bottom": 351,
-      "final": [
-        2252,
-        1382
-      ],
-      "sha256": "0b00f7cb2894e81e9f8da676e147d4ebeb4690a74f651104cab579af0b21e2b8"
-    },
-    "Marvel.png": {
-      "pretrim": [
-        1139,
-        437
-      ],
-      "trim_box": [
-        20,
-        20,
-        1119,
-        417
-      ],
-      "trimmed": [
-        1099,
-        397
-      ],
-      "resized": [
-        2212,
-        799
-      ],
-      "top": 291,
-      "bottom": 292,
-      "final": [
-        2252,
-        1382
-      ],
-      "sha256": "2ecb3343a3eec5c1a24b597c4f9098b323e062b33fd78334b3ce439921303212"
-    },
-    "file_00000000460c81f4baf267bb6b4d8552.png": {
-      "pretrim": [
-        2212,
-        764
-      ],
-      "trim_box": [
-        20,
-        29,
-        2178,
-        744
-      ],
-      "trimmed": [
-        2158,
-        715
+        733
       ],
       "resized": [
         2212,
         733
       ],
+      "left": 40,
+      "right": 40,
       "top": 324,
       "bottom": 325,
+      "height_limited": false,
       "final": [
+        2292,
+        1382
+      ],
+      "sha256": "e6789e00067bd636b23db33636bf625d10e4b26ec283151b60502aaa3ab131e4"
+    },
+    "Logos/Archive/Prime Video Landscape.png": {
+      "pretrim": [
         2252,
         1382
       ],
-      "sha256": "5abb29e186ccf69f8ebcb5588da95b5237a4aa9bf0e9b0c64fe1557ad1e5dc9a"
+      "trim_box": [
+        20,
+        188,
+        2232,
+        1193
+      ],
+      "trimmed": [
+        2212,
+        1005
+      ],
+      "resized": [
+        2212,
+        1005
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 188,
+      "bottom": 189,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "78ca645b08a7df361c23c15c185a4feecc40e49d982b3e87399631c48f77a72b"
+    },
+    "Logos/Archive/Prime Video Original.png": {
+      "pretrim": [
+        2252,
+        1382
+      ],
+      "trim_box": [
+        20,
+        350,
+        2232,
+        1031
+      ],
+      "trimmed": [
+        2212,
+        681
+      ],
+      "resized": [
+        2212,
+        681
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 350,
+      "bottom": 351,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "af5e6b1805040c899feaa9ba93337098bf2581dcfa2c191ad165a72a18694938"
+    },
+    "Logos/Disney+.png": {
+      "pretrim": [
+        2252,
+        1382
+      ],
+      "trim_box": [
+        20,
+        88,
+        2232,
+        1294
+      ],
+      "trimmed": [
+        2212,
+        1206
+      ],
+      "resized": [
+        2212,
+        1206
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 88,
+      "bottom": 88,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "fcd61c34088b58504778f908f57b89fc78d26d75491405e3b8b279d0df153d95"
+    },
+    "Logos/HBO Max.png": {
+      "pretrim": [
+        2252,
+        1382
+      ],
+      "trim_box": [
+        20,
+        515,
+        2232,
+        866
+      ],
+      "trimmed": [
+        2212,
+        351
+      ],
+      "resized": [
+        2212,
+        351
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 515,
+      "bottom": 516,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "80946c774e42b24792383d29f95317740e81000cf8c744c4098e63c0ac662dc9"
+    },
+    "Logos/MCU.png": {
+      "pretrim": [
+        2252,
+        1382
+      ],
+      "trim_box": [
+        20,
+        291,
+        2232,
+        1090
+      ],
+      "trimmed": [
+        2212,
+        799
+      ],
+      "resized": [
+        2212,
+        799
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 291,
+      "bottom": 292,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "29be965e547999b2662c74ec4d5b32da5facded5419fdd6fdd4693260abe9a94"
+    },
+    "Logos/Netflix.png": {
+      "pretrim": [
+        2252,
+        1382
+      ],
+      "trim_box": [
+        20,
+        394,
+        2232,
+        988
+      ],
+      "trimmed": [
+        2212,
+        594
+      ],
+      "resized": [
+        2212,
+        594
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 394,
+      "bottom": 394,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "6a11d609237b530d01eb6873b2f611b4f7a1fd4395aaa3488c55bee17f3ea085"
+    },
+    "Logos/Prime Video.png": {
+      "pretrim": [
+        2252,
+        1382
+      ],
+      "trim_box": [
+        20,
+        0,
+        2232,
+        1382
+      ],
+      "trimmed": [
+        2212,
+        1382
+      ],
+      "resized": [
+        2212,
+        1382
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 0,
+      "bottom": 0,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "f6405e0f43b83048dc52ac13e8f8fadd3be84bf60b3829a06d1f5a3d2bd6de33"
     }
   }
 }
