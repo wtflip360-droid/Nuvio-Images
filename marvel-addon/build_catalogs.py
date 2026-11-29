@@ -49,24 +49,27 @@ def get(url):
     return soup
 
 def directory():
-    seen, result = set(), {}
-    url = MDB + "/franchises/"
-    while url:
-        if url in seen or len(seen) >= 35:
-            raise ValueError("Unexpected franchise directory pagination")
-        seen.add(url)
-        soup = get(url)
+    result = {}
+    root = MDB + "/franchises/"
+    first = get(root)
+    match = re.search(r"Page\s+1\s+of\s+(\d+)", first.get_text(" ",strip=True), re.I)
+    pages = int(match[1]) if match else 18
+    if not 1 <= pages <= 35:
+        raise ValueError("Unexpected franchise directory page count")
+    for page in range(1,pages+1):
+        soup = first if page == 1 else get(root+"?page="+str(page))
+        added = 0
         for a in soup.select('a[href*="/franchises/"]'):
             path = urlsplit(a.get("href", "")).path
             match = re.fullmatch(r"/franchises/([^/]+)/?", path)
             title = a.get_text(" ", strip=True)
             if match and title and not re.fullmatch(r"[\d.]+", title):
+                if match[1] not in result: added += 1
                 result[match[1]] = title
-        nxt = next((a for a in soup.select("a[href]") if a.get_text(" ", strip=True).lower() == "forward"), None)
-        url = urljoin(url, nxt["href"]) if nxt else None
+        if not added: raise ValueError(f"No new franchise entries on page {page}")
     if len(result) < 500 or not REQUIRED.issubset(result):
-        raise ValueError(f"Franchise directory incomplete: {len(result)} entries")
-    print("Franchise directory:", len(seen), "pages,", len(result), "entries")
+        raise ValueError(f"Franchise directory incomplete: {len(result)} entries; missing {REQUIRED-set(result)}")
+    print("Franchise directory:", pages, "pages,", len(result), "entries")
     chosen = {s: result[s] for s in result if s in RELATED}
     print("Selected franchises:", json.dumps(chosen, ensure_ascii=False))
     return chosen
