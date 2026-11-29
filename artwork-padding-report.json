@@ -5,10 +5,11 @@
       1080
     ],
     "padded": [
-      1940,
-      1100
+      1960,
+      1120
     ],
-    "sha256": "0850d8db2822772459f217990242544e56b135994fa018be10481e50ea123b2f"
+    "border": 20,
+    "sha256": "2c0698dc376188cff6083577f203c930a79d6bc40749a68ea8ecad127df8f7bd"
   },
   "Disney-Plus.png": {
     "original": [
@@ -16,10 +17,11 @@
       1080
     ],
     "padded": [
-      1940,
-      1100
+      1960,
+      1120
     ],
-    "sha256": "3f089b520eaff1570701ff8b87c9032f77f6d93e516be4c8df793b16cdd29255"
+    "border": 20,
+    "sha256": "0a204e4023b91a75267dd8e3fc08d60dc529db6e4bd02f0d42668a8e5a9fb258"
   },
   "HBO-Max.png": {
     "original": [
@@ -27,10 +29,11 @@
       1080
     ],
     "padded": [
-      1940,
-      1100
+      1960,
+      1120
     ],
-    "sha256": "cd65bb2a89f4ad937b13b7e0eb042d37648b0c7271707cdee5bf9efc41c17eb9"
+    "border": 20,
+    "sha256": "1966476c9a7e85c33bb4989917bcd4f9c3d3f1981cc92d102af1acbe826d4347"
   },
   "Netflix Movies Red Logo.png": {
     "original": [
@@ -38,10 +41,11 @@
       724
     ],
     "padded": [
-      2192,
-      744
+      2212,
+      764
     ],
-    "sha256": "4d036eb5c210927865eb6e9e993eb693305ebd15ce2739d9da6fc7de5b421cd2"
+    "border": 20,
+    "sha256": "b573f6405a09e3513ab5d8b6d492c0c7f352630829e2f46b3bc1148c159b20c9"
   },
   "Netflix.png": {
     "original": [
@@ -49,10 +53,11 @@
       1080
     ],
     "padded": [
-      1940,
-      1100
+      1960,
+      1120
     ],
-    "sha256": "35096b48289cc91eb21d4211f62d9153049ab37fbbb33434fadf1b415b79b96d"
+    "border": 20,
+    "sha256": "193e74c314a343dc148a4f69efc6e2122ae791a1177fb05217bb6791493ef0be"
   },
   "Prime-Blue.png": {
     "original": [
@@ -60,10 +65,11 @@
       251
     ],
     "padded": [
-      420,
-      271
+      440,
+      291
     ],
-    "sha256": "d8bb9bb499cdbbe00f28cf741c7ad64786f21ff29a63593a7a65be5e59681f37"
+    "border": 20,
+    "sha256": "ae0cd0c0dd780819da388ddf9e87e30164061aa73ab1eee744e107fee1a0e8b2"
   },
   "Prime-Video-Landscape.png": {
     "original": [
@@ -71,10 +77,11 @@
       819
     ],
     "padded": [
-      1820,
-      839
+      1840,
+      859
     ],
-    "sha256": "716166c89ce207db908175dd99d0aa3526c0d1f4a6ca6a4caf7e652cc4927c25"
+    "border": 20,
+    "sha256": "24a600546d737b8f340c0d3c1c33be715b8b21076110e0102e7ce9d2e448301e"
   },
   "Prime-Video.png": {
     "original": [
@@ -82,20 +89,34 @@
       512
     ],
     "padded": [
-      1684,
-      532
+      1704,
+      552
     ],
-    "sha256": "8de2445ffdffd7af820c54aeab3297dd5d64c5ddd6f70d4857b02760859a3e5e"
+    "border": 20,
+    "sha256": "25f695f054aa6c6a2307f81e64bab4f5cd1880fbea9be581d322140aa0fe5fd2"
   },
   "Marvel.png": {
     "original": [
-      1200,
-      541
+      1099,
+      397
     ],
     "padded": [
-      1220,
-      561
+      1139,
+      437
     ],
-    "sha256": "696f2c3c4336b17fb134267944b6e5be092d05920e08867674761109b3c3230c"
+    "border": 20,
+    "sha256": "1c0a8b10da12bfe2b269d90644249f636e495b970c1ffc4a5d3445d3bbe17a0a"
+  },
+  "file_00000000460c81f4baf267bb6b4d8552.png": {
+    "original": [
+      2172,
+      724
+    ],
+    "padded": [
+      2212,
+      764
+    ],
+    "border": 20,
+    "sha256": "7178284c3058ab3c83e682ac3341567df78013461f0c5b6608a67d0e3fe76345"
   }
 }

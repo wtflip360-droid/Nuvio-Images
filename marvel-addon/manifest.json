@@ -1,6 +1,6 @@
 {
   "id": "org.nuvio.personal.marvel.catalogs",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Marvel Collections",
   "description": "Public Marvel franchise and timeline catalogs; metadata only.",
   "resources": [
@@ -117,24 +117,6 @@
       "type": "movie",
       "id": "franchise-iron-man",
       "name": "Iron Man",
-      "extra": []
-    },
-    {
-      "type": "movie",
-      "id": "franchise-kick-ass",
-      "name": "Kick-Ass",
-      "extra": []
-    },
-    {
-      "type": "movie",
-      "id": "franchise-kingsman",
-      "name": "Kingsman",
-      "extra": []
-    },
-    {
-      "type": "movie",
-      "id": "franchise-men-in-black",
-      "name": "Men in Black",
       "extra": []
     },
     {
