@@ -30,7 +30,7 @@ jobs:
           for name in names:
               p = Path(name)
               old = report.get(name, {})
-              if old.get("border") == 20 and old.get("sha256") == digest(p):
+              if old.get("border") == 20 and old.get("sha256") == digest(p) and name != "Marvel.png":
                   continue
               with Image.open(p) as im: src = im.convert("RGBA")
               if old:
@@ -38,7 +38,15 @@ jobs:
                   prior = old.get("border",10)
                   assert src.size == tuple(old["padded"])
                   src = src.crop((prior,prior,src.width-prior,src.height-prior))
-              if name == "Marvel.png":
+              if name == "Marvel.png" and old.get("border") == 20:
+                  # Clear hidden RGB in fully transparent pixels, preserving alpha and letter edges.
+                  alpha = src.getchannel("A")
+                  histogram = alpha.histogram()
+                  assert histogram[0] > src.width*src.height*.15, "Wordmark must have transparent spaces"
+                  assert histogram[255] > src.width*src.height*.15, "Wordmark must have opaque lettering"
+                  print("MARVEL ALPHA", histogram[0], histogram[255], src.size)
+                  src = Image.alpha_composite(Image.new("RGBA",src.size,(0,0,0,0)),src)
+              elif name == "Marvel.png":
                   # Existing white letters on solid red. Extract the actual letter contours.
                   # Green channel separates the red rectangle from white letters, including anti-aliased edges.
                   r,g,b,a = src.split()
