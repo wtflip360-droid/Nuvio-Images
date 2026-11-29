@@ -1,0 +1,25 @@
+{
+  "metas": [
+    {
+      "id": "tt0371746",
+      "type": "movie",
+      "name": "Iron Man",
+      "poster": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1228705",
+      "type": "movie",
+      "name": "Iron Man 2",
+      "poster": "https://image.tmdb.org/t/p/w500/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1300854",
+      "type": "movie",
+      "name": "Iron Man 3",
+      "poster": "https://image.tmdb.org/t/p/w500/qhPtAc1TKbMPqNvcdXSOn9Bn7hZ.jpg",
+      "posterShape": "poster"
+    }
+  ]
+}

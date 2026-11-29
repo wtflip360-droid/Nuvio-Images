@@ -1,0 +1,235 @@
+{
+  "metas": [
+    {
+      "id": "tt23112594",
+      "type": "series",
+      "name": "VisionQuest",
+      "poster": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt21066182",
+      "type": "series",
+      "name": "Wonder Man",
+      "poster": "https://image.tmdb.org/t/p/w500/6yy9nQlFt2l6UVWzrfhszFCaZ5C.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt16027014",
+      "type": "series",
+      "name": "Marvel Zombies",
+      "poster": "https://image.tmdb.org/t/p/w500/mwKj9ERGFXsWot0nXgQ5yMQf9I7.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13968252",
+      "type": "series",
+      "name": "Eyes of Wakanda",
+      "poster": "https://image.tmdb.org/t/p/w500/yuOfb1MgnaGPa4guzV0n1IFYVGN.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13623126",
+      "type": "series",
+      "name": "Ironheart",
+      "poster": "https://image.tmdb.org/t/p/w500/dOh6MJpdlQhYpLBhzhNQeYGKTZ5.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt18923754",
+      "type": "series",
+      "name": "Daredevil: Born Again",
+      "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt16027074",
+      "type": "series",
+      "name": "Your Friendly Neighborhood Spider-Man",
+      "poster": "https://image.tmdb.org/t/p/w500/kjcsNeqF52YUQ2rUBGLMHwLkxvR.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt15571732",
+      "type": "series",
+      "name": "Agatha All Along",
+      "poster": "https://image.tmdb.org/t/p/w500/mGsxKwXUjojitRv2E9qMTbxbBRd.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt16026746",
+      "type": "series",
+      "name": "X-Men '97",
+      "poster": "https://image.tmdb.org/t/p/w500/2HKBc5UiFw8JrruHq8S1Y7TnlW0.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13966962",
+      "type": "series",
+      "name": "Echo",
+      "poster": "https://image.tmdb.org/t/p/w500/vFyJH630cF68LohVYjQW49074Sy.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13157618",
+      "type": "series",
+      "name": "Secret Invasion",
+      "poster": "https://image.tmdb.org/t/p/w500/3rINdUPSy9AklJg74jWHOyUXuZd.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt10857160",
+      "type": "series",
+      "name": "She-Hulk: Attorney at Law",
+      "poster": "https://image.tmdb.org/t/p/w500/5xz2orV8f0usyrfGNshcoXHmiaV.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13623148",
+      "type": "series",
+      "name": "I Am Groot",
+      "poster": "https://image.tmdb.org/t/p/w500/lYwFSsP4KsoRhOLhJvBFp3GEGEm.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt10857164",
+      "type": "series",
+      "name": "Ms. Marvel",
+      "poster": "https://image.tmdb.org/t/p/w500/3HWWh92kZbD7odwJX7nKmXNZsYo.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt10234724",
+      "type": "series",
+      "name": "Moon Knight",
+      "poster": "https://image.tmdb.org/t/p/w500/9K3lbMf8TKvL9xGEbzi7TggWCNQ.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt10160804",
+      "type": "series",
+      "name": "Hawkeye",
+      "poster": "https://image.tmdb.org/t/p/w500/ct5pNE5dDHryHLDnxyZPYcqO1sz.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt10168312",
+      "type": "series",
+      "name": "What If...?",
+      "poster": "https://image.tmdb.org/t/p/w500/lztz5XBMG1x6Y5ubz7CxfPFsAcW.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9140554",
+      "type": "series",
+      "name": "Loki",
+      "poster": "https://image.tmdb.org/t/p/w500/kEl2t3OhXc3Zb9FBh1AuYzRTgZp.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9208876",
+      "type": "series",
+      "name": "The Falcon and the Winter Soldier",
+      "poster": "https://image.tmdb.org/t/p/w500/6kbAMLteGO8yyewYau6bJ683sw7.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9140560",
+      "type": "series",
+      "name": "WandaVision",
+      "poster": "https://image.tmdb.org/t/p/w500/glKDfE6btIRcVB5zrjspRIs4r52.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt10266874",
+      "type": "series",
+      "name": "Helstrom",
+      "poster": "https://image.tmdb.org/t/p/w500/5QmcKsepYpO9XYsWNLwsiULoaAu.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5614844",
+      "type": "series",
+      "name": "Marvel's Cloak & Dagger",
+      "poster": "https://image.tmdb.org/t/p/w500/pYnRJuBPEqZO1o4fcxBTgmKNHfy.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1236246",
+      "type": "series",
+      "name": "Marvel's Runaways",
+      "poster": "https://image.tmdb.org/t/p/w500/hnHEhbzh0F7kN3Ah1lzRjtQuW16.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5675620",
+      "type": "series",
+      "name": "Marvel's The Punisher",
+      "poster": "https://image.tmdb.org/t/p/w500/tM6xqRKXoloH9UchaJEyyRE9O1w.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4154858",
+      "type": "series",
+      "name": "Marvel's Inhumans",
+      "poster": "https://image.tmdb.org/t/p/w500/zKfGip55oJ9tdzhyd9ayGyFFhuo.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4230076",
+      "type": "series",
+      "name": "Marvel's The Defenders",
+      "poster": "https://image.tmdb.org/t/p/w500/49XzINhH4LFsgz7cx6TOPcHUJUL.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3322310",
+      "type": "series",
+      "name": "Marvel's Iron Fist",
+      "poster": "https://image.tmdb.org/t/p/w500/4l6KD9HhtD6nCDEfg10Lp6C6zah.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6313900",
+      "type": "series",
+      "name": "Marvel's Agents of S.H.I.E.L.D.: Slingshot",
+      "poster": "https://image.tmdb.org/t/p/w500/bwJej7WdmGRMCMyuDlotwAqVX7S.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3322314",
+      "type": "series",
+      "name": "Marvel's Luke Cage",
+      "poster": "https://image.tmdb.org/t/p/w500/yzM1hMB3PUJqbISX0f421b3xOjB.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2357547",
+      "type": "series",
+      "name": "Marvel's Jessica Jones",
+      "poster": "https://image.tmdb.org/t/p/w500/oxnWofiE9fHOgUfs9NJa6nG6NTR.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3322312",
+      "type": "series",
+      "name": "Marvel's Daredevil",
+      "poster": "https://image.tmdb.org/t/p/w500/QWbPaDxiB6LW2LjASknzYBvjMj.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3475734",
+      "type": "series",
+      "name": "Marvel's Agent Carter",
+      "poster": "https://image.tmdb.org/t/p/w500/7kqIsjjDMZA5GRMH5VCdQYZJqc6.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2364582",
+      "type": "series",
+      "name": "Marvel's Agents of S.H.I.E.L.D.",
+      "poster": "https://image.tmdb.org/t/p/w500/cXiETfFK1BTLest5fhTLfDLRdL6.jpg",
+      "posterShape": "poster"
+    }
+  ]
+}

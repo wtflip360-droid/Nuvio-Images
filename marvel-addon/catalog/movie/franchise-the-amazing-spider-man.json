@@ -1,0 +1,18 @@
+{
+  "metas": [
+    {
+      "id": "tt0948470",
+      "type": "movie",
+      "name": "The Amazing Spider-Man",
+      "poster": "https://image.tmdb.org/t/p/w500/3zbb5XD0hEA8IpAcUmv1J9Rej3B.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1872181",
+      "type": "movie",
+      "name": "The Amazing Spider-Man 2",
+      "poster": "https://image.tmdb.org/t/p/w500/bU7nTmvmy0h3VUP01v1T2imgH6N.jpg",
+      "posterShape": "poster"
+    }
+  ]
+}

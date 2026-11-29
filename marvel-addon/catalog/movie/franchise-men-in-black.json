@@ -1,0 +1,25 @@
+{
+  "metas": [
+    {
+      "id": "tt0119654",
+      "type": "movie",
+      "name": "Men in Black",
+      "poster": "https://image.tmdb.org/t/p/w500/uLOmOF5IzWoyrgIF5MfUnh5pa1X.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0120912",
+      "type": "movie",
+      "name": "Men in Black II",
+      "poster": "https://image.tmdb.org/t/p/w500/enA22EPyzc2WQ1VVyY7zxresQQr.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1409024",
+      "type": "movie",
+      "name": "Men in Black 3",
+      "poster": "https://image.tmdb.org/t/p/w500/90DdoEStzeObs96fsYf4GG544iN.jpg",
+      "posterShape": "poster"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "metas": [
+    {
+      "id": "tt1211837",
+      "type": "movie",
+      "name": "Doctor Strange",
+      "poster": "https://image.tmdb.org/t/p/w500/uGBVj3bEbCoZbDjjl9wTxcygko1.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9419884",
+      "type": "movie",
+      "name": "Doctor Strange in the Multiverse of Madness",
+      "poster": "https://image.tmdb.org/t/p/w500/ddJcSKbcp4rKZTmuyWaMhuwcfMz.jpg",
+      "posterShape": "poster"
+    }
+  ]
+}

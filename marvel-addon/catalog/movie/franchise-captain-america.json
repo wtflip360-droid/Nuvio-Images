@@ -1,0 +1,32 @@
+{
+  "metas": [
+    {
+      "id": "tt0458339",
+      "type": "movie",
+      "name": "Captain America: The First Avenger",
+      "poster": "https://image.tmdb.org/t/p/w500/vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1843866",
+      "type": "movie",
+      "name": "Captain America: The Winter Soldier",
+      "poster": "https://image.tmdb.org/t/p/w500/tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3498820",
+      "type": "movie",
+      "name": "Captain America: Civil War",
+      "poster": "https://image.tmdb.org/t/p/w500/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt14513804",
+      "type": "movie",
+      "name": "Captain America: Brave New World",
+      "poster": "https://image.tmdb.org/t/p/w500/pzIddUEMWhWzfvLI3TwxUG2wGoi.jpg",
+      "posterShape": "poster"
+    }
+  ]
+}

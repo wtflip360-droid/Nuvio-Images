@@ -1,0 +1,18 @@
+{
+  "metas": [
+    {
+      "id": "tt1250777",
+      "type": "movie",
+      "name": "Kick-Ass",
+      "poster": "https://image.tmdb.org/t/p/w500/iHMbrTHJwocsNvo5murCBw0CwTo.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1650554",
+      "type": "movie",
+      "name": "Kick-Ass 2",
+      "poster": "https://image.tmdb.org/t/p/w500/1go2A3gdQjaMuHWquybgoJlQRcX.jpg",
+      "posterShape": "poster"
+    }
+  ]
+}

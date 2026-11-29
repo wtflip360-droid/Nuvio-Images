@@ -1,0 +1,25 @@
+{
+  "metas": [
+    {
+      "id": "tt0145487",
+      "type": "movie",
+      "name": "Spider-Man",
+      "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0316654",
+      "type": "movie",
+      "name": "Spider-Man 2",
+      "poster": "https://image.tmdb.org/t/p/w500/aGuvNAaaZuWXYQQ6N2v7DeuP6mB.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0413300",
+      "type": "movie",
+      "name": "Spider-Man 3",
+      "poster": "https://image.tmdb.org/t/p/w500/qFmwhVUoUSXjkKRmca5yGDEXBIj.jpg",
+      "posterShape": "poster"
+    }
+  ]
+}

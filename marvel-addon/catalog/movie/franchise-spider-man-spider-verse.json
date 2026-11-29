@@ -1,0 +1,25 @@
+{
+  "metas": [
+    {
+      "id": "tt4633694",
+      "type": "movie",
+      "name": "Spider-Man: Into the Spider-Verse",
+      "poster": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9362722",
+      "type": "movie",
+      "name": "Spider-Man: Across the Spider-Verse",
+      "poster": "https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt16360004",
+      "type": "movie",
+      "name": "Spider-Man: Beyond the Spider-Verse",
+      "poster": "https://image.tmdb.org/t/p/w500/9KAe39xqyZnv9J4W3DRGdQqX82h.jpg",
+      "posterShape": "poster"
+    }
+  ]
+}

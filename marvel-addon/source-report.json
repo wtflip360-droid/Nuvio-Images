@@ -1,0 +1,211 @@
+{
+  "source": "https://letterboxd.com/dbray/list/marvel-cinematic-universe-mcu-in-timeline/",
+  "timelineMovieCount": 59,
+  "excludedSeries": [
+    "Eyes of Wakanda (2025)",
+    "Marvel's The Defenders (2017)",
+    "Loki (2021)",
+    "Marvel Zombies (2025)",
+    "WandaVision (2021)",
+    "The Falcon and the Winter Soldier (2021)",
+    "Hawkeye (2021)",
+    "Moon Knight (2022)",
+    "Echo (2024)",
+    "She-Hulk: Attorney at Law (2022)",
+    "Ms. Marvel (2022)",
+    "Ironheart (2025)",
+    "Secret Invasion (2023)",
+    "Agatha All Along (2024)",
+    "Wonder Man (2026)",
+    "VisionQuest (2026)"
+  ],
+  "unresolved": [],
+  "catalogs": [
+    {
+      "id": "mcu-timeline",
+      "type": "movie",
+      "name": "Marvel Cinematic Universe",
+      "count": 59
+    },
+    {
+      "id": "mcu-timeline-reversed",
+      "type": "movie",
+      "name": "Marvel Cinematic Universe - Reversed",
+      "count": 59
+    },
+    {
+      "id": "mcu-movies",
+      "type": "movie",
+      "name": "MCU Movies",
+      "count": 38
+    },
+    {
+      "id": "mcu-shows",
+      "type": "series",
+      "name": "MCU Shows",
+      "count": 33
+    },
+    {
+      "id": "x-men-universe",
+      "type": "movie",
+      "name": "X-Men Universe",
+      "count": 14
+    },
+    {
+      "id": "spider-man-all-films",
+      "type": "movie",
+      "name": "Spiderman Universe",
+      "count": 9
+    },
+    {
+      "id": "franchise-ant-man",
+      "type": "movie",
+      "name": "Ant-Man",
+      "count": 3
+    },
+    {
+      "id": "franchise-the-avengers",
+      "type": "movie",
+      "name": "Avengers",
+      "count": 6
+    },
+    {
+      "id": "franchise-black-panther",
+      "type": "movie",
+      "name": "Black Panther",
+      "count": 3
+    },
+    {
+      "id": "franchise-blade",
+      "type": "movie",
+      "name": "Blade",
+      "count": 3
+    },
+    {
+      "id": "franchise-captain-america",
+      "type": "movie",
+      "name": "Captain America",
+      "count": 4
+    },
+    {
+      "id": "franchise-captain-marvel",
+      "type": "movie",
+      "name": "Captain Marvel",
+      "count": 2
+    },
+    {
+      "id": "franchise-deadpool",
+      "type": "movie",
+      "name": "Deadpool",
+      "count": 3
+    },
+    {
+      "id": "franchise-doctor-strange",
+      "type": "movie",
+      "name": "Doctor Strange",
+      "count": 2
+    },
+    {
+      "id": "franchise-fantastic-four",
+      "type": "movie",
+      "name": "Fantastic Four",
+      "count": 2
+    },
+    {
+      "id": "franchise-ghost-rider",
+      "type": "movie",
+      "name": "Ghost Rider",
+      "count": 2
+    },
+    {
+      "id": "franchise-guardians-of-the-galaxy",
+      "type": "movie",
+      "name": "Guardians of The Galaxy",
+      "count": 3
+    },
+    {
+      "id": "franchise-iron-man",
+      "type": "movie",
+      "name": "Iron Man",
+      "count": 3
+    },
+    {
+      "id": "franchise-kick-ass",
+      "type": "movie",
+      "name": "Kick-Ass",
+      "count": 2
+    },
+    {
+      "id": "franchise-kingsman",
+      "type": "movie",
+      "name": "Kingsman",
+      "count": 3
+    },
+    {
+      "id": "franchise-men-in-black",
+      "type": "movie",
+      "name": "Men in Black",
+      "count": 3
+    },
+    {
+      "id": "franchise-sonys-spider-man-universe",
+      "type": "movie",
+      "name": "Sony's Spider-Man Universe",
+      "count": 6
+    },
+    {
+      "id": "franchise-spider-man-mcu",
+      "type": "movie",
+      "name": "Spider-Man (MCU)",
+      "count": 4
+    },
+    {
+      "id": "franchise-spider-man",
+      "type": "movie",
+      "name": "Spider-Man (Raimi)",
+      "count": 3
+    },
+    {
+      "id": "franchise-spider-man-spider-verse",
+      "type": "movie",
+      "name": "Spider-Man: Spider-Verse",
+      "count": 3
+    },
+    {
+      "id": "franchise-the-amazing-spider-man",
+      "type": "movie",
+      "name": "The Amazing Spider-Man",
+      "count": 2
+    },
+    {
+      "id": "franchise-the-punisher",
+      "type": "movie",
+      "name": "The Punisher",
+      "count": 2
+    },
+    {
+      "id": "franchise-thor",
+      "type": "movie",
+      "name": "Thor",
+      "count": 4
+    },
+    {
+      "id": "franchise-venom",
+      "type": "movie",
+      "name": "Venom",
+      "count": 3
+    },
+    {
+      "id": "franchise-the-wolverine",
+      "type": "movie",
+      "name": "Wolverine",
+      "count": 3
+    },
+    {
+      "id": "franchise-x-men",
+      "type": "movie",
+      "name": "X-Men",
+      "count": 7
+    }
+  ]
+}

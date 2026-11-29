@@ -1,0 +1,25 @@
+{
+  "metas": [
+    {
+      "id": "tt1825683",
+      "type": "movie",
+      "name": "Black Panther",
+      "poster": "https://image.tmdb.org/t/p/w500/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9114286",
+      "type": "movie",
+      "name": "Black Panther: Wakanda Forever",
+      "poster": "https://image.tmdb.org/t/p/w500/sv1xJUazXeYqALzczSZ3O6nkH75.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt37884905",
+      "type": "movie",
+      "name": "Black Panther 3",
+      "poster": "https://image.tmdb.org/t/p/w500/zJc9fYZxgq4yzI0Oru2e1Cf3a3V.jpg",
+      "posterShape": "poster"
+    }
+  ]
+}

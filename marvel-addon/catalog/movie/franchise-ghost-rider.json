@@ -1,0 +1,18 @@
+{
+  "metas": [
+    {
+      "id": "tt0259324",
+      "type": "movie",
+      "name": "Ghost Rider",
+      "poster": "https://image.tmdb.org/t/p/w500/4quwR1VwZouD0YF9AaD72kQAjxH.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1071875",
+      "type": "movie",
+      "name": "Ghost Rider: Spirit of Vengeance",
+      "poster": "https://image.tmdb.org/t/p/w500/xEoBT6lYfQNpSpTm8gJMTrQytiw.jpg",
+      "posterShape": "poster"
+    }
+  ]
+}

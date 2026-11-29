@@ -1,0 +1,201 @@
+{
+  "id": "org.nuvio.personal.marvel.catalogs",
+  "version": "1.0.0",
+  "name": "Marvel Collections",
+  "description": "Public Marvel franchise and timeline catalogs; metadata only.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "mcu-timeline",
+      "name": "Marvel Cinematic Universe",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "mcu-timeline-reversed",
+      "name": "Marvel Cinematic Universe - Reversed",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "mcu-movies",
+      "name": "MCU Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "mcu-shows",
+      "name": "MCU Shows",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "x-men-universe",
+      "name": "X-Men Universe",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "spider-man-all-films",
+      "name": "Spiderman Universe",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-ant-man",
+      "name": "Ant-Man",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-the-avengers",
+      "name": "Avengers",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-black-panther",
+      "name": "Black Panther",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-blade",
+      "name": "Blade",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-captain-america",
+      "name": "Captain America",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-captain-marvel",
+      "name": "Captain Marvel",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-deadpool",
+      "name": "Deadpool",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-doctor-strange",
+      "name": "Doctor Strange",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-fantastic-four",
+      "name": "Fantastic Four",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-ghost-rider",
+      "name": "Ghost Rider",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-guardians-of-the-galaxy",
+      "name": "Guardians of The Galaxy",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-iron-man",
+      "name": "Iron Man",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-kick-ass",
+      "name": "Kick-Ass",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-kingsman",
+      "name": "Kingsman",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-men-in-black",
+      "name": "Men in Black",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-sonys-spider-man-universe",
+      "name": "Sony's Spider-Man Universe",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-spider-man-mcu",
+      "name": "Spider-Man (MCU)",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-spider-man",
+      "name": "Spider-Man (Raimi)",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-spider-man-spider-verse",
+      "name": "Spider-Man: Spider-Verse",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-the-amazing-spider-man",
+      "name": "The Amazing Spider-Man",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-the-punisher",
+      "name": "The Punisher",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-thor",
+      "name": "Thor",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-venom",
+      "name": "Venom",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-the-wolverine",
+      "name": "Wolverine",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "franchise-x-men",
+      "name": "X-Men",
+      "extra": []
+    }
+  ]
+}

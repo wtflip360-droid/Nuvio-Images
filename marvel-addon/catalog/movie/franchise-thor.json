@@ -1,0 +1,32 @@
+{
+  "metas": [
+    {
+      "id": "tt0800369",
+      "type": "movie",
+      "name": "Thor",
+      "poster": "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1981115",
+      "type": "movie",
+      "name": "Thor: The Dark World",
+      "poster": "https://image.tmdb.org/t/p/w500/wp6OxE4poJ4G7c0U2ZIXasTSMR7.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3501632",
+      "type": "movie",
+      "name": "Thor: Ragnarok",
+      "poster": "https://image.tmdb.org/t/p/w500/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt10648342",
+      "type": "movie",
+      "name": "Thor: Love and Thunder",
+      "poster": "https://image.tmdb.org/t/p/w500/pIkRyD18kl4FhoCNQuWxWu5cBLM.jpg",
+      "posterShape": "poster"
+    }
+  ]
+}

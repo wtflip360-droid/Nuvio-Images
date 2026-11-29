@@ -1,0 +1,18 @@
+{
+  "metas": [
+    {
+      "id": "tt0120667",
+      "type": "movie",
+      "name": "Fantastic Four",
+      "poster": "https://image.tmdb.org/t/p/w500/4YMcYEFS8sFuW3soP1HVmgR3cSm.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0486576",
+      "type": "movie",
+      "name": "Fantastic Four: Rise of the Silver Surfer",
+      "poster": "https://image.tmdb.org/t/p/w500/9wRfzTcMyyzkQxVDqBHv8RwuZOv.jpg",
+      "posterShape": "poster"
+    }
+  ]
+}

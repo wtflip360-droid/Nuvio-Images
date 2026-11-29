@@ -1,0 +1,25 @@
+{
+  "metas": [
+    {
+      "id": "tt2015381",
+      "type": "movie",
+      "name": "Guardians of the Galaxy",
+      "poster": "https://image.tmdb.org/t/p/w500/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3896198",
+      "type": "movie",
+      "name": "Guardians of the Galaxy Vol. 2",
+      "poster": "https://image.tmdb.org/t/p/w500/y4MBh0EjBlMuOzv9axM4qJlmhzz.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6791350",
+      "type": "movie",
+      "name": "Guardians of the Galaxy Vol. 3",
+      "poster": "https://image.tmdb.org/t/p/w500/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
+      "posterShape": "poster"
+    }
+  ]
+}

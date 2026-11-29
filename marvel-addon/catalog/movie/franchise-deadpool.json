@@ -1,0 +1,25 @@
+{
+  "metas": [
+    {
+      "id": "tt1431045",
+      "type": "movie",
+      "name": "Deadpool",
+      "poster": "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5463162",
+      "type": "movie",
+      "name": "Deadpool 2",
+      "poster": "https://image.tmdb.org/t/p/w500/gyfPKfFYcVW54MoqhYlwwDDIfJR.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6263850",
+      "type": "movie",
+      "name": "Deadpool & Wolverine",
+      "poster": "https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
+      "posterShape": "poster"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "metas": [
+    {
+      "id": "tt4154664",
+      "type": "movie",
+      "name": "Captain Marvel",
+      "poster": "https://image.tmdb.org/t/p/w500/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt10676048",
+      "type": "movie",
+      "name": "The Marvels",
+      "poster": "https://image.tmdb.org/t/p/w500/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg",
+      "posterShape": "poster"
+    }
+  ]
+}
