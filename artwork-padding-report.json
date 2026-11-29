@@ -1,0 +1,101 @@
+{
+  "Apple-TV.png": {
+    "original": [
+      1920,
+      1080
+    ],
+    "padded": [
+      1940,
+      1100
+    ],
+    "sha256": "0850d8db2822772459f217990242544e56b135994fa018be10481e50ea123b2f"
+  },
+  "Disney-Plus.png": {
+    "original": [
+      1920,
+      1080
+    ],
+    "padded": [
+      1940,
+      1100
+    ],
+    "sha256": "3f089b520eaff1570701ff8b87c9032f77f6d93e516be4c8df793b16cdd29255"
+  },
+  "HBO-Max.png": {
+    "original": [
+      1920,
+      1080
+    ],
+    "padded": [
+      1940,
+      1100
+    ],
+    "sha256": "cd65bb2a89f4ad937b13b7e0eb042d37648b0c7271707cdee5bf9efc41c17eb9"
+  },
+  "Netflix Movies Red Logo.png": {
+    "original": [
+      2172,
+      724
+    ],
+    "padded": [
+      2192,
+      744
+    ],
+    "sha256": "4d036eb5c210927865eb6e9e993eb693305ebd15ce2739d9da6fc7de5b421cd2"
+  },
+  "Netflix.png": {
+    "original": [
+      1920,
+      1080
+    ],
+    "padded": [
+      1940,
+      1100
+    ],
+    "sha256": "35096b48289cc91eb21d4211f62d9153049ab37fbbb33434fadf1b415b79b96d"
+  },
+  "Prime-Blue.png": {
+    "original": [
+      400,
+      251
+    ],
+    "padded": [
+      420,
+      271
+    ],
+    "sha256": "d8bb9bb499cdbbe00f28cf741c7ad64786f21ff29a63593a7a65be5e59681f37"
+  },
+  "Prime-Video-Landscape.png": {
+    "original": [
+      1800,
+      819
+    ],
+    "padded": [
+      1820,
+      839
+    ],
+    "sha256": "716166c89ce207db908175dd99d0aa3526c0d1f4a6ca6a4caf7e652cc4927c25"
+  },
+  "Prime-Video.png": {
+    "original": [
+      1664,
+      512
+    ],
+    "padded": [
+      1684,
+      532
+    ],
+    "sha256": "8de2445ffdffd7af820c54aeab3297dd5d64c5ddd6f70d4857b02760859a3e5e"
+  },
+  "Marvel.png": {
+    "original": [
+      1200,
+      541
+    ],
+    "padded": [
+      1220,
+      561
+    ],
+    "sha256": "696f2c3c4336b17fb134267944b6e5be092d05920e08867674761109b3c3230c"
+  }
+}
