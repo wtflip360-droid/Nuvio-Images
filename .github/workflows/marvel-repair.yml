@@ -1,0 +1,132 @@
+name: Correct artwork and verify every Marvel catalog
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/marvel-repair.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: marvel-repair
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python -m pip install Pillow==11.3.0 requests==2.32.5
+      - name: Correct logo transparency and exact padding
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image, ImageChops
+          import json, hashlib
+          reportpath = Path("artwork-padding-report.json")
+          report = json.loads(reportpath.read_text())
+          names = list(report)
+          names.append("file_00000000460c81f4baf267bb6b4d8552.png")
+          def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+          for name in names:
+              p = Path(name)
+              old = report.get(name, {})
+              if old.get("border") == 20 and old.get("sha256") == digest(p):
+                  continue
+              with Image.open(p) as im: src = im.convert("RGBA")
+              if old:
+                  assert old["sha256"] == digest(p), f"Unexpected file change {name}"
+                  prior = old.get("border",10)
+                  assert src.size == tuple(old["padded"])
+                  src = src.crop((prior,prior,src.width-prior,src.height-prior))
+              if name == "Marvel.png":
+                  # Existing white letters on solid red. Extract the actual letter contours.
+                  # Green channel separates the red rectangle from white letters, including anti-aliased edges.
+                  r,g,b,a = src.split()
+                  bg = src.getpixel((1,1))
+                  fg = src.getpixel((100,100))
+                  low = bg[1]
+                  high = g.getextrema()[1]
+                  assert high-low > 150, "Cannot isolate wordmark"
+                  mask = g.point(lambda x: round(255*max(0,min(1,(x-low)/(high-low)))))
+                  mask = ImageChops.multiply(mask,a)
+                  box = mask.getbbox()
+                  assert box and box[2]-box[0] > src.width*.7
+                  # Red letters rather than red rectangular background.
+                  letters = Image.new("RGBA",src.size,(237,29,36,255))
+                  letters.putalpha(mask)
+                  src = letters.crop(box)
+              out = Image.new("RGBA",(src.width+40,src.height+40),(0,0,0,0))
+              out.paste(src,(20,20))
+              assert out.crop((20,20,20+src.width,20+src.height)).tobytes()==src.tobytes()
+              alpha = out.getchannel("A")
+              w,h = out.size
+              for box in [(0,0,w,20),(0,h-20,w,h),(0,0,20,h),(w-20,0,w,h)]:
+                  assert alpha.crop(box).getbbox() is None
+              out.save(p)
+              report[name] = {"original":list(src.size),"padded":list(out.size),"border":20,"sha256":digest(p)}
+              print(name,src.size,"->",out.size,"20px transparent border")
+          reportpath.write_text(json.dumps(report,indent=2)+"\n")
+          PY
+      - name: Remove unwanted franchises and validate all catalog contents
+        run: |
+          python - <<'PY'
+          import json, re
+          from pathlib import Path
+          root=Path("marvel-addon")
+          removed={"franchise-kick-ass","franchise-kingsman","franchise-men-in-black"}
+          def read(path): return json.loads(path.read_text())
+          def write(path,obj): path.write_text(json.dumps(obj,indent=2,ensure_ascii=False)+"\n")
+          manifest=read(root/"manifest.json")
+          report=read(root/"source-report.json")
+          manifest["catalogs"]=[c for c in manifest["catalogs"] if c["id"] not in removed]
+          manifest["version"]="1.0.1"
+          report["catalogs"]=[c for c in report["catalogs"] if c["id"] not in removed]
+          for ident in removed: (root/"catalog/movie"/(ident+".json")).unlink(missing_ok=True)
+          assert len(manifest["catalogs"])==len(report["catalogs"])==28
+          for c in manifest["catalogs"]:
+              data=read(root/"catalog"/c["type"]/(c["id"]+".json"))["metas"]
+              assert data and len({m["id"] for m in data})==len(data)
+              for m in data:
+                  assert re.fullmatch(r"tt\d+",m["id"]) and m["type"]==c["type"] and m["name"].strip() and m["poster"].startswith("https://"), (c,m)
+              assert len(data)==next(x["count"] for x in report["catalogs"] if x["id"]==c["id"])
+              print(c["name"],len(data),"valid items")
+          forward=read(root/"catalog/movie/mcu-timeline.json")["metas"]
+          reverse=read(root/"catalog/movie/mcu-timeline-reversed.json")["metas"]
+          assert forward[::-1]==reverse
+          write(root/"manifest.json",manifest)
+          write(root/"source-report.json",report)
+          PY
+      - name: Publish corrected files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- '*.png' artwork-padding-report.json marvel-addon/manifest.json marvel-addon/source-report.json marvel-addon/catalog
+          if ! git diff --cached --quiet; then git commit -m "Use 20px transparent logo padding, isolate Marvel wordmark, remove three catalogs"; git push; fi
+      - name: Test all public HTTP catalog endpoints concurrently
+        run: |
+          python - <<'PY'
+          import json, requests, time
+          from pathlib import Path
+          from concurrent.futures import ThreadPoolExecutor
+          manifest=json.loads(Path("marvel-addon/manifest.json").read_text())
+          import subprocess
+          sha=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
+          urls={"raw":"https://raw.githubusercontent.com/wtflip360-droid/Nuvio-Images/main/marvel-addon","cdn":"https://cdn.jsdelivr.net/gh/wtflip360-droid/Nuvio-Images@"+sha+"/marvel-addon"}
+          def fetch(base,c):
+              path=f"catalog/{c['type']}/{c['id']}.json"
+              try:
+                  r=requests.get(base+"/"+path,timeout=20)
+                  if r.status_code!=200: return c["id"],r.status_code,0
+                  data=r.json()["metas"]
+                  return c["id"],r.status_code,len(data)
+              except Exception as e: return c["id"],type(e).__name__,0
+          expected={c["id"]:len(json.loads((Path("marvel-addon/catalog")/c["type"]/(c["id"]+".json")).read_text())["metas"]) for c in manifest["catalogs"]}
+          for label,base in urls.items():
+              with ThreadPoolExecutor(max_workers=28) as pool: result=list(pool.map(lambda c:fetch(base,c),manifest["catalogs"]))
+              bad=[r for r in result if r[1]!=200 or r[2]!=expected[r[0]]]
+              print("HTTP CHECK",label,len(result)-len(bad),"/",len(result),"passed; errors",bad)
+              if bad:
+                  time.sleep(5)
+                  with ThreadPoolExecutor(max_workers=5) as pool: retry=list(pool.map(lambda c:fetch(base,c),[c for c in manifest["catalogs"] if c["id"] in {r[0] for r in bad}]))
+                  print("HTTP RETRY",label,retry)
+          PY

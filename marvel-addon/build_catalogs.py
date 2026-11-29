@@ -26,7 +26,7 @@ RELATED = {
     "the-punisher", "punisher", "venom", "the-wolverine", "wolverine", "x-men",
     "spider-man", "spider-man-mcu", "the-amazing-spider-man", "spider-man-spider-verse",
     "sony-spider-man-universe", "sonys-spider-man-universe", "sony-s-spider-man-universe",
-    "kick-ass", "kingsman", "men-in-black", "big-hero-6",
+    "big-hero-6",
     "howard-the-duck", "morbius", "madame-web", "kraven-the-hunter",
 }
 REQUIRED = {"the-avengers", "fantastic-four", "iron-man", "ghost-rider", "guardians-of-the-galaxy", "x-men", "deadpool", "spider-man"}
@@ -216,7 +216,7 @@ def main():
         "spider-man-all-films": catalogs.pop("spider-man-all-films"),
         **dict(sorted(catalogs.items(),key=lambda x:x[1][0].casefold()))
     }
-    manifest = {"id":"org.nuvio.personal.marvel.catalogs","version":"1.0.0",
+    manifest = {"id":"org.nuvio.personal.marvel.catalogs","version":"1.0.1",
                 "name":"Marvel Collections","description":"Public Marvel franchise and timeline catalogs; metadata only.",
                 "resources":["catalog"],"types":["movie","series"],"catalogs":[]}
     report = {"source":TIMELINE,"timelineMovieCount":len(movies),"excludedSeries":tv,"unresolved":skipped,"catalogs":[]}

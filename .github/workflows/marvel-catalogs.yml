@@ -1,8 +1,5 @@
 name: Refresh Marvel public catalogs
 on:
-  push:
-    branches: [main]
-    paths: ['marvel-addon/build_catalogs.py', '.github/workflows/marvel-catalogs.yml']
   schedule:
     - cron: '17 5 * * *'
   workflow_dispatch:
