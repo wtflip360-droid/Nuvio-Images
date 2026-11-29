@@ -1,0 +1,36 @@
+name: Inspect public Marvel list formats
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/marvel-list-inspect.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - run: python -m pip install beautifulsoup4==4.13.4 requests==2.32.5
+      - run: |
+          python - <<'PY'
+          import requests, re
+          from bs4 import BeautifulSoup
+          urls=["https://mdblist.com/franchises/","https://mdblist.com/franchises/marvel-cinematic-universe/","https://mdblist.com/lists/lt3dave/marvel-cinematic-universe-mcu-shows-in-order?sort=usort&sortorder=asc&q_current_page=0","https://letterboxd.com/dbray/list/marvel-cinematic-universe-mcu-in-timeline/"]
+          for url in urls:
+              try:
+                  r=requests.get(url,timeout=25,headers={"User-Agent":"Mozilla/5.0 (compatible; personal catalogue reader)"})
+                  soup=BeautifulSoup(r.text,"html.parser")
+                  print("URL",url,"STATUS",r.status_code,"BYTES",len(r.content))
+                  if "/franchises/" in url and url.endswith("/franchises/"):
+                      print("FRANCHISES", [(a.get("href"),a.get_text(" ",strip=True)[:100]) for a in soup.select('a[href*="/franchises/"]')][:50])
+                      print("PAGING",[(a.get("href"),a.get_text(" ",strip=True)) for a in soup.select('a[href*="page"]')][-10:])
+                  else:
+                      for a in soup.select('a[href*="imdb.com/title/"]')[:1]:
+                          print("IMDB_PARENT",str(a.parent.parent.parent)[:4000])
+                      print("IMDB_COUNT",len(soup.select('a[href*="imdb.com/title/"]')))
+                      for a in soup.select('[data-film-id], [data-item-slug], [data-tmdb-id]')[:2]: print("FILM",str(a)[:2500])
+                      print("FILM_LINKS",[(a.get("href"),a.get_text(" ",strip=True)[:80]) for a in soup.select('a[href*="/film/"]')[:8]])
+                      print("NEXT",[(a.get("href"),a.get_text(" ",strip=True)) for a in soup.select('a.next, a[rel="next"],a[href*="/page/"]')[:8]])
+              except Exception as e: print(type(e).__name__,str(e)[:200])
+          PY
