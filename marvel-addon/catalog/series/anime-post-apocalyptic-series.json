@@ -1,0 +1,1711 @@
+{
+  "metas": [
+    {
+      "id": "tt2560140",
+      "type": "series",
+      "name": "Attack on Titan",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2560140.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.8",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Military",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0388629",
+      "type": "series",
+      "name": "ONE PIECE",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0388629.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.8",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt9679542",
+      "type": "series",
+      "name": "Dr. STONE",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9679542.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.3",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Military",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt7865090",
+      "type": "series",
+      "name": "DARLING in the FRANXX",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7865090.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.2",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Psychological",
+        "Romance",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Military",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt0112159",
+      "type": "series",
+      "name": "Neon Genesis Evangelion",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0112159.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1995",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt9307686",
+      "type": "series",
+      "name": "Fire Force",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9307686.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.7",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi",
+        "Supernatural",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt0948103",
+      "type": "series",
+      "name": "Gurren Lagann",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0948103.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Mecha",
+        "Romance",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Space",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt6660498",
+      "type": "series",
+      "name": "Devilman Crybaby",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6660498.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror",
+        "Psychological",
+        "Supernatural",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt13718450",
+      "type": "series",
+      "name": "86 EIGHTY-SIX",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13718450.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.3",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Sci-Fi",
+        "Military",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt13293588",
+      "type": "series",
+      "name": "Mushoku Tensei: Jobless Reincarnation",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13293588.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.4",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Ecchi",
+        "Fantasy",
+        "Isekai",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt4584326",
+      "type": "series",
+      "name": "Seraph of the End: Vampire Reign",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4584326.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Supernatural",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt5626028",
+      "type": "series",
+      "name": "My Hero Academia",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5626028.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Superhero",
+        "School",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt32612521",
+      "type": "series",
+      "name": "Gachiakuta",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32612521.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt25811262",
+      "type": "series",
+      "name": "Zom 100: Bucket List of the Dead",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt25811262.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Horror",
+        "Supernatural",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt2122656",
+      "type": "series",
+      "name": "Guilty Crown",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2122656.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Psychological",
+        "Romance",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt2902582",
+      "type": "series",
+      "name": "Danganronpa: The Animation",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2902582.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "6.9",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller",
+        "Detective",
+        "School",
+        "Post-Apocalyptic",
+        "Action"
+      ]
+    },
+    {
+      "id": "tt4379632",
+      "type": "series",
+      "name": "Blood Blockade Battlefront",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4379632.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.5",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Supernatural",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt5514358",
+      "type": "series",
+      "name": "Steins;Gate 0",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5514358.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.4",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt22817632",
+      "type": "series",
+      "name": "Tengoku Daimakyo",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt22817632.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.0",
+      "genres": [
+        "Adventure",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller",
+        "Post-Apocalyptic",
+        "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt14115938",
+      "type": "series",
+      "name": "The Eminence in Shadow",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14115938.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "School",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt5556656",
+      "type": "series",
+      "name": "Kabaneri of the Iron Fortress",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5556656.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.2",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Supernatural",
+        "Post-Apocalyptic",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt3257166",
+      "type": "series",
+      "name": "Black Bullet",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3257166.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "6.7",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt11147852",
+      "type": "series",
+      "name": "Dorohedoro",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11147852.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt2309320",
+      "type": "series",
+      "name": "From the New World",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2309320.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.9",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Supernatural",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt1480925",
+      "type": "series",
+      "name": "Bakemonogatari",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1480925.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "8.4",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "Supernatural",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0251439",
+      "type": "series",
+      "name": "Trigun",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0251439.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1998",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt14935960",
+      "type": "series",
+      "name": "takt op.Destiny",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14935960.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Music",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt7790776",
+      "type": "series",
+      "name": "Land of the Lustrous",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7790776.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0791205",
+      "type": "series",
+      "name": "Ergo Proxy",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0791205.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "7.7",
+      "genres": [
+        "Adventure",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Cyberpunk",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt12598008",
+      "type": "series",
+      "name": "So I'm a Spider, So What?",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12598008.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Mystery",
+        "Isekai",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt11418324",
+      "type": "series",
+      "name": "Plunderer",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11418324.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "6.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Ecchi",
+        "Fantasy",
+        "Romance",
+        "Post-Apocalyptic",
+        "Military",
+        "School"
+      ]
+    },
+    {
+      "id": "tt7474942",
+      "type": "series",
+      "name": "Girls' Last Tour",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7474942.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.1",
+      "genres": [
+        "Adventure",
+        "Sci-Fi",
+        "Slice of Life",
+        "Post-Apocalyptic",
+        "Iyashikei",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt21927720",
+      "type": "series",
+      "name": "Undead Unluck",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21927720.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi",
+        "Supernatural",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt5105452",
+      "type": "series",
+      "name": "SCHOOL-LIVE!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5105452.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.3",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Slice of Life",
+        "Supernatural",
+        "School",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt18311412",
+      "type": "series",
+      "name": "NieR:Automata Ver1.1a",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt18311412.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt6819736",
+      "type": "series",
+      "name": "WorldEnd: What are you doing at the end of the world? Are you busy? Will you save us?",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6819736.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.4",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Romance",
+        "Slice of Life",
+        "Supernatural",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt5240222",
+      "type": "series",
+      "name": "God Eater",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5240222.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt15723722",
+      "type": "series",
+      "name": "I'm Quitting Heroing",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15723722.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt14476244",
+      "type": "series",
+      "name": "The Faraway Paladin",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14476244.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Isekai",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt10483250",
+      "type": "series",
+      "name": "ASTRA LOST IN SPACE",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10483250.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.8",
+      "genres": [
+        "Adventure",
+        "Mystery",
+        "Sci-Fi",
+        "Space",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt3544556",
+      "type": "series",
+      "name": "ALDNOAH.ZERO",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3544556.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action",
+        "Mecha",
+        "Sci-Fi",
+        "Military",
+        "Post-Apocalyptic",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt8107988",
+      "type": "series",
+      "name": "Carole & Tuesday",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8107988.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.6",
+      "genres": [
+        "Drama",
+        "Music",
+        "Sci-Fi",
+        "Cyberpunk",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt12443322",
+      "type": "series",
+      "name": "DECA-DENCE",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12443322.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.1",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt16360006",
+      "type": "series",
+      "name": "Bubble",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt16360006.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "6.8",
+      "genres": [
+        "Romance",
+        "Sci-Fi",
+        "Sports",
+        "Supernatural",
+        "Post-Apocalyptic",
+        "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt0409630",
+      "type": "series",
+      "name": "Texhnolyze",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0409630.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Cyberpunk",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt14187728",
+      "type": "series",
+      "name": "Sabikui Bisco",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14187728.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Post-Apocalyptic",
+        "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt7897050",
+      "type": "series",
+      "name": "Record of Grancrest War",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7897050.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Romance",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt13943462",
+      "type": "series",
+      "name": "The Dungeon of Black Company",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13943462.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "6.9",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt2632044",
+      "type": "series",
+      "name": "Gargantia on the Verdurous Planet",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2632044.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mecha",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Isekai",
+        "Military",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt1440068",
+      "type": "series",
+      "name": "Tokyo Magnitude 8.0",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1440068.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "7.7",
+      "genres": [
+        "Drama",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt40548519",
+      "type": "series",
+      "name": "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt40548519.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi",
+        "Military",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt7940468",
+      "type": "series",
+      "name": "Fate/EXTRA Last Encore",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7940468.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "6.0",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Psychological",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0367439",
+      "type": "series",
+      "name": "Wolf's Rain",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0367439.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt31146105",
+      "type": "series",
+      "name": "THE NEW GATE",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31146105.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt31844529",
+      "type": "series",
+      "name": "Why Does Nobody Remember Me in This World?",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31844529.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt2250092",
+      "type": "series",
+      "name": "Humanity Has Declined",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2250092.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt12031040",
+      "type": "series",
+      "name": "Japan Sinks: 2020",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12031040.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "6.3",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt1209386",
+      "type": "series",
+      "name": "Kaiba",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1209386.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "7.9",
+      "genres": [
+        "Adventure",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "Sci-Fi",
+        "Space",
+        "Cyberpunk",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt3981902",
+      "type": "series",
+      "name": "Yuki Yuna is a Hero",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3981902.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Psychological",
+        "Slice of Life",
+        "Post-Apocalyptic",
+        "School",
+        "Superhero",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt3398976",
+      "type": "series",
+      "name": "Knights of Sidonia",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3398976.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Mecha",
+        "Sci-Fi",
+        "Space",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt13067534",
+      "type": "series",
+      "name": "Otherside Picnic",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13067534.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "6.4",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Sci-Fi",
+        "Supernatural",
+        "Isekai",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt1568632",
+      "type": "series",
+      "name": "Sound of the Sky",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1568632.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "7.4",
+      "genres": [
+        "Music",
+        "Sci-Fi",
+        "Slice of Life",
+        "Post-Apocalyptic",
+        "Military",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt2904550",
+      "type": "series",
+      "name": "Sunday Without God",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2904550.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "6.9",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt9348718",
+      "type": "series",
+      "name": "7SEEDS",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9348718.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "6.7",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0318898",
+      "type": "series",
+      "name": "Now and Then, Here and There",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0318898.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "7.5",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Military",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt0235119",
+      "type": "series",
+      "name": "Casshern Sins",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0235119.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "7.3",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt43613803",
+      "type": "series",
+      "name": "Fool Night",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43613803.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller",
+        "Post-Apocalyptic",
+        "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt32420174",
+      "type": "series",
+      "name": "DEAD DEAD DEMONS DEDEDEDE DESTRUCTION",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32420174.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sci-Fi",
+        "Slice of Life",
+        "Post-Apocalyptic",
+        "Military",
+        "School"
+      ]
+    },
+    {
+      "id": "tt7120888",
+      "type": "series",
+      "name": "Clockwork Planet",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7120888.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "5.9",
+      "genres": [
+        "Drama",
+        "Ecchi",
+        "Fantasy",
+        "Romance",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt31975747",
+      "type": "series",
+      "name": "Train to the End of the World",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31975747.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Sci-Fi",
+        "Supernatural",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt37532634",
+      "type": "series",
+      "name": "Dusk Beyond the End of the World",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37532634.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.4",
+      "genres": [
+        "Action",
+        "Drama",
+        "Romance",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt35636155",
+      "type": "series",
+      "name": "Apocalypse Hotel",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt35636155.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9",
+      "genres": [
+        "Comedy",
+        "Sci-Fi",
+        "Slice of Life",
+        "Post-Apocalyptic",
+        "Iyashikei",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt2904426",
+      "type": "series",
+      "name": "Fate/kaleid liner Prisma☆Illya",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2904426.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.2",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Mahou Shoujo",
+        "School",
+        "Isekai",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt1394286",
+      "type": "series",
+      "name": "Chrome Shelled Regios",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1394286.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt0978215",
+      "type": "series",
+      "name": "Utawarerumono",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0978215.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "7.2",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0390733",
+      "type": "series",
+      "name": "Last Exile",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0390733.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt13580730",
+      "type": "series",
+      "name": "SAKUGAN",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13580730.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "6.3",
+      "genres": [
+        "Adventure",
+        "Mecha",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt8116380",
+      "type": "series",
+      "name": "A.I.C.O. -Incarnation-",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8116380.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "6.3",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Military",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt10011314",
+      "type": "series",
+      "name": "Vampire in the Garden",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10011314.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Music",
+        "Sci-Fi",
+        "Military",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt3104246",
+      "type": "series",
+      "name": "Arpeggio of Blue Steel",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3104246.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt30326044",
+      "type": "series",
+      "name": "ATRI -My Dear Moments-",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt30326044.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt2127216",
+      "type": "series",
+      "name": "UN-GO",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2127216.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "7.0",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Supernatural",
+        "Detective",
+        "Military",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0091211",
+      "type": "series",
+      "name": "Fist of the North Star 2",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0091211.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1987",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Drama",
+        "Post-Apocalyptic",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt17736234",
+      "type": "series",
+      "name": "BASTARD!! -Heavy Metal, Dark Fantasy-",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt17736234.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "6.7",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0791163",
+      "type": "series",
+      "name": "Trinity Blood",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0791163.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror",
+        "Sci-Fi",
+        "Supernatural",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt6026166",
+      "type": "series",
+      "name": "Planetarian",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6026166.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.4",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0440988",
+      "type": "series",
+      "name": "Desert Punk",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0440988.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Ecchi",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt2698484",
+      "type": "series",
+      "name": "Devil Survivor 2: The Animation",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2698484.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "6.3",
+      "genres": [
+        "Action",
+        "Supernatural",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt0364863",
+      "type": "series",
+      "name": "RahXephon",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0364863.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "7.1",
+      "genres": [
+        "Drama",
+        "Mecha",
+        "Music",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt37901124",
+      "type": "series",
+      "name": "ROLL OVER AND DIE: I Will Fight for an Ordinary Life with My Love and Cursed Sword!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37901124.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt3105492",
+      "type": "series",
+      "name": "Coppelion",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3105492.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "6.0",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt6562940",
+      "type": "series",
+      "name": "Kemono Friends",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6562940.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.2",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Post-Apocalyptic",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt5683292",
+      "type": "series",
+      "name": "Rewrite",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5683292.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "6.8",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Romance",
+        "Slice of Life",
+        "Supernatural",
+        "School",
+        "Action",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt1481093",
+      "type": "series",
+      "name": "Needless",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1481093.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Ecchi",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0872308",
+      "type": "series",
+      "name": "Noein: To Your Other Self",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0872308.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "7.2",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Slice of Life",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt10487750",
+      "type": "series",
+      "name": "Listeners",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10487750.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "4.9",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mecha",
+        "Music",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt24240038",
+      "type": "series",
+      "name": "Synduality Noir",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt24240038.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Mecha",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt0189318",
+      "type": "series",
+      "name": "Turn A Gundam",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0189318.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Mecha",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt12350092",
+      "type": "series",
+      "name": "GIBIATE",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12350092.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "3.2",
+      "genres": [
+        "Action",
+        "Horror",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt17221100",
+      "type": "series",
+      "name": "Kaina of the Great Snow Sea",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt17221100.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.4",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    }
+  ]
+}

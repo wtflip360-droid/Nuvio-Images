@@ -1,0 +1,236 @@
+{
+  "metas": [
+    {
+      "id": "tt2374144",
+      "type": "movie",
+      "name": "Gintama: The Final Chapter - Be Forever Yorozuya",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2374144.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.5",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt0169858",
+      "type": "movie",
+      "name": "Neon Genesis Evangelion: The End of Evangelion",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0169858.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Psychological",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt1422651",
+      "type": "movie",
+      "name": "Gurren Lagann The Movie: The Lights in the Sky are Stars",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1422651.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Romance",
+        "Sci-Fi",
+        "Space",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt2458948",
+      "type": "movie",
+      "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2458948.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Psychological",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt35658228",
+      "type": "movie",
+      "name": "Zombie Land Saga: Yumeginga Paradise",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt35658228.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.2",
+      "genres": [
+        "Comedy",
+        "Music",
+        "Supernatural",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt27187061",
+      "type": "movie",
+      "name": "Precure All Stars F",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt27187061.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Mystery",
+        "Supernatural",
+        "Isekai",
+        "Space",
+        "Post-Apocalyptic",
+        "Superhero"
+      ]
+    },
+    {
+      "id": "tt0087544",
+      "type": "movie",
+      "name": "Nausicaä of the Valley of the Wind",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0087544.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1984",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt0860906",
+      "type": "movie",
+      "name": "Evangelion: 2.0 You Can (Not) Advance",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0860906.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Psychological",
+        "Sci-Fi",
+        "Military",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0094625",
+      "type": "movie",
+      "name": "Akira",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0094625.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Horror",
+        "Psychological",
+        "Sci-Fi",
+        "Supernatural",
+        "Cyberpunk",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt7941892",
+      "type": "movie",
+      "name": "Attack on Titan: The Roar of Awakening",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7941892.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Military",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt1288461",
+      "type": "movie",
+      "name": "Gurren Lagann The Movie: Childhood's End",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1288461.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Mecha",
+        "Romance",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0216651",
+      "type": "movie",
+      "name": "Vampire Hunter D: Bloodlust",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0216651.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Romance",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt5914996",
+      "type": "movie",
+      "name": "No Game, No Life Zero",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5914996.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Post-Apocalyptic"
+      ]
+    }
+  ]
+}

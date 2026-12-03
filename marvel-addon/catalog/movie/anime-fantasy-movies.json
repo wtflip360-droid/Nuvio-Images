@@ -1,0 +1,771 @@
+{
+  "metas": [
+    {
+      "id": "tt0245429",
+      "type": "movie",
+      "name": "Spirited Away",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0245429.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "8.6",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Supernatural",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt8652818",
+      "type": "movie",
+      "name": "Violet Evergarden: the Movie",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8652818.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.5",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Slice of Life",
+        "Historical",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt32820897",
+      "type": "movie",
+      "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32820897.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tt0347149",
+      "type": "movie",
+      "name": "Howl‘s Moving Castle",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0347149.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.4",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ]
+    },
+    {
+      "id": "tt0119698",
+      "type": "movie",
+      "name": "Princess Mononoke",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0119698.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt5575408",
+      "type": "movie",
+      "name": "MUSHI-SHI Special: Bell Droplets",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5575408.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.4",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Slice of Life",
+        "Supernatural",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt11032374",
+      "type": "movie",
+      "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11032374.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.3",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tt10068916",
+      "type": "movie",
+      "name": "Made in Abyss: Dawn of the Deep Soul",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10068916.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt2140203",
+      "type": "movie",
+      "name": "Wolf Children",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2140203.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.2",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Slice of Life",
+        "School"
+      ]
+    },
+    {
+      "id": "tt14523706",
+      "type": "movie",
+      "name": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14523706.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Mystery",
+        "Psychological",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt9081300",
+      "type": "movie",
+      "name": "Natsume's Book of Friends the Movie: Ephemeral Bond",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9081300.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt36592985",
+      "type": "movie",
+      "name": "Miss Kobayashi's Dragon Maid: A lonely dragon wants to be loved",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt36592985.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Slice of Life",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt27187061",
+      "type": "movie",
+      "name": "Precure All Stars F",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt27187061.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Mystery",
+        "Supernatural",
+        "Isekai",
+        "Space",
+        "Post-Apocalyptic",
+        "Superhero"
+      ]
+    },
+    {
+      "id": "tt0096283",
+      "type": "movie",
+      "name": "My Neighbor Totoro",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0096283.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "8.1",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt10477558",
+      "type": "movie",
+      "name": "Violet Evergarden: Eternity and the Auto Memory Doll",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10477558.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Slice of Life",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt9239552",
+      "type": "movie",
+      "name": "KONOSUBA -God's blessing on this wonderful world!- Legend of Crimson",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9239552.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Supernatural",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt0291350",
+      "type": "movie",
+      "name": "Millennium Actress",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0291350.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt0097814",
+      "type": "movie",
+      "name": "Kiki's Delivery Service",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0097814.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1989",
+      "imdbRating": "8.0",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt0087544",
+      "type": "movie",
+      "name": "Nausicaä of the Valley of the Wind",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0087544.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1984",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt2576852",
+      "type": "movie",
+      "name": "The Tale of The Princess Kaguya",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2576852.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt7961060",
+      "type": "movie",
+      "name": "Dragon Ball Super: Broly",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7961060.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt5476944",
+      "type": "movie",
+      "name": "Black Butler: Book of the Atlantic",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5476944.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Mystery",
+        "Supernatural",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt14292584",
+      "type": "movie",
+      "name": "ARIA The BENEDIZIONE",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14292584.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
+      "genres": [
+        "Fantasy",
+        "Sci-Fi",
+        "Slice of Life",
+        "Iyashikei",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt0092067",
+      "type": "movie",
+      "name": "Castle in the Sky",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0092067.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1986",
+      "imdbRating": "8.0",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt7941892",
+      "type": "movie",
+      "name": "Attack on Titan: The Roar of Awakening",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7941892.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Military",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt9507276",
+      "type": "movie",
+      "name": "Saga of Tanya the Evil - the Movie -",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9507276.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.9",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Military",
+        "Historical",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt0301083",
+      "type": "movie",
+      "name": "Cardcaptor Sakura the Movie 2: The Sealed Card",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0301083.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "7.9",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Romance"
+      ]
+    },
+    {
+      "id": "tt2205948",
+      "type": "movie",
+      "name": "Puella Magi Madoka Magica the Movie Part 1: Beginnings",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2205948.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.9",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Psychological",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt13210990",
+      "type": "movie",
+      "name": "Natsume Yuujinchou: Ishi Okoshi to Ayashiki Raihousha",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13210990.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.9",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt13620226",
+      "type": "movie",
+      "name": "Star☆Twinkle Precure",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13620226.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.9",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Sci-Fi",
+        "Space",
+        "School",
+        "Superhero"
+      ]
+    },
+    {
+      "id": "tt7339826",
+      "type": "movie",
+      "name": "Maquia: When the Promised Flower Blooms",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7339826.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Psychological"
+      ]
+    },
+    {
+      "id": "tt16428256",
+      "type": "movie",
+      "name": "Suzume",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt16428256.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Mystery",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tt9430698",
+      "type": "movie",
+      "name": "One Piece: Stampede",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9430698.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt9507234",
+      "type": "movie",
+      "name": "Digimon Adventure: Last Evolution Kizuna",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9507234.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0876563",
+      "type": "movie",
+      "name": "Ponyo",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0876563.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "7.8",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt4272866",
+      "type": "movie",
+      "name": "The Boy and the Beast",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4272866.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Supernatural",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt2061702",
+      "type": "movie",
+      "name": "Into the Forest of Fireflies' Light",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2061702.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Supernatural",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt0216651",
+      "type": "movie",
+      "name": "Vampire Hunter D: Bloodlust",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0216651.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Romance",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0851578",
+      "type": "movie",
+      "name": "Paprika",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0851578.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "7.8",
+      "genres": [
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller",
+        "Detective",
+        "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt13749654",
+      "type": "movie",
+      "name": "ARIA The CREPUSCOLO",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13749654.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8",
+      "genres": [
+        "Fantasy",
+        "Sci-Fi",
+        "Slice of Life",
+        "Iyashikei",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt31970593",
+      "type": "movie",
+      "name": "Witch on the Holy Night",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31970593.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "School"
+      ]
+    },
+    {
+      "id": "tt22868844",
+      "type": "movie",
+      "name": "Black Clover: Sword of the Wizard King",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt22868844.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0243558",
+      "type": "movie",
+      "name": "Revolutionary Girl Utena: The Adolescence of Utena",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0243558.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "7.7",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "School"
+      ]
+    },
+    {
+      "id": "tt32574149",
+      "type": "movie",
+      "name": "Mononoke The Movie: The Phantom in the Rain",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32574149.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt5914996",
+      "type": "movie",
+      "name": "No Game, No Life Zero",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5914996.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt13424422",
+      "type": "movie",
+      "name": "Sword Art Online the Movie -Progressive- Aria of a Starless Night",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13424422.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Romance",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt1018764",
+      "type": "movie",
+      "name": "One Piece: Baron Omatsuri and the Secret Island",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1018764.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "7.6",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "metas": [
+    {
+      "id": "tt10766468",
+      "type": "movie",
+      "name": "Gintama: THE VERY FINAL",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10766468.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.9",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt37931873",
+      "type": "movie",
+      "name": "Gintama the Movie 2026: Yoshiwara in Flames",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37931873.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.7",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt2374144",
+      "type": "movie",
+      "name": "Gintama: The Final Chapter - Be Forever Yorozuya",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2374144.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.5",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt8652818",
+      "type": "movie",
+      "name": "Violet Evergarden: the Movie",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8652818.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.5",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Slice of Life",
+        "Historical",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt0119698",
+      "type": "movie",
+      "name": "Princess Mononoke",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0119698.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt5575408",
+      "type": "movie",
+      "name": "MUSHI-SHI Special: Bell Droplets",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5575408.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.4",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Slice of Life",
+        "Supernatural",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt0095327",
+      "type": "movie",
+      "name": "Grave of the Fireflies",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0095327.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "8.4",
+      "genres": [
+        "Drama",
+        "Historical",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt0988818",
+      "type": "movie",
+      "name": "Gintama Season 2",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0988818.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt0259534",
+      "type": "movie",
+      "name": "Ramayana: The Legend of Prince Rama",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0259534.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1993",
+      "imdbRating": "8.4",
+      "genres": [
+        "Adventure",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt10477558",
+      "type": "movie",
+      "name": "Violet Evergarden: Eternity and the Auto Memory Doll",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10477558.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Slice of Life",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt0291350",
+      "type": "movie",
+      "name": "Millennium Actress",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0291350.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt2576852",
+      "type": "movie",
+      "name": "The Tale of The Princess Kaguya",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2576852.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt4769824",
+      "type": "movie",
+      "name": "In This Corner of the World",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4769824.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Slice of Life",
+        "Historical",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt5476944",
+      "type": "movie",
+      "name": "Black Butler: Book of the Atlantic",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5476944.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Mystery",
+        "Supernatural",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt9507276",
+      "type": "movie",
+      "name": "Saga of Tanya the Evil - the Movie -",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9507276.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.9",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Military",
+        "Historical",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt2013293",
+      "type": "movie",
+      "name": "The Wind Rises",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2013293.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.9",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt1121794",
+      "type": "movie",
+      "name": "Sword of the Stranger",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1121794.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt0104652",
+      "type": "movie",
+      "name": "Porco Rosso",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0104652.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1992",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Historical",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt32574149",
+      "type": "movie",
+      "name": "Mononoke The Movie: The Phantom in the Rain",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32574149.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt10540510",
+      "type": "movie",
+      "name": "Inu-Oh",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10540510.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5",
+      "genres": [
+        "Adventure",
+        "Music",
+        "Supernatural",
+        "Historical"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,652 @@
+{
+  "metas": [
+    {
+      "id": "tt10766468",
+      "type": "movie",
+      "name": "Gintama: THE VERY FINAL",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10766468.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.9",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt37931873",
+      "type": "movie",
+      "name": "Gintama the Movie 2026: Yoshiwara in Flames",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37931873.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.7",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt2374144",
+      "type": "movie",
+      "name": "Gintama: The Final Chapter - Be Forever Yorozuya",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2374144.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.5",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt0169858",
+      "type": "movie",
+      "name": "Neon Genesis Evangelion: The End of Evangelion",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0169858.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Psychological",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt1422651",
+      "type": "movie",
+      "name": "Gurren Lagann The Movie: The Lights in the Sky are Stars",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1422651.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Romance",
+        "Sci-Fi",
+        "Space",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0988818",
+      "type": "movie",
+      "name": "Gintama Season 2",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0988818.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt1572781",
+      "type": "movie",
+      "name": "The Disappearance of Haruhi Suzumiya",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1572781.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.3",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt2458948",
+      "type": "movie",
+      "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2458948.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Psychological",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt10068916",
+      "type": "movie",
+      "name": "Made in Abyss: Dawn of the Deep Soul",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10068916.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt1636780",
+      "type": "movie",
+      "name": "Gintama - The Movie",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1636780.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt1015980",
+      "type": "movie",
+      "name": "The Ideon: Be Invoked",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1015980.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1982",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama",
+        "Mecha",
+        "Sci-Fi",
+        "Military",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt0275277",
+      "type": "movie",
+      "name": "Cowboy Bebop: The Movie - Knockin' on Heaven's Door",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0275277.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Space",
+        "Cyberpunk",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt2967286",
+      "type": "movie",
+      "name": "Steins;Gate The Movie – Load Region of Déjà Vu",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2967286.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt0087544",
+      "type": "movie",
+      "name": "Nausicaä of the Valley of the Wind",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0087544.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1984",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt0860906",
+      "type": "movie",
+      "name": "Evangelion: 2.0 You Can (Not) Advance",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0860906.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Psychological",
+        "Sci-Fi",
+        "Military",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt7961060",
+      "type": "movie",
+      "name": "Dragon Ball Super: Broly",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7961060.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt16418362",
+      "type": "movie",
+      "name": "Gridman Universe",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt16418362.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Mecha",
+        "Romance",
+        "Sci-Fi",
+        "School"
+      ]
+    },
+    {
+      "id": "tt14292584",
+      "type": "movie",
+      "name": "ARIA The BENEDIZIONE",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14292584.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
+      "genres": [
+        "Fantasy",
+        "Sci-Fi",
+        "Slice of Life",
+        "Iyashikei",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt0092067",
+      "type": "movie",
+      "name": "Castle in the Sky",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0092067.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1986",
+      "imdbRating": "8.0",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt0113568",
+      "type": "movie",
+      "name": "Ghost in the Shell",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0113568.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1995",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Psychological",
+        "Sci-Fi",
+        "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt3833714",
+      "type": "movie",
+      "name": "Magical Girl Lyrical Nanoha: The Movie 2nd A's",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3833714.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mahou Shoujo",
+        "Sci-Fi",
+        "Space",
+        "School"
+      ]
+    },
+    {
+      "id": "tt0094625",
+      "type": "movie",
+      "name": "Akira",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0094625.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Horror",
+        "Psychological",
+        "Sci-Fi",
+        "Supernatural",
+        "Cyberpunk",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt13620226",
+      "type": "movie",
+      "name": "Star☆Twinkle Precure",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13620226.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.9",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Sci-Fi",
+        "Space",
+        "School",
+        "Superhero"
+      ]
+    },
+    {
+      "id": "tt38491451",
+      "type": "movie",
+      "name": "Tatsuki Fujimoto 17-26",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38491451.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Sci-Fi",
+        "Slice of Life",
+        "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt0124770",
+      "type": "movie",
+      "name": "Mobile Police Patlabor 2: The Movie",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0124770.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1993",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama",
+        "Mecha",
+        "Mystery",
+        "Sci-Fi",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt1483797",
+      "type": "movie",
+      "name": "Redline",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1483797.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Romance",
+        "Sci-Fi",
+        "Sports",
+        "Space",
+        "Cyberpunk",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt9507234",
+      "type": "movie",
+      "name": "Digimon Adventure: Last Evolution Kizuna",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9507234.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt13428402",
+      "type": "movie",
+      "name": "STAND BY ME Doraemon 2",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13428402.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.8",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt1288461",
+      "type": "movie",
+      "name": "Gurren Lagann The Movie: Childhood's End",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1288461.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Mecha",
+        "Romance",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0216651",
+      "type": "movie",
+      "name": "Vampire Hunter D: Bloodlust",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0216651.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Romance",
+        "Sci-Fi",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0851578",
+      "type": "movie",
+      "name": "Paprika",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0851578.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "7.8",
+      "genres": [
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller",
+        "Detective",
+        "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt13749654",
+      "type": "movie",
+      "name": "ARIA The CREPUSCOLO",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13749654.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8",
+      "genres": [
+        "Fantasy",
+        "Sci-Fi",
+        "Slice of Life",
+        "Iyashikei",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt1566528",
+      "type": "movie",
+      "name": "Macross Frontier: The Wings of Farewell",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1566528.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Mecha",
+        "Music",
+        "Romance",
+        "Sci-Fi",
+        "Military",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt11107074",
+      "type": "movie",
+      "name": "My Hero Academia: Heroes Rising",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11107074.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Superhero",
+        "School"
+      ]
+    },
+    {
+      "id": "tt0107382",
+      "type": "movie",
+      "name": "Legend of the Galactic Heroes: Overture to a New War",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0107382.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1993",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi",
+        "Military",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt0088334",
+      "type": "movie",
+      "name": "Urusei Yatsura Movie 2: Beautiful Dreamer",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0088334.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1984",
+      "imdbRating": "7.7",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt6035470",
+      "type": "movie",
+      "name": "Mobile Suit Gundam Thunderbolt: December Sky",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6035470.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.7",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Sci-Fi",
+        "Military",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt0808506",
+      "type": "movie",
+      "name": "The Girl Who Leapt Through Time",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0808506.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "7.7",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi",
+        "School"
+      ]
+    },
+    {
+      "id": "tt3331846",
+      "type": "movie",
+      "name": "STAND BY ME Doraemon",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3331846.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "7.6",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+      ]
+    }
+  ]
+}

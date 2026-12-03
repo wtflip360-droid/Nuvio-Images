@@ -1,0 +1,160 @@
+{
+  "metas": [
+    {
+      "id": "tt14364238",
+      "type": "movie",
+      "name": "Laid-Back Camp The Movie",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14364238.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.2",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt1909796",
+      "type": "movie",
+      "name": "K-ON!: The Movie",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1909796.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy",
+        "Music",
+        "Slice of Life",
+        "Iyashikei",
+        "School"
+      ]
+    },
+    {
+      "id": "tt9081300",
+      "type": "movie",
+      "name": "Natsume's Book of Friends the Movie: Ephemeral Bond",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9081300.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt7785128",
+      "type": "movie",
+      "name": "Non Non Biyori Vacation",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7785128.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt0096283",
+      "type": "movie",
+      "name": "My Neighbor Totoro",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0096283.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "8.1",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt0097814",
+      "type": "movie",
+      "name": "Kiki's Delivery Service",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0097814.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1989",
+      "imdbRating": "8.0",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt14292584",
+      "type": "movie",
+      "name": "ARIA The BENEDIZIONE",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14292584.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
+      "genres": [
+        "Fantasy",
+        "Sci-Fi",
+        "Slice of Life",
+        "Iyashikei",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt13210990",
+      "type": "movie",
+      "name": "Natsume Yuujinchou: Ishi Okoshi to Ayashiki Raihousha",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13210990.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.9",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt2061702",
+      "type": "movie",
+      "name": "Into the Forest of Fireflies' Light",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2061702.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Supernatural",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt13749654",
+      "type": "movie",
+      "name": "ARIA The CREPUSCOLO",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13749654.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8",
+      "genres": [
+        "Fantasy",
+        "Sci-Fi",
+        "Slice of Life",
+        "Iyashikei",
+        "Space"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1554 @@
+{
+  "metas": [
+    {
+      "id": "tt22248376",
+      "type": "series",
+      "name": "Frieren: Beyond Journey’s End",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt22248376.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "9.0",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt15765670",
+      "type": "series",
+      "name": "My Dress-Up Darling",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15765670.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "Slice of Life",
+        "Iyashikei",
+        "School"
+      ]
+    },
+    {
+      "id": "tt2340841",
+      "type": "series",
+      "name": "Hyouka",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2340841.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.8",
+      "genres": [
+        "Mystery",
+        "Romance",
+        "Slice of Life",
+        "Detective",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt6185782",
+      "type": "series",
+      "name": "Miss Kobayashi's Dragon Maid",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6185782.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.9",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life",
+        "Isekai",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt9304350",
+      "type": "series",
+      "name": "Fruits Basket (2019)",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9304350.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life",
+        "Supernatural",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt1410218",
+      "type": "series",
+      "name": "K-ON!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1410218.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "8.0",
+      "genres": [
+        "Comedy",
+        "Music",
+        "Slice of Life",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt12311976",
+      "type": "series",
+      "name": "TONIKAWA: Over The Moon For You",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12311976.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.7",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt36592690",
+      "type": "series",
+      "name": "The Fragrant Flower Blooms With Dignity",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt36592690.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.3",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt6074794",
+      "type": "series",
+      "name": "March comes in like a lion",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6074794.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.6",
+      "genres": [
+        "Drama",
+        "Slice of Life",
+        "Iyashikei",
+        "School"
+      ]
+    },
+    {
+      "id": "tt0807832",
+      "type": "series",
+      "name": "MUSHI-SHI",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0807832.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "8.6",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt19064770",
+      "type": "series",
+      "name": "The Angel Next Door Spoils Me Rotten",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt19064770.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.8",
+      "genres": [
+        "Romance",
+        "Slice of Life",
+        "Iyashikei",
+        "School"
+      ]
+    },
+    {
+      "id": "tt7742120",
+      "type": "series",
+      "name": "Laid-Back Camp",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7742120.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.3",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt3660104",
+      "type": "series",
+      "name": "Barakamon",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3660104.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.2",
+      "genres": [
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt30024091",
+      "type": "series",
+      "name": "A Sign of Affection",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt30024091.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.0",
+      "genres": [
+        "Romance",
+        "Slice of Life",
+        "Iyashikei",
+        "School"
+      ]
+    },
+    {
+      "id": "tt13248062",
+      "type": "series",
+      "name": "I've Been Killing Slimes for 300 Years and Maxed Out My Level",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13248062.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "6.6",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Slice of Life",
+        "Iyashikei",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt7474942",
+      "type": "series",
+      "name": "Girls' Last Tour",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7474942.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.1",
+      "genres": [
+        "Adventure",
+        "Sci-Fi",
+        "Slice of Life",
+        "Post-Apocalyptic",
+        "Iyashikei",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt37614297",
+      "type": "series",
+      "name": "Smoking Behind the Supermarket with You",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37614297.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt36034547",
+      "type": "series",
+      "name": "You and I Are Polar Opposites",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt36034547.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "School",
+        "Iyashikei",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt16156718",
+      "type": "series",
+      "name": "Skip and Loafer",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt16156718.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.0",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt1352421",
+      "type": "series",
+      "name": "Natsume's Book of Friends Season 1",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1352421.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "8.3",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt5531604",
+      "type": "series",
+      "name": "Tanaka-kun is Always Listless",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5531604.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.6",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt24229160",
+      "type": "series",
+      "name": "Campfire Cooking in Another World with my Absurd Skill",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt24229160.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt3114358",
+      "type": "series",
+      "name": "Non Non Biyori",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3114358.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.2",
+      "genres": [
+        "Slice of Life",
+        "Iyashikei",
+        "School",
+        "Comedy"
+      ]
+    },
+    {
+      "id": "tt19223420",
+      "type": "series",
+      "name": "Farming Life in Another World",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt19223420.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4",
+      "genres": [
+        "Fantasy",
+        "Slice of Life",
+        "Isekai",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt26450257",
+      "type": "series",
+      "name": "Insomniacs After School",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt26450257.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.0",
+      "genres": [
+        "Romance",
+        "Slice of Life",
+        "Iyashikei",
+        "School"
+      ]
+    },
+    {
+      "id": "tt9883346",
+      "type": "series",
+      "name": "The Helpful Fox Senko-san",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9883346.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.0",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt0221735",
+      "type": "series",
+      "name": "Cardcaptor Sakura",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0221735.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1998",
+      "imdbRating": "8.0",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Romance",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt7964088",
+      "type": "series",
+      "name": "School Babysitters",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7964088.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.9",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Iyashikei",
+        "School"
+      ]
+    },
+    {
+      "id": "tt6435350",
+      "type": "series",
+      "name": "Interviews with Monster Girls",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6435350.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.3",
+      "genres": [
+        "Slice of Life",
+        "Supernatural",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt0380113",
+      "type": "series",
+      "name": "Haibane Renmei",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0380113.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt2061551",
+      "type": "series",
+      "name": "Bunny Drop",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2061551.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.1",
+      "genres": [
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt10204658",
+      "type": "series",
+      "name": "SING \"YESTERDAY\" FOR ME",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10204658.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "6.7",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt32552529",
+      "type": "series",
+      "name": "Pseudo Harem",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32552529.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt11428586",
+      "type": "series",
+      "name": "Somali and the Forest Spirit",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11428586.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.6",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt21844614",
+      "type": "series",
+      "name": "Kubo Won't Let Me Be Invisible",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21844614.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt21929398",
+      "type": "series",
+      "name": "The Ice Guy and His Cool Female Colleague",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21929398.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.1",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt0433498",
+      "type": "series",
+      "name": "Kino's Journey",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0433498.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "8.2",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Psychological",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt18574004",
+      "type": "series",
+      "name": "Parallel World Pharmacy",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt18574004.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.2",
+      "genres": [
+        "Fantasy",
+        "Isekai",
+        "Iyashikei",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt28265657",
+      "type": "series",
+      "name": "The Girl I Like Forgot Her Glasses",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt28265657.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.9",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt21230432",
+      "type": "series",
+      "name": "The Yakuza's Guide to Babysitting",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21230432.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt5853222",
+      "type": "series",
+      "name": "Sweetness & Lightning",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5853222.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.4",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt21975478",
+      "type": "series",
+      "name": "Days with My Stepsister",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21975478.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "genres": [
+        "Romance",
+        "Slice of Life",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt14980764",
+      "type": "series",
+      "name": "Sasaki and Miyano",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14980764.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt12642654",
+      "type": "series",
+      "name": "By the Grace of the Gods",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12642654.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "6.9",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Slice of Life",
+        "Isekai",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt13049906",
+      "type": "series",
+      "name": "The Saint's Magic Power is Omnipotent",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13049906.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Slice of Life",
+        "Isekai",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt12402550",
+      "type": "series",
+      "name": "Sleepy Princess in the Demon Castle",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12402550.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.7",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt12728882",
+      "type": "series",
+      "name": "Adachi and Shimamura",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12728882.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.0",
+      "genres": [
+        "Romance",
+        "Slice of Life",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt21844644",
+      "type": "series",
+      "name": "Handyman Saitou in Another World",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21844644.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.1",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Slice of Life",
+        "Isekai",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt10885406",
+      "type": "series",
+      "name": "Ascendance of a Bookworm",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10885406.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.9",
+      "genres": [
+        "Fantasy",
+        "Slice of Life",
+        "Isekai",
+        "Historical",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt2309934",
+      "type": "series",
+      "name": "Place to Place",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2309934.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.2",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Iyashikei",
+        "School"
+      ]
+    },
+    {
+      "id": "tt5621006",
+      "type": "series",
+      "name": "Flying Witch",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5621006.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.3",
+      "genres": [
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt15533674",
+      "type": "series",
+      "name": "Akebi’s Sailor Uniform",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15533674.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5",
+      "genres": [
+        "Slice of Life",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt39443176",
+      "type": "series",
+      "name": "Gals Can't Be Kind to Otaku!?",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39443176.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt21844706",
+      "type": "series",
+      "name": "A Galaxy Next Door",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21844706.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.0",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt12378990",
+      "type": "series",
+      "name": "Mother of the Goddess’ Dormitory",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12378990.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "6.2",
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt10347622",
+      "type": "series",
+      "name": "If It's for My Daughter, I'd Even Defeat a Demon Lord",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10347622.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "6.8",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt0816398",
+      "type": "series",
+      "name": "Planetes",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0816398.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi",
+        "Slice of Life",
+        "Space",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt10417572",
+      "type": "series",
+      "name": "The Demon Girl Next Door",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10417572.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Slice of Life",
+        "Iyashikei",
+        "School"
+      ]
+    },
+    {
+      "id": "tt13851952",
+      "type": "series",
+      "name": "The aquatope on white sand",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13851952.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
+      "genres": [
+        "Drama",
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt13483212",
+      "type": "series",
+      "name": "Banished from the Hero’s Party, I Decided to Live a Quiet Life in the Countryside",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13483212.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Romance",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt30689669",
+      "type": "series",
+      "name": "You are Ms. Servant",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt30689669.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.7",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt14506186",
+      "type": "series",
+      "name": "In the Land of Leadale",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14506186.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "6.8",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt39304754",
+      "type": "series",
+      "name": "Love Unseen Beneath the Clear Night Sky",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39304754.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.5",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt9522316",
+      "type": "series",
+      "name": "My Roommate is a Cat",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9522316.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.6",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt0977907",
+      "type": "series",
+      "name": "ARIA The ANIMATION",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0977907.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "8.5",
+      "genres": [
+        "Fantasy",
+        "Sci-Fi",
+        "Slice of Life",
+        "Iyashikei",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt6638842",
+      "type": "series",
+      "name": "Kino's Journey -the Beautiful World- the Animated Series",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6638842.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.3",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Psychological",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt32639706",
+      "type": "series",
+      "name": "Blue Box",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32639706.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "genres": [
+        "Romance",
+        "Slice of Life",
+        "Sports",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt30644010",
+      "type": "series",
+      "name": "The Weakest Tamer Began a Journey to Pick Up Trash",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt30644010.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Iyashikei",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt27571597",
+      "type": "series",
+      "name": "My Tiny Senpai",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt27571597.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.7",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt12390384",
+      "type": "series",
+      "name": "Drug Store in Another World - The Slow Life of a Cheat Pharmacist",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12390384.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "6.1",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life",
+        "Iyashikei",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt29233201",
+      "type": "series",
+      "name": "BARTENDER Glass of God",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt29233201.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "genres": [
+        "Drama",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt28634577",
+      "type": "series",
+      "name": "Grandpa and Grandma Turn Young Again",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt28634577.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt7954970",
+      "type": "series",
+      "name": "Today's Menu for the Emiya Family",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7954970.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.6",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt14323890",
+      "type": "series",
+      "name": "Do It Yourself!!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14323890.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.4",
+      "genres": [
+        "Slice of Life",
+        "Iyashikei",
+        "School"
+      ]
+    },
+    {
+      "id": "tt27548413",
+      "type": "series",
+      "name": "I'm Giving the Disgraced Noble Lady I Rescued a Crash Course in Naughtiness",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt27548413.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.8",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt12285778",
+      "type": "series",
+      "name": "Super Cub",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12285778.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.2",
+      "genres": [
+        "Slice of Life",
+        "Iyashikei",
+        "School"
+      ]
+    },
+    {
+      "id": "tt1568632",
+      "type": "series",
+      "name": "Sound of the Sky",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1568632.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "7.4",
+      "genres": [
+        "Music",
+        "Sci-Fi",
+        "Slice of Life",
+        "Post-Apocalyptic",
+        "Military",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt10265146",
+      "type": "series",
+      "name": "Miss Caretaker of Sunohara-sou",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10265146.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "6.4",
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt7535746",
+      "type": "series",
+      "name": "KONOHANA KITAN",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7535746.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.2",
+      "genres": [
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt30689448",
+      "type": "series",
+      "name": "Welcome to Japan, Ms. Elf!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt30689448.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.2",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "Slice of Life",
+        "Iyashikei",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt37113118",
+      "type": "series",
+      "name": "Ruri Rocks",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37113118.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9",
+      "genres": [
+        "Adventure",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt37246098",
+      "type": "series",
+      "name": "In the Clear Moonlit Dusk",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37246098.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Romance",
+        "Slice of Life",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt30970523",
+      "type": "series",
+      "name": "The Magical Girl and the Evil Lieutenant Used to Be Archenemies",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt30970523.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Romance",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt29467317",
+      "type": "series",
+      "name": "Mr. Villain's Day Off",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt29467317.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt22297732",
+      "type": "series",
+      "name": "Saint Cecilia & Pastor Lawrence",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt22297732.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt28100780",
+      "type": "series",
+      "name": "The Masterful Cat is Depressed Again Today",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt28100780.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt39443960",
+      "type": "series",
+      "name": "The Klutzy Class Monitor and the Girl with the Short Skirt",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39443960.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt30236310",
+      "type": "series",
+      "name": "A Journey Through Another World: Raising Kids While Adventuring",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt30236310.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.6",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Slice of Life",
+        "Isekai",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt21345982",
+      "type": "series",
+      "name": "Play It Cool, Guys",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21345982.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt8693220",
+      "type": "series",
+      "name": "How to Keep a Mummy",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8693220.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.3",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei",
+        "School"
+      ]
+    },
+    {
+      "id": "tt35636155",
+      "type": "series",
+      "name": "Apocalypse Hotel",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt35636155.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9",
+      "genres": [
+        "Comedy",
+        "Sci-Fi",
+        "Slice of Life",
+        "Post-Apocalyptic",
+        "Iyashikei",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt38273912",
+      "type": "series",
+      "name": "Botan Kamiina Fully Blossoms When Drunk",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38273912.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Romance",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt7164706",
+      "type": "series",
+      "name": "You and Me.",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7164706.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "7.3",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt5321682",
+      "type": "series",
+      "name": "She and Her Cat -Everything Flows-",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5321682.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.4",
+      "genres": [
+        "Drama",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt38646949",
+      "type": "series",
+      "name": "Kunon the Sorcerer Can See",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38646949.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt37421046",
+      "type": "series",
+      "name": "The Guy She Was Interested In Wasn't a Guy At All",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2027",
+      "genres": [
+        "Music",
+        "Romance",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt0810056",
+      "type": "series",
+      "name": "Strawberry Marshmallow",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0810056.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Iyashikei",
+        "School"
+      ]
+    },
+    {
+      "id": "tt11405408",
+      "type": "series",
+      "name": "Asteroid in Love",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11405408.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "6.7",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt30643998",
+      "type": "series",
+      "name": "'Tis Time for \"Torture,\" Princess",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt30643998.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt31975268",
+      "type": "series",
+      "name": "Studio Apartment, Good Lighting, Angel Included",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31975268.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei",
+        "School"
+      ]
+    }
+  ]
+}

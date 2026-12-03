@@ -1,0 +1,1699 @@
+{
+  "metas": [
+    {
+      "id": "tt2560140",
+      "type": "series",
+      "name": "Attack on Titan",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2560140.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "9.0",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Military",
+        "Post-Apocalyptic",
+        "Psychological"
+      ]
+    },
+    {
+      "id": "tt0877057",
+      "type": "series",
+      "name": "Death Note",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0877057.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.6",
+      "genres": [
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt3741634",
+      "type": "series",
+      "name": "Tokyo Ghoul",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3741634.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Detective",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt8788458",
+      "type": "series",
+      "name": "The Promised Neverland",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8788458.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.2",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt5249462",
+      "type": "series",
+      "name": "ERASED",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5249462.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.2",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller",
+        "Detective",
+        "School"
+      ]
+    },
+    {
+      "id": "tt8993398",
+      "type": "series",
+      "name": "Rascal Does Not Dream of Bunny Girl Senpai",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8993398.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt0112159",
+      "type": "series",
+      "name": "Neon Genesis Evangelion",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0112159.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1995",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt4279012",
+      "type": "series",
+      "name": "Death Parade",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4279012.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.9",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt7131720",
+      "type": "series",
+      "name": "Kakegurui",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7131720.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.0",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "School"
+      ]
+    },
+    {
+      "id": "tt2069441",
+      "type": "series",
+      "name": "The Future Diary",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2069441.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "7.2",
+      "genres": [
+        "Action",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt5679720",
+      "type": "series",
+      "name": "Bungo Stray Dogs",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5679720.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Mystery",
+        "Supernatural",
+        "Detective",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt7222086",
+      "type": "series",
+      "name": "Made in Abyss",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7222086.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.4",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt2176165",
+      "type": "series",
+      "name": "Another",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2176165.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.2",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller",
+        "School"
+      ]
+    },
+    {
+      "id": "tt13911284",
+      "type": "series",
+      "name": "Hell’s Paradise",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13911284.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mystery",
+        "Supernatural",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt9335498",
+      "type": "series",
+      "name": "Demon Slayer: Kimetsu no Yaiba",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9335498.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Supernatural",
+        "Historical",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt2340841",
+      "type": "series",
+      "name": "Hyouka",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2340841.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.8",
+      "genres": [
+        "Mystery",
+        "Romance",
+        "Slice of Life",
+        "Detective",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt0434706",
+      "type": "series",
+      "name": "Monster",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0434706.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.8",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Thriller",
+        "Detective",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt1480925",
+      "type": "series",
+      "name": "Bakemonogatari",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1480925.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "8.4",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "Supernatural",
+        "Ecchi",
+        "Post-Apocalyptic",
+        "Detective",
+        "School"
+      ]
+    },
+    {
+      "id": "tt26743760",
+      "type": "series",
+      "name": "The Apothecary Diaries",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt26743760.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.7",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Historical",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt12057106",
+      "type": "series",
+      "name": "Tower of God",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12057106.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt21030032",
+      "type": "series",
+      "name": "OSHI NO KO",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21030032.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.4",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Detective",
+        "School"
+      ]
+    },
+    {
+      "id": "tt4584326",
+      "type": "series",
+      "name": "Seraph of the End: Vampire Reign",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4584326.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Supernatural",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt2359704",
+      "type": "series",
+      "name": "JoJo's Bizarre Adventure (TV)",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2359704.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.6",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural",
+        "Historical",
+        "Drama",
+        "Mystery",
+        "Detective",
+        "Sports"
+      ]
+    },
+    {
+      "id": "tt1584000",
+      "type": "series",
+      "name": "Durarara!!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1584000.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt3613454",
+      "type": "series",
+      "name": "Terror in Resonance",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3613454.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Thriller",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt13248076",
+      "type": "series",
+      "name": "WONDER EGG PRIORITY",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13248076.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller",
+        "School"
+      ]
+    },
+    {
+      "id": "tt7263328",
+      "type": "series",
+      "name": "Classroom of the Elite",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7263328.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "School",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt1316554",
+      "type": "series",
+      "name": "Black Butler",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1316554.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "7.7",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Mystery",
+        "Supernatural",
+        "Historical",
+        "Detective",
+        "School"
+      ]
+    },
+    {
+      "id": "tt11043632",
+      "type": "series",
+      "name": "BEASTARS",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11043632.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.7",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "Slice of Life",
+        "School"
+      ]
+    },
+    {
+      "id": "tt0500092",
+      "type": "series",
+      "name": "Serial Experiments Lain",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0500092.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1998",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Supernatural",
+        "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt10777610",
+      "type": "series",
+      "name": "Toilet-bound Hanako-kun",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10777610.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.7",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Mystery",
+        "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt2902582",
+      "type": "series",
+      "name": "Danganronpa: The Animation",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2902582.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "6.9",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller",
+        "Detective",
+        "School",
+        "Post-Apocalyptic",
+        "Action"
+      ]
+    },
+    {
+      "id": "tt15686254",
+      "type": "series",
+      "name": "Summer Time Rendering",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15686254.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Supernatural",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt22817632",
+      "type": "series",
+      "name": "Tengoku Daimakyo",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt22817632.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.0",
+      "genres": [
+        "Adventure",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller",
+        "Post-Apocalyptic",
+        "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt14641098",
+      "type": "series",
+      "name": "The Case Study of Vanitas",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14641098.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.9",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Supernatural",
+        "Historical",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt14061838",
+      "type": "series",
+      "name": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14061838.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Romance",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt0816407",
+      "type": "series",
+      "name": "The Melancholy of Haruhi Suzumiya",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0816407.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "7.6",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Sci-Fi",
+        "Slice of Life",
+        "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt3257166",
+      "type": "series",
+      "name": "Black Bullet",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3257166.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "6.7",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt0807832",
+      "type": "series",
+      "name": "MUSHI-SHI",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0807832.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "8.6",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt11147852",
+      "type": "series",
+      "name": "Dorohedoro",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11147852.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt4623042",
+      "type": "series",
+      "name": "Yamada and the Seven Witches",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4623042.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.3",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Romance",
+        "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt1334722",
+      "type": "series",
+      "name": "Baccano!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1334722.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Supernatural",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt2309320",
+      "type": "series",
+      "name": "From the New World",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2309320.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.9",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Supernatural",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0845738",
+      "type": "series",
+      "name": "When They Cry",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0845738.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "7.9",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller",
+        "Historical",
+        "School",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt0995941",
+      "type": "series",
+      "name": "Darker than Black",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0995941.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "7.7",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Sci-Fi",
+        "Psychological",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tt11405390",
+      "type": "series",
+      "name": "Darwin's Game",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11405390.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.1",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt2377452",
+      "type": "series",
+      "name": "K",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2377452.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.1",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tt15830678",
+      "type": "series",
+      "name": "Tomodachi Game",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15830678.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt12117218",
+      "type": "series",
+      "name": "The Millionaire Detective - Balance: UNLIMITED",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12117218.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.3",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Mystery",
+        "Sci-Fi",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt11328872",
+      "type": "series",
+      "name": "In/Spectre",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11328872.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.1",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Romance",
+        "Supernatural",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt7790776",
+      "type": "series",
+      "name": "Land of the Lustrous",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7790776.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0791205",
+      "type": "series",
+      "name": "Ergo Proxy",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0791205.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "7.7",
+      "genres": [
+        "Adventure",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Cyberpunk",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt12831098",
+      "type": "series",
+      "name": "Moriarty the Patriot",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12831098.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Thriller",
+        "Detective",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt12598008",
+      "type": "series",
+      "name": "So I'm a Spider, So What?",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12598008.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Mystery",
+        "Isekai",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt11988478",
+      "type": "series",
+      "name": "Gleipnir",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11988478.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "6.6",
+      "genres": [
+        "Action",
+        "Ecchi",
+        "Mystery",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tt14134550",
+      "type": "series",
+      "name": "ODDTAXI",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14134550.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.4",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt1847445",
+      "type": "series",
+      "name": "The Tatami Galaxy",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1847445.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.4",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Psychological",
+        "Romance"
+      ]
+    },
+    {
+      "id": "tt33028568",
+      "type": "series",
+      "name": "The Summer Hikaru Died",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt33028568.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.0",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller",
+        "School",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt14642342",
+      "type": "series",
+      "name": "Sonny Boy",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14642342.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Supernatural",
+        "Isekai",
+        "School"
+      ]
+    },
+    {
+      "id": "tt13352232",
+      "type": "series",
+      "name": "High-Rise Invasion",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13352232.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "6.5",
+      "genres": [
+        "Action",
+        "Horror",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt4958610",
+      "type": "series",
+      "name": "Rokka -Braves of the Six Flowers-",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4958610.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Mystery",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt13884052",
+      "type": "series",
+      "name": "The Detective Is Already Dead",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13884052.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "6.7",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery",
+        "Romance",
+        "Supernatural",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt0433722",
+      "type": "series",
+      "name": "Paranoia Agent",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0433722.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt2016670",
+      "type": "series",
+      "name": "Shiki",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2016670.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "7.5",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Supernatural",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt13676300",
+      "type": "series",
+      "name": "Platinum End",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13676300.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "5.9",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tt10954274",
+      "type": "series",
+      "name": "ID: INVADED",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10954274.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.6",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller",
+        "Detective",
+        "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt13186542",
+      "type": "series",
+      "name": "Kemono Jihen",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13186542.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.2",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Supernatural",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt1872328",
+      "type": "series",
+      "name": "Gosick",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1872328.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "7.6",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Romance",
+        "Detective",
+        "Historical",
+        "School"
+      ]
+    },
+    {
+      "id": "tt5105452",
+      "type": "series",
+      "name": "SCHOOL-LIVE!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5105452.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.3",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Slice of Life",
+        "Supernatural",
+        "School",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt12312018",
+      "type": "series",
+      "name": "Talentless Nana",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12312018.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.0",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller",
+        "Detective",
+        "School"
+      ]
+    },
+    {
+      "id": "tt5537534",
+      "type": "series",
+      "name": "AJIN: Demi-Human",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5537534.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Horror",
+        "Mystery",
+        "Supernatural",
+        "Military",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt18311412",
+      "type": "series",
+      "name": "NieR:Automata Ver1.1a",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt18311412.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt6819736",
+      "type": "series",
+      "name": "WorldEnd: What are you doing at the end of the world? Are you busy? Will you save us?",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6819736.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.4",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Romance",
+        "Slice of Life",
+        "Supernatural",
+        "Post-Apocalyptic",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt28685470",
+      "type": "series",
+      "name": "Ragna Crimson",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt28685470.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt2294048",
+      "type": "series",
+      "name": "Blast of Tempest",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2294048.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.5",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Romance",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt1415054",
+      "type": "series",
+      "name": "Eden of the East",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1415054.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "7.4",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "Sci-Fi",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt10973152",
+      "type": "series",
+      "name": "ASSASSINS PRIDE",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10973152.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "5.7",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Romance"
+      ]
+    },
+    {
+      "id": "tt14476244",
+      "type": "series",
+      "name": "The Faraway Paladin",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14476244.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.1",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Isekai",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt26737616",
+      "type": "series",
+      "name": "PLUTO",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt26737616.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller",
+        "Detective",
+        "Cyberpunk",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt10483250",
+      "type": "series",
+      "name": "ASTRA LOST IN SPACE",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10483250.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.8",
+      "genres": [
+        "Adventure",
+        "Mystery",
+        "Sci-Fi",
+        "Space",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt0380113",
+      "type": "series",
+      "name": "Haibane Renmei",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0380113.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt13362302",
+      "type": "series",
+      "name": "SHADOWS HOUSE",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13362302.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Slice of Life",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tt8696458",
+      "type": "series",
+      "name": "Happy Sugar Life",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8696458.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "6.5",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Romance"
+      ]
+    },
+    {
+      "id": "tt7944664",
+      "type": "series",
+      "name": "B: The Beginning",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7944664.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt1890725",
+      "type": "series",
+      "name": "Blood-C",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1890725.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "6.2",
+      "genres": [
+        "Action",
+        "Horror",
+        "Mystery",
+        "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt1209393",
+      "type": "series",
+      "name": "Vampire Knight",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1209393.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "6.8",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Romance",
+        "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt10470356",
+      "type": "series",
+      "name": "Hensuki: Are you willing to fall in love with a pervert, as long as she’s a cutie?",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10470356.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "6.2",
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Mystery",
+        "Romance",
+        "School",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt2340511",
+      "type": "series",
+      "name": "Dusk Maiden of Amnesia",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2340511.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.5",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Romance",
+        "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt1992935",
+      "type": "series",
+      "name": "Mononoke",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1992935.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.2",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Historical",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt6027642",
+      "type": "series",
+      "name": "Danganronpa 3: The End of Hope’s Peak High School - Despair Arc",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6027642.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.1",
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller",
+        "School"
+      ]
+    },
+    {
+      "id": "tt10905902",
+      "type": "series",
+      "name": "Uzumaki",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10905902.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "5.9",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tt32864316",
+      "type": "series",
+      "name": "Fate/strange Fake",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32864316.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Mystery",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tt2341219",
+      "type": "series",
+      "name": "Mysterious Girlfriend X",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2341219.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "6.9",
+      "genres": [
+        "Ecchi",
+        "Mystery",
+        "Romance",
+        "School"
+      ]
+    },
+    {
+      "id": "tt2017925",
+      "type": "series",
+      "name": "Penguindrum",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2017925.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tt32344704",
+      "type": "series",
+      "name": "TOUGEN ANKI",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32344704.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tt0346314",
+      "type": "series",
+      "name": "Ghost in the Shell: Stand Alone Complex",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0346314.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Cyberpunk",
+        "Detective",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt12367868",
+      "type": "series",
+      "name": "Higurashi: When They Cry - GOU",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12367868.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "6.9",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller",
+        "Detective",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt0205410",
+      "type": "series",
+      "name": "Revolutionary Girl Utena",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0205410.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "School"
+      ]
+    },
+    {
+      "id": "tt0285368",
+      "type": "series",
+      "name": "Ghost Stories",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0285368.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "7.7",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt0131179",
+      "type": "series",
+      "name": "Detective Conan",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0131179.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1996",
+      "imdbRating": "8.4",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Mystery",
+        "Psychological",
+        "Detective",
+        "School"
+      ]
+    }
+  ]
+}

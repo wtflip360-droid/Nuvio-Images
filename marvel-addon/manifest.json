@@ -1,6 +1,6 @@
 {
   "id": "org.nuvio.personal.marvel.catalogs",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "name": "Marvel Collections",
   "description": "Public Marvel franchise and timeline catalogs; metadata only.",
   "resources": [
@@ -183,6 +183,246 @@
       "id": "studio-ghibli",
       "type": "movie",
       "name": "Studio Ghibli",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-popular-series",
+      "name": "Popular Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-popular-movies",
+      "name": "Popular Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-action-series",
+      "name": "Action Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-action-movies",
+      "name": "Action Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-comedy-series",
+      "name": "Comedy Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-comedy-movies",
+      "name": "Comedy Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-detective-series",
+      "name": "Detective Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-detective-movies",
+      "name": "Detective Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-drama-series",
+      "name": "Drama Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-drama-movies",
+      "name": "Drama Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-fantasy-series",
+      "name": "Fantasy Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-fantasy-movies",
+      "name": "Fantasy Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-historical-series",
+      "name": "Historical Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-historical-movies",
+      "name": "Historical Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-horror-series",
+      "name": "Horror Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-horror-movies",
+      "name": "Horror Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-isekai-series",
+      "name": "Isekai Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-isekai-movies",
+      "name": "Isekai Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-iyashikei-series",
+      "name": "Iyashikei Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-iyashikei-movies",
+      "name": "Iyashikei Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-mecha-series",
+      "name": "Mecha Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-mecha-movies",
+      "name": "Mecha Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-mystery-series",
+      "name": "Mystery Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-mystery-movies",
+      "name": "Mystery Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-post-apocalyptic-series",
+      "name": "Post-Apocalyptic Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-post-apocalyptic-movies",
+      "name": "Post-Apocalyptic Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-psychological-series",
+      "name": "Psychological Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-psychological-movies",
+      "name": "Psychological Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-romance-series",
+      "name": "Romance Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-romance-movies",
+      "name": "Romance Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-school-series",
+      "name": "School Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-school-movies",
+      "name": "School Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-sci-fi-series",
+      "name": "Sci-Fi Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-sci-fi-movies",
+      "name": "Sci-Fi Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-slice-of-life-series",
+      "name": "Slice of Life Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-slice-of-life-movies",
+      "name": "Slice of Life Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-sports-series",
+      "name": "Sports Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-sports-movies",
+      "name": "Sports Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "anime-supernatural-series",
+      "name": "Supernatural Series",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "anime-supernatural-movies",
+      "name": "Supernatural Movies",
       "extra": []
     }
   ]
