@@ -281,33 +281,33 @@
     },
     "Logos/DreamWorks.png": {
       "pretrim": [
-        250,
-        148
+        2212,
+        1305
       ],
       "trim_box": [
         0,
-        0,
-        250,
-        148
+        1,
+        2212,
+        1303
       ],
       "trimmed": [
-        250,
-        148
+        2212,
+        1302
       ],
       "resized": [
         2212,
-        1310
+        1302
       ],
       "left": 40,
       "right": 40,
-      "top": 36,
-      "bottom": 36,
+      "top": 40,
+      "bottom": 40,
       "height_limited": false,
       "final": [
         2292,
         1382
       ],
-      "sha256": "4449a9b4efbc15498f0f81abd084a2ab069e1a25dd1b2d5634471d6dcb4bc387"
+      "sha256": "dd2db14cd12c9007f5dbff7f08a90e90f745721bddcddc349d071c0d2507e890"
     },
     "Logos/HBO Max.png": {
       "pretrim": [
@@ -338,6 +338,36 @@
         1382
       ],
       "sha256": "80946c774e42b24792383d29f95317740e81000cf8c744c4098e63c0ac662dc9"
+    },
+    "Logos/Illumination.png": {
+      "pretrim": [
+        960,
+        194
+      ],
+      "trim_box": [
+        0,
+        0,
+        960,
+        194
+      ],
+      "trimmed": [
+        960,
+        194
+      ],
+      "resized": [
+        2212,
+        447
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 467,
+      "bottom": 468,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "3bc60f2200cb45f463946ec3f9dad0fb9e99a5e2d2aa20b3ebb05770b3de5cf2"
     },
     "Logos/MCU.png": {
       "pretrim": [
@@ -431,33 +461,33 @@
     },
     "Logos/Pixar.png": {
       "pretrim": [
-        250,
-        41
+        2212,
+        358
       ],
       "trim_box": [
-        0,
-        0,
-        250,
-        41
+        4,
+        7,
+        2204,
+        356
       ],
       "trimmed": [
-        250,
-        41
+        2200,
+        349
       ],
       "resized": [
         2212,
-        363
+        351
       ],
       "left": 40,
       "right": 40,
-      "top": 509,
-      "bottom": 510,
+      "top": 515,
+      "bottom": 516,
       "height_limited": false,
       "final": [
         2292,
         1382
       ],
-      "sha256": "279b5f296cef42a962dd7d7b574e35d7f205bcab4b108df94d9b616e4deb9163"
+      "sha256": "edf20d0e3b18d0cb974c9fc0c66a20a6da71397dfe51d7cfc88049bae476be0a"
     },
     "Logos/Prime Video.png": {
       "pretrim": [
@@ -551,24 +581,24 @@
     },
     "Logos/Walt Disney Animation.png": {
       "pretrim": [
-        250,
-        179
+        2212,
+        1583
       ],
       "trim_box": [
         0,
         0,
-        250,
-        179
+        2212,
+        1583
       ],
       "trimmed": [
-        250,
-        179
+        2212,
+        1583
       ],
       "resized": [
-        1930,
+        1931,
         1382
       ],
-      "left": 181,
+      "left": 180,
       "right": 181,
       "top": 0,
       "bottom": 0,
@@ -577,7 +607,7 @@
         2292,
         1382
       ],
-      "sha256": "c229ecb0f1ec3973e8e6fc3cd932d9f908b16ffc879c24698b2e8505c94dc8d9"
+      "sha256": "9b60b969d65dbbe7d2cc570fdddab9c3332995cc6c5457398fe4ba4783c325b6"
     },
     "Logos/Warner Bros. Animation.png": {
       "pretrim": [

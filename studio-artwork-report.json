@@ -10,7 +10,7 @@
         "Walt Disney Animation Studios",
         "Walt Disney Feature Animation"
       ],
-      "logo_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Walt_Disney_Animation_Studios_logo.svg/250px-Walt_Disney_Animation_Studios_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "logo_source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Walt_Disney_Animation_Studios_logo.svg",
       "background_source": "https://images.metahub.space/background/medium/tt0110357/img",
       "background_film": "The Lion King",
       "background_dimensions": [
@@ -26,7 +26,7 @@
       "company_names": [
         "Pixar"
       ],
-      "logo_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Pixar_logo.svg/250px-Pixar_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "logo_source": "https://upload.wikimedia.org/wikipedia/commons/4/40/Pixar_logo.svg",
       "background_source": "https://images.metahub.space/background/medium/tt0114709/img",
       "background_film": "Toy Story",
       "background_dimensions": [
@@ -42,7 +42,7 @@
       "company_names": [
         "DreamWorks Animation"
       ],
-      "logo_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/ff/DreamWorks_Animation_SKG_logo_with_fishing_boy.svg/250px-DreamWorks_Animation_SKG_logo_with_fishing_boy.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "logo_source": "https://upload.wikimedia.org/wikipedia/en/f/ff/DreamWorks_Animation_SKG_logo_with_fishing_boy.svg",
       "background_source": "https://images.metahub.space/background/medium/tt0892769/img",
       "background_film": "How to Train Your Dragon",
       "background_dimensions": [
@@ -135,12 +135,23 @@
         1920,
         1080
       ]
-    }
-  ],
-  "errors": [
+    },
     {
       "title": "Illumination",
-      "error": "No transparent logo for Illumination: []"
+      "company_ids": [
+        "6704"
+      ],
+      "company_names": [
+        "Illumination"
+      ],
+      "logo_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Illumination_Entertainment_logo.svg/960px-Illumination_Entertainment_logo.svg.png",
+      "background_source": "https://images.metahub.space/background/medium/tt1323594/img",
+      "background_film": "Despicable Me",
+      "background_dimensions": [
+        1920,
+        1080
+      ]
     }
-  ]
+  ],
+  "errors": []
 }
