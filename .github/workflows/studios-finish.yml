@@ -2,7 +2,7 @@ name: Complete studio artwork and verify delivery
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/studios-finish.yml']
+    paths: ['.github/workflows/studios-finish.yml', 'scripts/finish_studios.py']
   workflow_dispatch:
 permissions:
   contents: write
