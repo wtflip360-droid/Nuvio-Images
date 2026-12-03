@@ -1,0 +1,22 @@
+name: Inspect AniCat catalog availability
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/inspect-anicat.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - run: |
+          python - <<'PY'
+          import urllib.request,json
+          for url in ["https://anicat.org/manifest.json","https://anicat.org/c/full/manifest.json","https://www.anicat.org/manifest.json"]:
+              try:
+                  with urllib.request.urlopen(url,timeout=15) as r: m=json.load(r)
+                  print("MANIFEST",url,m.get("id"),json.dumps(m.get("catalogs",[]),ensure_ascii=False))
+              except Exception as e: print("FAIL",url,str(e))
+          PY
