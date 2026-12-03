@@ -14,6 +14,8 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
       - run: python -m pip install beautifulsoup4==4.13.4 requests==2.32.5
       - run: python marvel-addon/build_catalogs.py
       - name: Publish validated public metadata only
