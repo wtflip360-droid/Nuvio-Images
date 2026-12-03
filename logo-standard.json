@@ -338,6 +338,36 @@
         1382
       ],
       "sha256": "f6405e0f43b83048dc52ac13e8f8fadd3be84bf60b3829a06d1f5a3d2bd6de33"
+    },
+    "Logos/Studio Ghibli.png": {
+      "pretrim": [
+        2212,
+        722
+      ],
+      "trim_box": [
+        0,
+        0,
+        2212,
+        722
+      ],
+      "trimmed": [
+        2212,
+        722
+      ],
+      "resized": [
+        2212,
+        722
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 330,
+      "bottom": 330,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "79a8850111a4a41397dbcfce0bc6d608c9e2cb2f54d76d8e059c087601c3b29d"
     }
   }
 }

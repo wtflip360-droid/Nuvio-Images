@@ -1,6 +1,6 @@
 {
   "id": "org.nuvio.personal.marvel.catalogs",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "name": "Marvel Collections",
   "description": "Public Marvel franchise and timeline catalogs; metadata only.",
   "resources": [
@@ -177,6 +177,12 @@
       "type": "movie",
       "id": "franchise-x-men",
       "name": "X-Men",
+      "extra": []
+    },
+    {
+      "id": "studio-ghibli",
+      "type": "movie",
+      "name": "Studio Ghibli",
       "extra": []
     }
   ]

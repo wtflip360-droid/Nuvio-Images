@@ -188,6 +188,12 @@
       "type": "movie",
       "name": "X-Men",
       "count": 7
+    },
+    {
+      "id": "studio-ghibli",
+      "type": "movie",
+      "name": "Studio Ghibli",
+      "count": 25
     }
   ]
 }
