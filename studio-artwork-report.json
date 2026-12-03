@@ -1,0 +1,146 @@
+{
+  "studios": [
+    {
+      "title": "Walt Disney Animation",
+      "company_ids": [
+        "6125",
+        "171656"
+      ],
+      "company_names": [
+        "Walt Disney Animation Studios",
+        "Walt Disney Feature Animation"
+      ],
+      "logo_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Walt_Disney_Animation_Studios_logo.svg/250px-Walt_Disney_Animation_Studios_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "background_source": "https://images.metahub.space/background/medium/tt0110357/img",
+      "background_film": "The Lion King",
+      "background_dimensions": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "title": "Pixar",
+      "company_ids": [
+        "3"
+      ],
+      "company_names": [
+        "Pixar"
+      ],
+      "logo_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Pixar_logo.svg/250px-Pixar_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "background_source": "https://images.metahub.space/background/medium/tt0114709/img",
+      "background_film": "Toy Story",
+      "background_dimensions": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "title": "DreamWorks",
+      "company_ids": [
+        "521"
+      ],
+      "company_names": [
+        "DreamWorks Animation"
+      ],
+      "logo_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/ff/DreamWorks_Animation_SKG_logo_with_fishing_boy.svg/250px-DreamWorks_Animation_SKG_logo_with_fishing_boy.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "background_source": "https://images.metahub.space/background/medium/tt0892769/img",
+      "background_film": "How to Train Your Dragon",
+      "background_dimensions": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "title": "Sony Pictures Animation",
+      "company_ids": [
+        "2251"
+      ],
+      "company_names": [
+        "Sony Pictures Animation"
+      ],
+      "logo_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sony_Pictures_Animation_2018_logo.svg/250px-Sony_Pictures_Animation_2018_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "background_source": "https://images.metahub.space/background/medium/tt4633694/img",
+      "background_film": "Spider-Man: Into the Spider-Verse",
+      "background_dimensions": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "title": "Blue Sky",
+      "company_ids": [
+        "9383"
+      ],
+      "company_names": [
+        "Blue Sky Studios"
+      ],
+      "logo_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Blue_Sky_Studios_2013_logo.svg/250px-Blue_Sky_Studios_2013_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "background_source": "https://images.metahub.space/background/medium/tt0268380/img",
+      "background_film": "Ice Age",
+      "background_dimensions": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "title": "Warner Bros. Animation",
+      "company_ids": [
+        "2785",
+        "215559",
+        "25120",
+        "257419"
+      ],
+      "company_names": [
+        "Warner Bros. Animation",
+        "Warner Bros. Feature Animation",
+        "Warner Animation Group",
+        "Warner Bros. Pictures Animation"
+      ],
+      "logo_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Warner_Bros._Animation_2010_Logo.svg/120px-Warner_Bros._Animation_2010_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "background_source": "https://images.metahub.space/background/medium/tt0129167/img",
+      "background_film": "The Iron Giant",
+      "background_dimensions": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "title": "Nickelodeon Movies",
+      "company_ids": [
+        "2348"
+      ],
+      "company_names": [
+        "Nickelodeon Movies"
+      ],
+      "logo_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Nickelodeon_Movies_2020.svg/250px-Nickelodeon_Movies_2020.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "background_source": "https://images.metahub.space/background/medium/tt0345950/img",
+      "background_film": "The SpongeBob SquarePants Movie",
+      "background_dimensions": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "title": "CoMix Wave Films",
+      "company_ids": [
+        "3756"
+      ],
+      "company_names": [
+        "CoMix Wave Films"
+      ],
+      "logo_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/CoMix_Wave_Films_logo.svg/250px-CoMix_Wave_Films_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "background_source": "https://images.metahub.space/background/medium/tt5311514/img",
+      "background_film": "Your Name",
+      "background_dimensions": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "title": "Illumination",
+      "error": "No transparent logo for Illumination: []"
+    }
+  ]
+}

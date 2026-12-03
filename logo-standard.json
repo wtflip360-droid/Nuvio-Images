@@ -189,6 +189,66 @@
       ],
       "sha256": "af5e6b1805040c899feaa9ba93337098bf2581dcfa2c191ad165a72a18694938"
     },
+    "Logos/Blue Sky.png": {
+      "pretrim": [
+        250,
+        75
+      ],
+      "trim_box": [
+        0,
+        0,
+        250,
+        75
+      ],
+      "trimmed": [
+        250,
+        75
+      ],
+      "resized": [
+        2212,
+        664
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 359,
+      "bottom": 359,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "48d3c050b0450c49af675abc49df9639bd97f12fee3db2f8f4e6f4e9bd7bfedf"
+    },
+    "Logos/CoMix Wave Films.png": {
+      "pretrim": [
+        250,
+        112
+      ],
+      "trim_box": [
+        0,
+        0,
+        250,
+        112
+      ],
+      "trimmed": [
+        250,
+        112
+      ],
+      "resized": [
+        2212,
+        991
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 195,
+      "bottom": 196,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "9f529034b12044f7b9d448928aaa26de39e8c3e4e908ab390a99077b78579388"
+    },
     "Logos/Disney+.png": {
       "pretrim": [
         2252,
@@ -218,6 +278,36 @@
         1382
       ],
       "sha256": "fcd61c34088b58504778f908f57b89fc78d26d75491405e3b8b279d0df153d95"
+    },
+    "Logos/DreamWorks.png": {
+      "pretrim": [
+        250,
+        148
+      ],
+      "trim_box": [
+        0,
+        0,
+        250,
+        148
+      ],
+      "trimmed": [
+        250,
+        148
+      ],
+      "resized": [
+        2212,
+        1310
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 36,
+      "bottom": 36,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "4449a9b4efbc15498f0f81abd084a2ab069e1a25dd1b2d5634471d6dcb4bc387"
     },
     "Logos/HBO Max.png": {
       "pretrim": [
@@ -309,6 +399,66 @@
       ],
       "sha256": "6a11d609237b530d01eb6873b2f611b4f7a1fd4395aaa3488c55bee17f3ea085"
     },
+    "Logos/Nickelodeon Movies.png": {
+      "pretrim": [
+        250,
+        66
+      ],
+      "trim_box": [
+        0,
+        0,
+        250,
+        65
+      ],
+      "trimmed": [
+        250,
+        65
+      ],
+      "resized": [
+        2212,
+        575
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 403,
+      "bottom": 404,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "9cfafd6c8c72988b14c897954bf0e2aff9fec858160408abd2e9409e81f62707"
+    },
+    "Logos/Pixar.png": {
+      "pretrim": [
+        250,
+        41
+      ],
+      "trim_box": [
+        0,
+        0,
+        250,
+        41
+      ],
+      "trimmed": [
+        250,
+        41
+      ],
+      "resized": [
+        2212,
+        363
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 509,
+      "bottom": 510,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "279b5f296cef42a962dd7d7b574e35d7f205bcab4b108df94d9b616e4deb9163"
+    },
     "Logos/Prime Video.png": {
       "pretrim": [
         2252,
@@ -339,6 +489,36 @@
       ],
       "sha256": "f6405e0f43b83048dc52ac13e8f8fadd3be84bf60b3829a06d1f5a3d2bd6de33"
     },
+    "Logos/Sony Pictures Animation.png": {
+      "pretrim": [
+        250,
+        55
+      ],
+      "trim_box": [
+        0,
+        0,
+        250,
+        55
+      ],
+      "trimmed": [
+        250,
+        55
+      ],
+      "resized": [
+        2212,
+        487
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 447,
+      "bottom": 448,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "cbf45a51b8442eab92ca66886624e58b62a1a5c59fc1c800120bae8130711f29"
+    },
     "Logos/Studio Ghibli.png": {
       "pretrim": [
         2212,
@@ -368,6 +548,66 @@
         1382
       ],
       "sha256": "79a8850111a4a41397dbcfce0bc6d608c9e2cb2f54d76d8e059c087601c3b29d"
+    },
+    "Logos/Walt Disney Animation.png": {
+      "pretrim": [
+        250,
+        179
+      ],
+      "trim_box": [
+        0,
+        0,
+        250,
+        179
+      ],
+      "trimmed": [
+        250,
+        179
+      ],
+      "resized": [
+        1930,
+        1382
+      ],
+      "left": 181,
+      "right": 181,
+      "top": 0,
+      "bottom": 0,
+      "height_limited": true,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "c229ecb0f1ec3973e8e6fc3cd932d9f908b16ffc879c24698b2e8505c94dc8d9"
+    },
+    "Logos/Warner Bros. Animation.png": {
+      "pretrim": [
+        120,
+        168
+      ],
+      "trim_box": [
+        0,
+        0,
+        120,
+        168
+      ],
+      "trimmed": [
+        120,
+        168
+      ],
+      "resized": [
+        987,
+        1382
+      ],
+      "left": 652,
+      "right": 653,
+      "top": 0,
+      "bottom": 0,
+      "height_limited": true,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "17ae531eff378eb4d87612659a13748638d78b731dd85598925a0bbc4c8193a4"
     }
   }
 }
