@@ -1,0 +1,25 @@
+name: Locate transparent light studio logos
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/studio-light-logos.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: studio-light-logos
+  cancel-in-progress: false
+jobs:
+  locate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python -m pip install requests==2.32.5 Pillow==11.3.0 CairoSVG==2.8.2 beautifulsoup4==4.13.4
+      - run: python scripts/locate_light_studio_logos.py
+      - name: Publish candidates for review
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add studio-light-report.json studio-light-previews
+          if ! git diff --cached --quiet; then git commit -m "Locate and validate light transparent studio logo candidates"; git push; fi
