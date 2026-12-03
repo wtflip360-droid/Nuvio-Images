@@ -1,0 +1,380 @@
+[
+  {
+    "title": "Walt Disney Animation",
+    "previous": {
+      "bright": 0.32,
+      "white": 0.186,
+      "trimmed": [
+        1931,
+        1382
+      ]
+    },
+    "candidates": [
+      {
+        "url": "https://www.disneyanimation.com/img/global/disneylogo3.svg",
+        "bright": 0.777,
+        "white": 0.39,
+        "trimmed": [
+          2207,
+          228
+        ]
+      },
+      {
+        "url": "https://www.disneyanimation.com/img/global/disneylogo-black.svg",
+        "bright": 0.161,
+        "white": 0.0,
+        "trimmed": [
+          2209,
+          685
+        ]
+      }
+    ],
+    "errors": [],
+    "candidate": "https://www.disneyanimation.com/img/global/disneylogo3.svg",
+    "metrics": {
+      "bright": 0.777,
+      "white": 0.39,
+      "trimmed": [
+        2207,
+        228
+      ]
+    },
+    "status": "candidate"
+  },
+  {
+    "title": "Pixar",
+    "previous": {
+      "bright": 0.0,
+      "white": 0.0,
+      "trimmed": [
+        2212,
+        351
+      ]
+    },
+    "candidates": [
+      {
+        "url": "https://www.pngkey.com/png/full/167-1679379_pixar-logo-pixar-lamp-disney-pixar-logo-white.png",
+        "bright": 1.0,
+        "white": 1.0,
+        "trimmed": [
+          1405,
+          296
+        ]
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/60241cb68df65b530cd84d95/78e473b1-404d-4c5e-bd83-773640a791d8/WoL_stacked_Logo_AltColor_4_on_W_December6.png",
+        "bright": 1.0,
+        "white": 1.0,
+        "trimmed": [
+          1884,
+          1777
+        ]
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/60241cb68df65b530cd84d95/a3245098-3daa-4f3b-ac36-d85bc5b48f3e/ghost-logo.png",
+        "bright": 0.931,
+        "white": 0.926,
+        "trimmed": [
+          524,
+          337
+        ]
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/60241cb68df65b530cd84d95/8100ca75-bdf9-4710-982a-49fce16d7dbf/ld_logo.png",
+        "bright": 1.0,
+        "white": 0.034,
+        "trimmed": [
+          1028,
+          486
+        ]
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/60241cb68df65b530cd84d95/e004a98b-9563-4238-92c4-ff7271455069/logo.png",
+        "bright": 1.0,
+        "white": 0.0,
+        "trimmed": [
+          1042,
+          251
+        ]
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/60241cb68df65b530cd84d95/9fce56bd-402c-45f7-a35d-25fafb404faf/logo2.png",
+        "bright": 0.98,
+        "white": 0.045,
+        "trimmed": [
+          819,
+          456
+        ]
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/60241cb68df65b530cd84d95/2097d3e2-c7c8-4a64-ac7c-dd4db190ca9c/i3_logo.png",
+        "bright": 0.667,
+        "white": 0.045,
+        "trimmed": [
+          475,
+          381
+        ]
+      },
+      {
+        "url": "http://static1.squarespace.com/static/60241cb68df65b530cd84d95/t/602bfc8ebef96220f16279bb/1613495442423/logo.png?format=1500w",
+        "bright": 0.0,
+        "white": 0.0,
+        "trimmed": [
+          683,
+          131
+        ]
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/60241cb68df65b530cd84d95/1613495438818-408JDVSTB7NWSHVC20M7/logo.png?format=1500w",
+        "bright": 0.0,
+        "white": 0.0,
+        "trimmed": [
+          683,
+          131
+        ]
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/60241cb68df65b530cd84d95/1613495438818-408JDVSTB7NWSHVC20M7/logo.png",
+        "bright": 0.0,
+        "white": 0.0,
+        "trimmed": [
+          683,
+          131
+        ]
+      }
+    ],
+    "errors": [],
+    "candidate": "https://www.pngkey.com/png/full/167-1679379_pixar-logo-pixar-lamp-disney-pixar-logo-white.png",
+    "metrics": {
+      "bright": 1.0,
+      "white": 1.0,
+      "trimmed": [
+        1405,
+        296
+      ]
+    },
+    "status": "candidate"
+  },
+  {
+    "title": "DreamWorks",
+    "previous": {
+      "bright": 0.0,
+      "white": 0.0,
+      "trimmed": [
+        2212,
+        1302
+      ]
+    },
+    "candidates": [],
+    "errors": [
+      "403 Client Error: Forbidden for url: https://vectorseek.com/vector_logo/dreamworks-white-logo-vector/"
+    ],
+    "status": "no suitable asset"
+  },
+  {
+    "title": "Illumination",
+    "previous": {
+      "bright": 0.0,
+      "white": 0.0,
+      "trimmed": [
+        2212,
+        447
+      ]
+    },
+    "candidates": [],
+    "errors": [
+      "The SVG size is undefined"
+    ],
+    "status": "no suitable asset"
+  },
+  {
+    "title": "Sony Pictures Animation",
+    "previous": {
+      "bright": 1.0,
+      "white": 0.0,
+      "trimmed": [
+        2212,
+        487
+      ]
+    },
+    "candidates": [
+      {
+        "url": "https://www.sonypicturesanimation.com/themes/custom/spa2/images/sp_logo.svg",
+        "bright": 1.0,
+        "white": 1.0,
+        "trimmed": [
+          2203,
+          171
+        ]
+      },
+      {
+        "url": "https://www.sonypicturesanimation.com/themes/custom/spa2/images/sony.svg",
+        "bright": 1.0,
+        "white": 1.0,
+        "trimmed": [
+          2212,
+          389
+        ]
+      },
+      {
+        "url": "https://www.sonypicturesanimation.com/themes/custom/spa2/images/spa_logo.svg",
+        "bright": 1.0,
+        "white": 0.0,
+        "trimmed": [
+          2212,
+          481
+        ]
+      }
+    ],
+    "errors": [],
+    "candidate": "https://www.sonypicturesanimation.com/themes/custom/spa2/images/sp_logo.svg",
+    "metrics": {
+      "bright": 1.0,
+      "white": 1.0,
+      "trimmed": [
+        2203,
+        171
+      ]
+    },
+    "status": "candidate"
+  },
+  {
+    "title": "Blue Sky",
+    "previous": {
+      "bright": 0.564,
+      "white": 0.0,
+      "trimmed": [
+        2212,
+        664
+      ]
+    },
+    "candidates": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Sky_Studios_logo.svg",
+        "bright": 0.935,
+        "white": 0.817,
+        "trimmed": [
+          2212,
+          1208
+        ]
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Sky_Studios_2023.png",
+        "bright": 0.599,
+        "white": 0.0,
+        "trimmed": [
+          617,
+          202
+        ]
+      }
+    ],
+    "errors": [],
+    "candidate": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Sky_Studios_logo.svg",
+    "metrics": {
+      "bright": 0.935,
+      "white": 0.817,
+      "trimmed": [
+        2212,
+        1208
+      ]
+    },
+    "status": "candidate"
+  },
+  {
+    "title": "Warner Bros. Animation",
+    "previous": {
+      "bright": 0.933,
+      "white": 0.39,
+      "trimmed": [
+        987,
+        1382
+      ]
+    },
+    "candidates": [],
+    "errors": [
+      "HTTPSConnectionPool(host='pass.wbd.com', port=443): Max retries exceeded with url: /assets/logos/WBD_VerticalLogo_OnDark"
+    ],
+    "status": "no suitable asset"
+  },
+  {
+    "title": "Nickelodeon Movies",
+    "previous": {
+      "bright": 1.0,
+      "white": 0.0,
+      "trimmed": [
+        2212,
+        575
+      ]
+    },
+    "candidates": [],
+    "errors": [],
+    "status": "no suitable asset"
+  },
+  {
+    "title": "Studio Ghibli",
+    "previous": {
+      "bright": 0.0,
+      "white": 0.0,
+      "trimmed": [
+        2212,
+        722
+      ]
+    },
+    "candidates": [],
+    "errors": [
+      "HTTPSConnectionPool(host='upload.wikimedia.org', port=443): Read timed out. (read timeout=13)"
+    ],
+    "status": "no suitable asset"
+  },
+  {
+    "title": "CoMix Wave Films",
+    "previous": {
+      "bright": 0.393,
+      "white": 0.311,
+      "trimmed": [
+        2212,
+        991
+      ]
+    },
+    "candidates": [
+      {
+        "url": "https://www.cwfilms.jp/common/img/common/img_logo_footer.svg",
+        "bright": 1.0,
+        "white": 1.0,
+        "trimmed": [
+          2212,
+          989
+        ]
+      },
+      {
+        "url": "https://www.cwfilms.jp/common/img/common/img_logo_2.svg",
+        "bright": 0.971,
+        "white": 0.319,
+        "trimmed": [
+          2212,
+          989
+        ]
+      },
+      {
+        "url": "https://www.cwfilms.jp/common/img/common/img_logo.svg",
+        "bright": 0.372,
+        "white": 0.322,
+        "trimmed": [
+          2212,
+          989
+        ]
+      }
+    ],
+    "errors": [],
+    "candidate": "https://www.cwfilms.jp/common/img/common/img_logo_footer.svg",
+    "metrics": {
+      "bright": 1.0,
+      "white": 1.0,
+      "trimmed": [
+        2212,
+        989
+      ]
+    },
+    "status": "candidate"
+  }
+]
