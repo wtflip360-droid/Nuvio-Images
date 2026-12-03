@@ -47,3 +47,5 @@ jobs:
                   with Image.open(io.BytesIO(r.read())) as im: im.verify()
               print("PUBLIC OK",p)
           PY
+
+# Revalidate normalized artwork after the Studios expansion.
