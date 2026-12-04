@@ -421,7 +421,9 @@
       "type": "series",
       "count": 10,
       "state": "published",
-      "unresolved_seeds": [],
+      "unresolved_seeds": [
+        "Pokémon: Paldean Winds|2023"
+      ],
       "sources": []
     },
     {
