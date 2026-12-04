@@ -1,11 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt1286785",
+      "id": "tt2980736",
       "type": "movie",
-      "name": "Dragon Ball Z Side Story: Plan to Eradicate the Saiyans",
-      "releaseInfo": "1993",
-      "poster": "https://images.metahub.space/poster/small/tt1286785/img",
+      "name": "Dragon Ball: Episode of Bardock",
+      "releaseInfo": "2011",
+      "poster": "https://images.metahub.space/poster/small/tt2980736/img",
       "posterShape": "poster"
     },
     {
@@ -17,19 +17,19 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt1286785",
+      "type": "movie",
+      "name": "Dragon Ball Z Side Story: Plan to Eradicate the Saiyans",
+      "releaseInfo": "1993",
+      "poster": "https://images.metahub.space/poster/small/tt1286785/img",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt4008518",
       "type": "movie",
       "name": "Dragon Ball: Plan to Eradicate the Super Saiyans",
       "releaseInfo": "2010",
       "poster": "https://images.metahub.space/poster/small/tt4008518/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt2980736",
-      "type": "movie",
-      "name": "Dragon Ball: Episode of Bardock",
-      "releaseInfo": "2011",
-      "poster": "https://images.metahub.space/poster/small/tt2980736/img",
       "posterShape": "poster"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "id": "org.nuvio.personal.marvel.catalogs",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "name": "Marvel Collections",
   "description": "Public Marvel franchise and timeline catalogs; metadata only.",
   "resources": [
@@ -14,13 +14,13 @@
     {
       "type": "movie",
       "id": "mcu-timeline",
-      "name": "Marvel Cinematic Universe",
+      "name": "Marvel Cinematic Universe Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "mcu-timeline-reversed",
-      "name": "Marvel Cinematic Universe - Reversed",
+      "name": "Marvel Cinematic Universe Reversed Movies",
       "extra": []
     },
     {
@@ -32,157 +32,157 @@
     {
       "type": "series",
       "id": "mcu-shows",
-      "name": "MCU Shows",
+      "name": "MCU Series",
       "extra": []
     },
     {
       "type": "movie",
       "id": "x-men-universe",
-      "name": "X-Men Universe",
+      "name": "X-Men Universe Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "spider-man-all-films",
-      "name": "Spiderman Universe",
+      "name": "Spider-Man Universe Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-ant-man",
-      "name": "Ant-Man",
+      "name": "Ant-Man Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-the-avengers",
-      "name": "Avengers",
+      "name": "Avengers Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-black-panther",
-      "name": "Black Panther",
+      "name": "Black Panther Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-blade",
-      "name": "Blade",
+      "name": "Blade Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-captain-america",
-      "name": "Captain America",
+      "name": "Captain America Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-captain-marvel",
-      "name": "Captain Marvel",
+      "name": "Captain Marvel Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-deadpool",
-      "name": "Deadpool",
+      "name": "Deadpool Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-doctor-strange",
-      "name": "Doctor Strange",
+      "name": "Doctor Strange Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-fantastic-four",
-      "name": "Fantastic Four",
+      "name": "Fantastic Four Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-ghost-rider",
-      "name": "Ghost Rider",
+      "name": "Ghost Rider Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-guardians-of-the-galaxy",
-      "name": "Guardians of The Galaxy",
+      "name": "Guardians of the Galaxy Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-iron-man",
-      "name": "Iron Man",
+      "name": "Iron Man Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-sonys-spider-man-universe",
-      "name": "Sony's Spider-Man Universe",
+      "name": "Sony's Spider-Man Universe Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-spider-man-mcu",
-      "name": "Spider-Man (MCU)",
+      "name": "Spider-Man (MCU) Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-spider-man",
-      "name": "Spider-Man (Raimi)",
+      "name": "Spider-Man (Raimi) Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-spider-man-spider-verse",
-      "name": "Spider-Man: Spider-Verse",
+      "name": "Spider-Man: Spider-Verse Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-the-amazing-spider-man",
-      "name": "The Amazing Spider-Man",
+      "name": "The Amazing Spider-Man Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-the-punisher",
-      "name": "The Punisher",
+      "name": "The Punisher Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-thor",
-      "name": "Thor",
+      "name": "Thor Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-venom",
-      "name": "Venom",
+      "name": "Venom Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-the-wolverine",
-      "name": "Wolverine",
+      "name": "Wolverine Movies",
       "extra": []
     },
     {
       "type": "movie",
       "id": "franchise-x-men",
-      "name": "X-Men",
+      "name": "X-Men Movies",
       "extra": []
     },
     {
       "id": "studio-ghibli",
       "type": "movie",
-      "name": "Studio Ghibli",
+      "name": "Studio Ghibli Movies",
       "extra": []
     }
   ]

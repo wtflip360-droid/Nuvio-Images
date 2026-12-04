@@ -9,7 +9,7 @@
     {
       "type": "movie",
       "id": "anime-popular-movies",
-      "name": "Popular Movie",
+      "name": "Popular Movies",
       "extra": []
     },
     {
@@ -21,7 +21,7 @@
     {
       "type": "movie",
       "id": "anime-action-movies",
-      "name": "Action Movie",
+      "name": "Action Movies",
       "extra": []
     },
     {
@@ -33,7 +33,7 @@
     {
       "type": "movie",
       "id": "anime-comedy-movies",
-      "name": "Comedy Movie",
+      "name": "Comedy Movies",
       "extra": []
     },
     {
@@ -45,7 +45,7 @@
     {
       "type": "movie",
       "id": "anime-detective-movies",
-      "name": "Detective Movie",
+      "name": "Detective Movies",
       "extra": []
     },
     {
@@ -57,7 +57,7 @@
     {
       "type": "movie",
       "id": "anime-drama-movies",
-      "name": "Drama Movie",
+      "name": "Drama Movies",
       "extra": []
     },
     {
@@ -69,7 +69,7 @@
     {
       "type": "movie",
       "id": "anime-fantasy-movies",
-      "name": "Fantasy Movie",
+      "name": "Fantasy Movies",
       "extra": []
     },
     {
@@ -81,7 +81,7 @@
     {
       "type": "movie",
       "id": "anime-historical-movies",
-      "name": "Historical Movie",
+      "name": "Historical Movies",
       "extra": []
     },
     {
@@ -93,7 +93,7 @@
     {
       "type": "movie",
       "id": "anime-horror-movies",
-      "name": "Horror Movie",
+      "name": "Horror Movies",
       "extra": []
     },
     {
@@ -105,7 +105,7 @@
     {
       "type": "movie",
       "id": "anime-isekai-movies",
-      "name": "Isekai Movie",
+      "name": "Isekai Movies",
       "extra": []
     },
     {
@@ -117,7 +117,7 @@
     {
       "type": "movie",
       "id": "anime-iyashikei-movies",
-      "name": "Iyashikei Movie",
+      "name": "Iyashikei Movies",
       "extra": []
     },
     {
@@ -129,7 +129,7 @@
     {
       "type": "movie",
       "id": "anime-mecha-movies",
-      "name": "Mecha Movie",
+      "name": "Mecha Movies",
       "extra": []
     },
     {
@@ -141,7 +141,7 @@
     {
       "type": "movie",
       "id": "anime-mystery-movies",
-      "name": "Mystery Movie",
+      "name": "Mystery Movies",
       "extra": []
     },
     {
@@ -153,7 +153,7 @@
     {
       "type": "movie",
       "id": "anime-post-apocalyptic-movies",
-      "name": "Post-Apocalyptic Movie",
+      "name": "Post-Apocalyptic Movies",
       "extra": []
     },
     {
@@ -165,7 +165,7 @@
     {
       "type": "movie",
       "id": "anime-psychological-movies",
-      "name": "Psychological Movie",
+      "name": "Psychological Movies",
       "extra": []
     },
     {
@@ -177,7 +177,7 @@
     {
       "type": "movie",
       "id": "anime-romance-movies",
-      "name": "Romance Movie",
+      "name": "Romance Movies",
       "extra": []
     },
     {
@@ -189,7 +189,7 @@
     {
       "type": "movie",
       "id": "anime-school-movies",
-      "name": "School Movie",
+      "name": "School Movies",
       "extra": []
     },
     {
@@ -201,7 +201,7 @@
     {
       "type": "movie",
       "id": "anime-sci-fi-movies",
-      "name": "Sci-Fi Movie",
+      "name": "Sci-Fi Movies",
       "extra": []
     },
     {
@@ -213,7 +213,7 @@
     {
       "type": "movie",
       "id": "anime-slice-of-life-movies",
-      "name": "Slice of Life Movie",
+      "name": "Slice of Life Movies",
       "extra": []
     },
     {
@@ -225,7 +225,7 @@
     {
       "type": "movie",
       "id": "anime-sports-movies",
-      "name": "Sports Movie",
+      "name": "Sports Movies",
       "extra": []
     },
     {
@@ -237,7 +237,7 @@
     {
       "type": "movie",
       "id": "anime-supernatural-movies",
-      "name": "Supernatural Movie",
+      "name": "Supernatural Movies",
       "extra": []
     }
   ],
@@ -252,7 +252,7 @@
     {
       "id": "anime-popular-movies",
       "type": "movie",
-      "name": "Popular Movie",
+      "name": "Popular Movies",
       "count": 100,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies.json"
     },
@@ -266,7 +266,7 @@
     {
       "id": "anime-action-movies",
       "type": "movie",
-      "name": "Action Movie",
+      "name": "Action Movies",
       "count": 62,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Action.json"
     },
@@ -280,7 +280,7 @@
     {
       "id": "anime-comedy-movies",
       "type": "movie",
-      "name": "Comedy Movie",
+      "name": "Comedy Movies",
       "count": 40,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Comedy.json"
     },
@@ -294,7 +294,7 @@
     {
       "id": "anime-detective-movies",
       "type": "movie",
-      "name": "Detective Movie",
+      "name": "Detective Movies",
       "count": 14,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Detective.json"
     },
@@ -308,7 +308,7 @@
     {
       "id": "anime-drama-movies",
       "type": "movie",
-      "name": "Drama Movie",
+      "name": "Drama Movies",
       "count": 89,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Drama.json"
     },
@@ -322,7 +322,7 @@
     {
       "id": "anime-fantasy-movies",
       "type": "movie",
-      "name": "Fantasy Movie",
+      "name": "Fantasy Movies",
       "count": 47,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Fantasy.json"
     },
@@ -336,7 +336,7 @@
     {
       "id": "anime-historical-movies",
       "type": "movie",
-      "name": "Historical Movie",
+      "name": "Historical Movies",
       "count": 20,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Historical.json"
     },
@@ -350,7 +350,7 @@
     {
       "id": "anime-horror-movies",
       "type": "movie",
-      "name": "Horror Movie",
+      "name": "Horror Movies",
       "count": 7,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Horror.json"
     },
@@ -364,7 +364,7 @@
     {
       "id": "anime-isekai-movies",
       "type": "movie",
-      "name": "Isekai Movie",
+      "name": "Isekai Movies",
       "count": 8,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Isekai.json"
     },
@@ -378,7 +378,7 @@
     {
       "id": "anime-iyashikei-movies",
       "type": "movie",
-      "name": "Iyashikei Movie",
+      "name": "Iyashikei Movies",
       "count": 10,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Iyashikei.json"
     },
@@ -392,7 +392,7 @@
     {
       "id": "anime-mecha-movies",
       "type": "movie",
-      "name": "Mecha Movie",
+      "name": "Mecha Movies",
       "count": 10,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Mecha.json"
     },
@@ -406,7 +406,7 @@
     {
       "id": "anime-mystery-movies",
       "type": "movie",
-      "name": "Mystery Movie",
+      "name": "Mystery Movies",
       "count": 30,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Mystery.json"
     },
@@ -420,7 +420,7 @@
     {
       "id": "anime-post-apocalyptic-movies",
       "type": "movie",
-      "name": "Post-Apocalyptic Movie",
+      "name": "Post-Apocalyptic Movies",
       "count": 13,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Post-Apocalyptic.json"
     },
@@ -434,7 +434,7 @@
     {
       "id": "anime-psychological-movies",
       "type": "movie",
-      "name": "Psychological Movie",
+      "name": "Psychological Movies",
       "count": 21,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Psychological.json"
     },
@@ -448,7 +448,7 @@
     {
       "id": "anime-romance-movies",
       "type": "movie",
-      "name": "Romance Movie",
+      "name": "Romance Movies",
       "count": 44,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Romance.json"
     },
@@ -462,7 +462,7 @@
     {
       "id": "anime-school-movies",
       "type": "movie",
-      "name": "School Movie",
+      "name": "School Movies",
       "count": 36,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=School.json"
     },
@@ -476,7 +476,7 @@
     {
       "id": "anime-sci-fi-movies",
       "type": "movie",
-      "name": "Sci-Fi Movie",
+      "name": "Sci-Fi Movies",
       "count": 39,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Sci-Fi.json"
     },
@@ -490,7 +490,7 @@
     {
       "id": "anime-slice-of-life-movies",
       "type": "movie",
-      "name": "Slice of Life Movie",
+      "name": "Slice of Life Movies",
       "count": 35,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Slice%20of%20Life.json"
     },
@@ -504,7 +504,7 @@
     {
       "id": "anime-sports-movies",
       "type": "movie",
-      "name": "Sports Movie",
+      "name": "Sports Movies",
       "count": 7,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Sports.json"
     },
@@ -518,7 +518,7 @@
     {
       "id": "anime-supernatural-movies",
       "type": "movie",
-      "name": "Supernatural Movie",
+      "name": "Supernatural Movies",
       "count": 33,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Supernatural.json"
     }

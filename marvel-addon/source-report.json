@@ -24,13 +24,13 @@
     {
       "id": "mcu-timeline",
       "type": "movie",
-      "name": "Marvel Cinematic Universe",
+      "name": "Marvel Cinematic Universe Movies",
       "count": 59
     },
     {
       "id": "mcu-timeline-reversed",
       "type": "movie",
-      "name": "Marvel Cinematic Universe - Reversed",
+      "name": "Marvel Cinematic Universe Reversed Movies",
       "count": 59
     },
     {
@@ -42,157 +42,157 @@
     {
       "id": "mcu-shows",
       "type": "series",
-      "name": "MCU Shows",
+      "name": "MCU Series",
       "count": 33
     },
     {
       "id": "x-men-universe",
       "type": "movie",
-      "name": "X-Men Universe",
+      "name": "X-Men Universe Movies",
       "count": 14
     },
     {
       "id": "spider-man-all-films",
       "type": "movie",
-      "name": "Spiderman Universe",
+      "name": "Spider-Man Universe Movies",
       "count": 9
     },
     {
       "id": "franchise-ant-man",
       "type": "movie",
-      "name": "Ant-Man",
+      "name": "Ant-Man Movies",
       "count": 3
     },
     {
       "id": "franchise-the-avengers",
       "type": "movie",
-      "name": "Avengers",
+      "name": "Avengers Movies",
       "count": 6
     },
     {
       "id": "franchise-black-panther",
       "type": "movie",
-      "name": "Black Panther",
+      "name": "Black Panther Movies",
       "count": 3
     },
     {
       "id": "franchise-blade",
       "type": "movie",
-      "name": "Blade",
+      "name": "Blade Movies",
       "count": 3
     },
     {
       "id": "franchise-captain-america",
       "type": "movie",
-      "name": "Captain America",
+      "name": "Captain America Movies",
       "count": 4
     },
     {
       "id": "franchise-captain-marvel",
       "type": "movie",
-      "name": "Captain Marvel",
+      "name": "Captain Marvel Movies",
       "count": 2
     },
     {
       "id": "franchise-deadpool",
       "type": "movie",
-      "name": "Deadpool",
+      "name": "Deadpool Movies",
       "count": 3
     },
     {
       "id": "franchise-doctor-strange",
       "type": "movie",
-      "name": "Doctor Strange",
+      "name": "Doctor Strange Movies",
       "count": 2
     },
     {
       "id": "franchise-fantastic-four",
       "type": "movie",
-      "name": "Fantastic Four",
+      "name": "Fantastic Four Movies",
       "count": 2
     },
     {
       "id": "franchise-ghost-rider",
       "type": "movie",
-      "name": "Ghost Rider",
+      "name": "Ghost Rider Movies",
       "count": 2
     },
     {
       "id": "franchise-guardians-of-the-galaxy",
       "type": "movie",
-      "name": "Guardians of The Galaxy",
+      "name": "Guardians of the Galaxy Movies",
       "count": 3
     },
     {
       "id": "franchise-iron-man",
       "type": "movie",
-      "name": "Iron Man",
+      "name": "Iron Man Movies",
       "count": 3
     },
     {
       "id": "franchise-sonys-spider-man-universe",
       "type": "movie",
-      "name": "Sony's Spider-Man Universe",
+      "name": "Sony's Spider-Man Universe Movies",
       "count": 6
     },
     {
       "id": "franchise-spider-man-mcu",
       "type": "movie",
-      "name": "Spider-Man (MCU)",
+      "name": "Spider-Man (MCU) Movies",
       "count": 4
     },
     {
       "id": "franchise-spider-man",
       "type": "movie",
-      "name": "Spider-Man (Raimi)",
+      "name": "Spider-Man (Raimi) Movies",
       "count": 3
     },
     {
       "id": "franchise-spider-man-spider-verse",
       "type": "movie",
-      "name": "Spider-Man: Spider-Verse",
+      "name": "Spider-Man: Spider-Verse Movies",
       "count": 3
     },
     {
       "id": "franchise-the-amazing-spider-man",
       "type": "movie",
-      "name": "The Amazing Spider-Man",
+      "name": "The Amazing Spider-Man Movies",
       "count": 2
     },
     {
       "id": "franchise-the-punisher",
       "type": "movie",
-      "name": "The Punisher",
+      "name": "The Punisher Movies",
       "count": 2
     },
     {
       "id": "franchise-thor",
       "type": "movie",
-      "name": "Thor",
+      "name": "Thor Movies",
       "count": 4
     },
     {
       "id": "franchise-venom",
       "type": "movie",
-      "name": "Venom",
+      "name": "Venom Movies",
       "count": 3
     },
     {
       "id": "franchise-the-wolverine",
       "type": "movie",
-      "name": "Wolverine",
+      "name": "Wolverine Movies",
       "count": 3
     },
     {
       "id": "franchise-x-men",
       "type": "movie",
-      "name": "X-Men",
+      "name": "X-Men Movies",
       "count": 7
     },
     {
       "id": "studio-ghibli",
       "type": "movie",
-      "name": "Studio Ghibli",
+      "name": "Studio Ghibli Movies",
       "count": 25
     }
   ]

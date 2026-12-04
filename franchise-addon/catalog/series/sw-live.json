@@ -1,59 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt6957252",
-      "type": "series",
-      "name": "Rebels Recon",
-      "releaseInfo": "2014",
-      "poster": "https://images.metahub.space/poster/small/tt6957252/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt8111088",
       "type": "series",
       "name": "The Mandalorian",
       "releaseInfo": "2019",
       "poster": "https://images.metahub.space/poster/small/tt8111088/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt11382524",
-      "type": "series",
-      "name": "Jedi Temple Challenge",
-      "releaseInfo": "2020",
-      "poster": "https://live.metahub.space/poster/small/tt11382524/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt11719872",
-      "type": "series",
-      "name": "This Week! in Star Wars",
-      "releaseInfo": "2020",
-      "poster": "https://live.metahub.space/poster/small/tt11719872/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt15516280",
-      "type": "series",
-      "name": "Star Wars Galaxy of Sounds",
-      "releaseInfo": "2021",
-      "poster": "https://live.metahub.space/poster/small/tt15516280/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt14578626",
-      "type": "series",
-      "name": "Star Wars Vehicle Flythroughs",
-      "releaseInfo": "2021",
-      "poster": "https://live.metahub.space/poster/small/tt14578626/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt13668894",
-      "type": "series",
-      "name": "The Book of Boba Fett",
-      "releaseInfo": "2021",
-      "poster": "https://images.metahub.space/poster/small/tt13668894/img",
       "posterShape": "poster"
     },
     {
@@ -73,27 +25,11 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt13622776",
+      "id": "tt13668894",
       "type": "series",
-      "name": "Ahsoka",
-      "releaseInfo": "2023",
-      "poster": "https://images.metahub.space/poster/small/tt13622776/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt32638141",
-      "type": "series",
-      "name": "Star Wars: Fun with Nubs",
-      "releaseInfo": "2024",
-      "poster": "https://live.metahub.space/poster/small/tt32638141/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt20600980",
-      "type": "series",
-      "name": "Star Wars: Skeleton Crew",
-      "releaseInfo": "2024",
-      "poster": "https://images.metahub.space/poster/small/tt20600980/img",
+      "name": "The Book of Boba Fett",
+      "releaseInfo": "2021",
+      "poster": "https://images.metahub.space/poster/small/tt13668894/img",
       "posterShape": "poster"
     },
     {
@@ -102,6 +38,22 @@
       "name": "The Acolyte",
       "releaseInfo": "2024",
       "poster": "https://images.metahub.space/poster/small/tt12262202/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13622776",
+      "type": "series",
+      "name": "Ahsoka",
+      "releaseInfo": "2023",
+      "poster": "https://images.metahub.space/poster/small/tt13622776/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt20600980",
+      "type": "series",
+      "name": "Star Wars: Skeleton Crew",
+      "releaseInfo": "2024",
+      "poster": "https://images.metahub.space/poster/small/tt20600980/img",
       "posterShape": "poster"
     }
   ]

@@ -1,14 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt1294022",
-      "type": "series",
-      "name": "Pokémon Chronicles",
-      "releaseInfo": "2002",
-      "poster": "https://images.metahub.space/poster/small/tt1294022/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt3218680",
       "type": "series",
       "name": "Pokémon Origins",
@@ -17,11 +9,11 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt3657074",
+      "id": "tt26916286",
       "type": "series",
-      "name": "Pokémon: Mega Evolution",
-      "releaseInfo": "2014",
-      "poster": "https://images.metahub.space/poster/medium/tt3657074/img",
+      "name": "Pokémon Concierge",
+      "releaseInfo": "2023",
+      "poster": "https://images.metahub.space/poster/small/tt26916286/img",
       "posterShape": "poster"
     },
     {
@@ -30,6 +22,22 @@
       "name": "Pokémon Generations",
       "releaseInfo": "2016",
       "poster": "https://images.metahub.space/poster/small/tt6071336/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1294022",
+      "type": "series",
+      "name": "Pokémon Chronicles",
+      "releaseInfo": "2002",
+      "poster": "https://images.metahub.space/poster/small/tt1294022/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt21970564",
+      "type": "series",
+      "name": "Pokémon: The Arceus Chronicles",
+      "releaseInfo": "2022",
+      "poster": "https://images.metahub.space/poster/small/tt21970564/img",
       "posterShape": "poster"
     },
     {
@@ -54,30 +62,6 @@
       "name": "Pokémon: Hisuian Snow",
       "releaseInfo": "2022",
       "poster": "https://live.metahub.space/poster/small/tt19848562/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt21970564",
-      "type": "series",
-      "name": "Pokémon: The Arceus Chronicles",
-      "releaseInfo": "2022",
-      "poster": "https://images.metahub.space/poster/small/tt21970564/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt26916286",
-      "type": "series",
-      "name": "Pokémon Concierge",
-      "releaseInfo": "2023",
-      "poster": "https://images.metahub.space/poster/small/tt26916286/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt29604743",
-      "type": "series",
-      "name": "Pokémon: Paldean Winds",
-      "releaseInfo": "2023",
-      "poster": "https://images.metahub.space/poster/medium/tt29604743/img",
       "posterShape": "poster"
     },
     {

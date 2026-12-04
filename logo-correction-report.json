@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Channel 4",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Channel_4_Logo_2023.svg",
+    "commons": "https://commons.wikimedia.org/wiki/File:Channel_4_Logo_2023.svg",
+    "opaque_fraction_in_trim": 0.3697,
+    "trim": [
+      492,
+      323,
+      1655,
+      1894
+    ]
+  },
+  {
+    "name": "Star Wars",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Star_Wars_Yellow_Logo.svg",
+    "commons": "https://commons.wikimedia.org/wiki/File:Star_Wars_Yellow_Logo.svg",
+    "opaque_fraction_in_trim": 0.232,
+    "trim": [
+      0,
+      0,
+      2212,
+      947
+    ]
+  }
+]

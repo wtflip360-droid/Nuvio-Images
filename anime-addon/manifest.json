@@ -1,6 +1,6 @@
 {
   "id": "org.nuvio.personal.anime.catalogs",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Anime Collections",
   "description": "AniCat catalog snapshots with original media IDs and explicit Movie and Series labels. Metadata only.",
   "resources": [
@@ -20,7 +20,7 @@
     {
       "type": "movie",
       "id": "anime-popular-movies",
-      "name": "Popular Movie",
+      "name": "Popular Movies",
       "extra": []
     },
     {
@@ -32,7 +32,7 @@
     {
       "type": "movie",
       "id": "anime-action-movies",
-      "name": "Action Movie",
+      "name": "Action Movies",
       "extra": []
     },
     {
@@ -44,7 +44,7 @@
     {
       "type": "movie",
       "id": "anime-comedy-movies",
-      "name": "Comedy Movie",
+      "name": "Comedy Movies",
       "extra": []
     },
     {
@@ -56,7 +56,7 @@
     {
       "type": "movie",
       "id": "anime-detective-movies",
-      "name": "Detective Movie",
+      "name": "Detective Movies",
       "extra": []
     },
     {
@@ -68,7 +68,7 @@
     {
       "type": "movie",
       "id": "anime-drama-movies",
-      "name": "Drama Movie",
+      "name": "Drama Movies",
       "extra": []
     },
     {
@@ -80,7 +80,7 @@
     {
       "type": "movie",
       "id": "anime-fantasy-movies",
-      "name": "Fantasy Movie",
+      "name": "Fantasy Movies",
       "extra": []
     },
     {
@@ -92,7 +92,7 @@
     {
       "type": "movie",
       "id": "anime-historical-movies",
-      "name": "Historical Movie",
+      "name": "Historical Movies",
       "extra": []
     },
     {
@@ -104,7 +104,7 @@
     {
       "type": "movie",
       "id": "anime-horror-movies",
-      "name": "Horror Movie",
+      "name": "Horror Movies",
       "extra": []
     },
     {
@@ -116,7 +116,7 @@
     {
       "type": "movie",
       "id": "anime-isekai-movies",
-      "name": "Isekai Movie",
+      "name": "Isekai Movies",
       "extra": []
     },
     {
@@ -128,7 +128,7 @@
     {
       "type": "movie",
       "id": "anime-iyashikei-movies",
-      "name": "Iyashikei Movie",
+      "name": "Iyashikei Movies",
       "extra": []
     },
     {
@@ -140,7 +140,7 @@
     {
       "type": "movie",
       "id": "anime-mecha-movies",
-      "name": "Mecha Movie",
+      "name": "Mecha Movies",
       "extra": []
     },
     {
@@ -152,7 +152,7 @@
     {
       "type": "movie",
       "id": "anime-mystery-movies",
-      "name": "Mystery Movie",
+      "name": "Mystery Movies",
       "extra": []
     },
     {
@@ -164,7 +164,7 @@
     {
       "type": "movie",
       "id": "anime-post-apocalyptic-movies",
-      "name": "Post-Apocalyptic Movie",
+      "name": "Post-Apocalyptic Movies",
       "extra": []
     },
     {
@@ -176,7 +176,7 @@
     {
       "type": "movie",
       "id": "anime-psychological-movies",
-      "name": "Psychological Movie",
+      "name": "Psychological Movies",
       "extra": []
     },
     {
@@ -188,7 +188,7 @@
     {
       "type": "movie",
       "id": "anime-romance-movies",
-      "name": "Romance Movie",
+      "name": "Romance Movies",
       "extra": []
     },
     {
@@ -200,7 +200,7 @@
     {
       "type": "movie",
       "id": "anime-school-movies",
-      "name": "School Movie",
+      "name": "School Movies",
       "extra": []
     },
     {
@@ -212,7 +212,7 @@
     {
       "type": "movie",
       "id": "anime-sci-fi-movies",
-      "name": "Sci-Fi Movie",
+      "name": "Sci-Fi Movies",
       "extra": []
     },
     {
@@ -224,7 +224,7 @@
     {
       "type": "movie",
       "id": "anime-slice-of-life-movies",
-      "name": "Slice of Life Movie",
+      "name": "Slice of Life Movies",
       "extra": []
     },
     {
@@ -236,7 +236,7 @@
     {
       "type": "movie",
       "id": "anime-sports-movies",
-      "name": "Sports Movie",
+      "name": "Sports Movies",
       "extra": []
     },
     {
@@ -248,7 +248,7 @@
     {
       "type": "movie",
       "id": "anime-supernatural-movies",
-      "name": "Supernatural Movie",
+      "name": "Supernatural Movies",
       "extra": []
     }
   ]

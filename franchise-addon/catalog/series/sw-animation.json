@@ -1,30 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0088510",
-      "type": "series",
-      "name": "Star Wars: Droids",
-      "releaseInfo": "1985",
-      "poster": "https://images.metahub.space/poster/small/tt0088510/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0088515",
-      "type": "series",
-      "name": "Star Wars: Ewoks",
-      "releaseInfo": "1985",
-      "poster": "https://images.metahub.space/poster/small/tt0088515/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0361243",
-      "type": "series",
-      "name": "Star Wars: Clone Wars",
-      "releaseInfo": "2003",
-      "poster": "https://images.metahub.space/poster/small/tt0361243/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt0458290",
       "type": "series",
       "name": "Star Wars: The Clone Wars",
@@ -41,99 +17,11 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt2362866",
-      "type": "series",
-      "name": "Star Wars: Detours",
-      "releaseInfo": "2016",
-      "poster": "https://images.metahub.space/poster/small/tt2362866/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt6023834",
-      "type": "series",
-      "name": "Star Wars: Go Rogue",
-      "releaseInfo": "2016",
-      "poster": "https://live.metahub.space/poster/small/tt6023834/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt11281500",
-      "type": "series",
-      "name": "Star Wars Blips",
-      "releaseInfo": "2017",
-      "poster": "https://live.metahub.space/poster/small/tt11281500/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt6779076",
-      "type": "series",
-      "name": "Star Wars: Forces of Destiny",
-      "releaseInfo": "2017",
-      "poster": "https://images.metahub.space/poster/small/tt6779076/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt9353248",
-      "type": "series",
-      "name": "Star Wars Galaxy of Adventures",
-      "releaseInfo": "2018",
-      "poster": "https://images.metahub.space/poster/small/tt9353248/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt8336340",
-      "type": "series",
-      "name": "Star Wars Resistance",
-      "releaseInfo": "2018",
-      "poster": "https://images.metahub.space/poster/small/tt8336340/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt10799452",
-      "type": "series",
-      "name": "Star Wars Roll Out",
-      "releaseInfo": "2019",
-      "poster": "https://live.metahub.space/poster/small/tt10799452/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt18352748",
-      "type": "series",
-      "name": "For the Empire",
-      "releaseInfo": "2021",
-      "poster": "https://live.metahub.space/poster/small/tt18352748/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt15719948",
-      "type": "series",
-      "name": "Star Wars: Galaxy of Creatures",
-      "releaseInfo": "2021",
-      "poster": "https://live.metahub.space/poster/small/tt15719948/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt12708542",
       "type": "series",
       "name": "Star Wars: The Bad Batch",
       "releaseInfo": "2021",
       "poster": "https://images.metahub.space/poster/small/tt12708542/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt13622982",
-      "type": "series",
-      "name": "Star Wars: Visions",
-      "releaseInfo": "2021",
-      "poster": "https://images.metahub.space/poster/small/tt13622982/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt19712356",
-      "type": "series",
-      "name": "Star Wars Galactic Pals",
-      "releaseInfo": "2022",
-      "poster": "https://live.metahub.space/poster/small/tt19712356/img",
       "posterShape": "poster"
     },
     {
@@ -145,11 +33,27 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt20674124",
+      "id": "tt0361243",
       "type": "series",
-      "name": "Star Wars: Young Jedi Adventures",
-      "releaseInfo": "2023",
-      "poster": "https://live.metahub.space/poster/small/tt20674124/img",
+      "name": "Star Wars: Clone Wars",
+      "releaseInfo": "2003",
+      "poster": "https://images.metahub.space/poster/small/tt0361243/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt36594331",
+      "type": "series",
+      "name": "Star Wars: Maul - Shadow Lord",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt36594331/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13622982",
+      "type": "series",
+      "name": "Star Wars: Visions",
+      "releaseInfo": "2021",
+      "poster": "https://images.metahub.space/poster/small/tt13622982/img",
       "posterShape": "poster"
     },
     {
@@ -169,11 +73,27 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt36594331",
+      "id": "tt8336340",
       "type": "series",
-      "name": "Star Wars: Maul - Shadow Lord",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/small/tt36594331/img",
+      "name": "Star Wars Resistance",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/small/tt8336340/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0088510",
+      "type": "series",
+      "name": "Star Wars: Droids",
+      "releaseInfo": "1985",
+      "poster": "https://images.metahub.space/poster/small/tt0088510/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0088515",
+      "type": "series",
+      "name": "Star Wars: Ewoks",
+      "releaseInfo": "1985",
+      "poster": "https://images.metahub.space/poster/small/tt0088515/img",
       "posterShape": "poster"
     },
     {
@@ -182,6 +102,14 @@
       "name": "Star Wars: Visions Presents - The Ninth Jedi",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/small/tt43337681/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt20674124",
+      "type": "series",
+      "name": "Star Wars: Young Jedi Adventures",
+      "releaseInfo": "2023",
+      "poster": "https://live.metahub.space/poster/small/tt20674124/img",
       "posterShape": "poster"
     }
   ]

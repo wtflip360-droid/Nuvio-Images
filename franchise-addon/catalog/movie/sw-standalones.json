@@ -1,30 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0087225",
-      "type": "movie",
-      "name": "The Ewok Adventure",
-      "releaseInfo": "1984",
-      "poster": "https://images.metahub.space/poster/small/tt0087225/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0089110",
-      "type": "movie",
-      "name": "Ewoks: The Battle for Endor",
-      "releaseInfo": "1985",
-      "poster": "https://images.metahub.space/poster/small/tt0089110/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt1185834",
-      "type": "movie",
-      "name": "Star Wars: The Clone Wars",
-      "releaseInfo": "2008",
-      "poster": "https://images.metahub.space/poster/small/tt1185834/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt3748528",
       "type": "movie",
       "name": "Rogue One: A Star Wars Story",
@@ -46,6 +22,30 @@
       "name": "Star Wars: The Mandalorian and Grogu",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/small/tt30825738/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1185834",
+      "type": "movie",
+      "name": "Star Wars: The Clone Wars",
+      "releaseInfo": "2008",
+      "poster": "https://images.metahub.space/poster/small/tt1185834/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0087225",
+      "type": "movie",
+      "name": "The Ewok Adventure",
+      "releaseInfo": "1984",
+      "poster": "https://images.metahub.space/poster/small/tt0087225/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0089110",
+      "type": "movie",
+      "name": "Ewoks: The Battle for Endor",
+      "releaseInfo": "1985",
+      "poster": "https://images.metahub.space/poster/small/tt0089110/img",
       "posterShape": "poster"
     }
   ]

@@ -255,21 +255,21 @@
         2212
       ],
       "trim_box": [
-        0,
-        0,
-        2212,
-        2212
+        492,
+        323,
+        1655,
+        1894
       ],
       "trimmed": [
-        2212,
-        2212
+        1163,
+        1571
       ],
       "resized": [
-        1382,
+        1023,
         1382
       ],
-      "left": 455,
-      "right": 455,
+      "left": 634,
+      "right": 635,
       "top": 0,
       "bottom": 0,
       "height_limited": true,
@@ -277,7 +277,7 @@
         2292,
         1382
       ],
-      "sha256": "40ff33a7e9c6b6068cf0cb03a990d555a0f7ebc27ea25095a1d1cb141c3cd527"
+      "sha256": "63af0293beabc96d52ad128c620fcb5e9536443a5bc0acd5812eba3972c58290"
     },
     "Logos/CoMix Wave Films.png": {
       "pretrim": [
@@ -822,32 +822,32 @@
     "Logos/Star Wars.png": {
       "pretrim": [
         2212,
-        1337
+        947
       ],
       "trim_box": [
         0,
         0,
         2212,
-        1337
+        947
       ],
       "trimmed": [
         2212,
-        1337
+        947
       ],
       "resized": [
         2212,
-        1337
+        947
       ],
       "left": 40,
       "right": 40,
-      "top": 22,
-      "bottom": 23,
+      "top": 217,
+      "bottom": 218,
       "height_limited": false,
       "final": [
         2292,
         1382
       ],
-      "sha256": "ae7a0857b657c66711f473ca871b367510e4b44ab7e32fb14c979bca51e13170"
+      "sha256": "ef8f852a89d8961a685d9ce24df6a70926452957a4c90bde96a4280286adee95"
     },
     "Logos/Studio Ghibli.png": {
       "pretrim": [

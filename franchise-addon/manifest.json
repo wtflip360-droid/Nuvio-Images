@@ -1,6 +1,6 @@
 {
   "id": "org.nuvio.personal.franchise.catalogs",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Franchise Collections",
   "description": "Public franchise catalogues with IMDb metadata and released titles only.",
   "resources": [
@@ -20,13 +20,13 @@
     {
       "id": "dc-dcamu",
       "type": "movie",
-      "name": "DC Animated Movie Universe",
+      "name": "DC Animated Movie Universe Movies",
       "extra": []
     },
     {
       "id": "dc-tomorrowverse",
       "type": "movie",
-      "name": "Tomorrowverse",
+      "name": "Tomorrowverse Movies",
       "extra": []
     },
     {
@@ -56,13 +56,13 @@
     {
       "id": "sw-main",
       "type": "movie",
-      "name": "Star Wars",
+      "name": "Star Wars Movies",
       "extra": []
     },
     {
       "id": "sw-standalones",
       "type": "movie",
-      "name": "Star Wars Standalones",
+      "name": "Star Wars Standalone Movies",
       "extra": []
     },
     {
@@ -80,37 +80,37 @@
     {
       "id": "sw-lego",
       "type": "series",
-      "name": "LEGO Star Wars",
+      "name": "LEGO Star Wars Movies & Series",
       "extra": []
     },
     {
       "id": "ww-harry-potter",
       "type": "movie",
-      "name": "Harry Potter",
+      "name": "Harry Potter Movies",
       "extra": []
     },
     {
       "id": "ww-beasts",
       "type": "movie",
-      "name": "Fantastic Beasts",
+      "name": "Fantastic Beasts Movies",
       "extra": []
     },
     {
       "id": "ww-specials",
       "type": "movie",
-      "name": "Documentaries and Specials",
+      "name": "Documentary & Special Movies & Series",
       "extra": []
     },
     {
       "id": "me-lotr",
       "type": "movie",
-      "name": "The Lord of the Rings",
+      "name": "The Lord of the Rings Movies",
       "extra": []
     },
     {
       "id": "me-hobbit",
       "type": "movie",
-      "name": "The Hobbit",
+      "name": "The Hobbit Movies",
       "extra": []
     },
     {
@@ -128,7 +128,7 @@
     {
       "id": "me-specials",
       "type": "movie",
-      "name": "Documentaries and Specials",
+      "name": "Documentary & Special Movie",
       "extra": []
     },
     {
@@ -170,13 +170,13 @@
     {
       "id": "pk-ash",
       "type": "series",
-      "name": "Ash's Journey",
+      "name": "Ash's Journey Series",
       "extra": []
     },
     {
       "id": "pk-horizons",
       "type": "series",
-      "name": "Pokémon Horizons",
+      "name": "Pokémon Horizons Series",
       "extra": []
     },
     {
@@ -230,13 +230,13 @@
     {
       "id": "pk-live",
       "type": "movie",
-      "name": "Live Action",
+      "name": "Live Action Movie",
       "extra": []
     },
     {
       "id": "pk-specials",
       "type": "movie",
-      "name": "Specials",
+      "name": "Special Movies & Series",
       "extra": []
     },
     {
@@ -272,7 +272,7 @@
     {
       "id": "db-alternate",
       "type": "series",
-      "name": "Remakes & Alternate Versions",
+      "name": "Remakes & Alternate Series",
       "extra": []
     },
     {
@@ -284,13 +284,13 @@
     {
       "id": "db-specials",
       "type": "movie",
-      "name": "TV Specials",
+      "name": "TV Special Movies",
       "extra": []
     },
     {
       "id": "db-ovas",
       "type": "movie",
-      "name": "OVAs",
+      "name": "OVA Movies",
       "extra": []
     }
   ]
