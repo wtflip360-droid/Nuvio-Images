@@ -1,19 +1,115 @@
 {
   "metas": [
     {
-      "id": "tt0974015",
+      "id": "tt2820466",
       "type": "movie",
-      "name": "Justice League",
+      "name": "Justice League: The Flashpoint Paradox",
+      "releaseInfo": "2013",
+      "poster": "https://images.metahub.space/poster/small/tt2820466/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3060952",
+      "type": "movie",
+      "name": "Justice League: War",
+      "releaseInfo": "2014",
+      "poster": "https://images.metahub.space/poster/small/tt3060952/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3139072",
+      "type": "movie",
+      "name": "Son of Batman",
+      "releaseInfo": "2014",
+      "poster": "https://images.metahub.space/poster/small/tt3139072/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3878542",
+      "type": "movie",
+      "name": "Justice League: Throne of Atlantis",
+      "releaseInfo": "2015",
+      "poster": "https://images.metahub.space/poster/small/tt3878542/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4324274",
+      "type": "movie",
+      "name": "Batman vs. Robin",
+      "releaseInfo": "2015",
+      "poster": "https://images.metahub.space/poster/small/tt4324274/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4870838",
+      "type": "movie",
+      "name": "Batman: Bad Blood",
+      "releaseInfo": "2016",
+      "poster": "https://images.metahub.space/poster/small/tt4870838/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5091548",
+      "type": "movie",
+      "name": "Justice League vs. Teen Titans",
+      "releaseInfo": "2016",
+      "poster": "https://images.metahub.space/poster/small/tt5091548/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2494376",
+      "type": "movie",
+      "name": "Justice League Dark",
       "releaseInfo": "2017",
-      "poster": "https://images.metahub.space/poster/small/tt0974015/img",
+      "poster": "https://images.metahub.space/poster/small/tt2494376/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6315800",
+      "type": "movie",
+      "name": "Teen Titans: The Judas Contract",
+      "releaseInfo": "2017",
+      "poster": "https://images.metahub.space/poster/small/tt6315800/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7167602",
+      "type": "movie",
+      "name": "Suicide Squad: Hell to Pay",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/small/tt7167602/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7167658",
+      "type": "movie",
+      "name": "The Death of Superman",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/small/tt7167658/img",
       "posterShape": "poster"
     },
     {
       "id": "tt9177882",
       "type": "movie",
-      "name": "Constantine: City of Demons",
+      "name": "Constantine: City of Demons - The Movie",
       "releaseInfo": "2018",
       "poster": "https://images.metahub.space/poster/small/tt9177882/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7167686",
+      "type": "movie",
+      "name": "Reign of the Supermen",
+      "releaseInfo": "2019",
+      "poster": "https://images.metahub.space/poster/small/tt7167686/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt8752440",
+      "type": "movie",
+      "name": "Batman: Hush",
+      "releaseInfo": "2019",
+      "poster": "https://images.metahub.space/poster/small/tt8752440/img",
       "posterShape": "poster"
     },
     {
@@ -22,6 +118,14 @@
       "name": "Wonder Woman: Bloodlines",
       "releaseInfo": "2019",
       "poster": "https://images.metahub.space/poster/small/tt8752498/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt11079148",
+      "type": "movie",
+      "name": "Justice League Dark: Apokolips War",
+      "releaseInfo": "2020",
+      "poster": "https://images.metahub.space/poster/small/tt11079148/img",
       "posterShape": "poster"
     }
   ]

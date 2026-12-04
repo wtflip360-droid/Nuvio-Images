@@ -81,19 +81,19 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt20600980",
-      "type": "series",
-      "name": "Skeleton Crew",
-      "releaseInfo": "2024",
-      "poster": "https://images.metahub.space/poster/small/tt20600980/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt32638141",
       "type": "series",
       "name": "Star Wars: Fun with Nubs",
       "releaseInfo": "2024",
       "poster": "https://live.metahub.space/poster/small/tt32638141/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt20600980",
+      "type": "series",
+      "name": "Star Wars: Skeleton Crew",
+      "releaseInfo": "2024",
+      "poster": "https://images.metahub.space/poster/small/tt20600980/img",
       "posterShape": "poster"
     },
     {

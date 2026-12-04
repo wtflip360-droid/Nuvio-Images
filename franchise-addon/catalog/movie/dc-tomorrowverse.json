@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt11079116",
+      "type": "movie",
+      "name": "Superman: Man of Tomorrow",
+      "releaseInfo": "2020",
+      "poster": "https://images.metahub.space/poster/small/tt11079116/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13804084",
+      "type": "movie",
+      "name": "Justice Society: World War II",
+      "releaseInfo": "2021",
+      "poster": "https://images.metahub.space/poster/small/tt13804084/img",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt14324650",
       "type": "movie",
       "name": "Batman: The Long Halloween, Part One",
@@ -17,27 +33,11 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt13804084",
-      "type": "movie",
-      "name": "Justice Society: World War II",
-      "releaseInfo": "2021",
-      "poster": "https://images.metahub.space/poster/small/tt13804084/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt20192230",
       "type": "movie",
       "name": "Green Lantern: Beware My Power",
       "releaseInfo": "2022",
       "poster": "https://images.metahub.space/poster/small/tt20192230/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt27687527",
-      "type": "movie",
-      "name": "Justice League: Warworld",
-      "releaseInfo": "2023",
-      "poster": "https://images.metahub.space/poster/small/tt27687527/img",
       "posterShape": "poster"
     },
     {
@@ -49,27 +49,35 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt27687527",
+      "type": "movie",
+      "name": "Justice League: Warworld",
+      "releaseInfo": "2023",
+      "poster": "https://images.metahub.space/poster/small/tt27687527/img",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt29195117",
       "type": "movie",
-      "name": "Justice League: Crisis on Infinite Earths - Part One",
+      "name": "Justice League: Crisis on Infinite Earths Part One",
       "releaseInfo": "2024",
       "poster": "https://images.metahub.space/poster/small/tt29195117/img",
       "posterShape": "poster"
     },
     {
-      "id": "tt30150917",
+      "id": "tt30150907",
       "type": "movie",
-      "name": "Justice League: Crisis on Infinite Earths - Part Three",
+      "name": "Justice League: Crisis on Infinite Earths Part Two",
       "releaseInfo": "2024",
-      "poster": "https://images.metahub.space/poster/small/tt30150917/img",
+      "poster": "https://images.metahub.space/poster/small/tt30150907/img",
       "posterShape": "poster"
     },
     {
-      "id": "tt30150907",
+      "id": "tt30150917",
       "type": "movie",
-      "name": "Justice League: Crisis on Infinite Earths - Part Two",
+      "name": "Justice League: Crisis on Infinite Earths Part Three",
       "releaseInfo": "2024",
-      "poster": "https://images.metahub.space/poster/small/tt30150907/img",
+      "poster": "https://images.metahub.space/poster/small/tt30150917/img",
       "posterShape": "poster"
     }
   ]

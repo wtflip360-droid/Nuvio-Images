@@ -1,26 +1,18 @@
 {
   "metas": [
     {
-      "id": "tt0347791",
-      "type": "movie",
-      "name": "Pokémon Heroes",
-      "releaseInfo": "2003",
-      "poster": "https://images.metahub.space/poster/small/tt0347791/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt0420076",
       "type": "movie",
       "name": "Pokémon: Jirachi - Wish Maker",
-      "releaseInfo": "2004",
+      "releaseInfo": "2003",
       "poster": "https://images.metahub.space/poster/small/tt0420076/img",
       "posterShape": "poster"
     },
     {
       "id": "tt0435286",
       "type": "movie",
-      "name": "Pokémon the Movie: Destiny Deoxys",
-      "releaseInfo": "2005",
+      "name": "Pokémon: Destiny Deoxys",
+      "releaseInfo": "2004",
       "poster": "https://images.metahub.space/poster/small/tt0435286/img",
       "posterShape": "poster"
     },
@@ -28,8 +20,16 @@
       "id": "tt0875609",
       "type": "movie",
       "name": "Pokémon: Lucario and the Mystery of Mew",
-      "releaseInfo": "2006",
+      "releaseInfo": "2005",
       "poster": "https://images.metahub.space/poster/small/tt0875609/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1000095",
+      "type": "movie",
+      "name": "Pokémon Ranger and the Temple of the Sea",
+      "releaseInfo": "2006",
+      "poster": "https://images.metahub.space/poster/small/tt1000095/img",
       "posterShape": "poster"
     }
   ]

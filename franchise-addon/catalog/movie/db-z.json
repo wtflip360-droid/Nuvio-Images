@@ -3,9 +3,33 @@
     {
       "id": "tt0142235",
       "type": "movie",
-      "name": "Dragon Ball Z: Son Goku Super Star",
+      "name": "Dragon Ball Z: Dead Zone",
       "releaseInfo": "1989",
       "poster": "https://images.metahub.space/poster/small/tt0142235/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0142233",
+      "type": "movie",
+      "name": "Dragon Ball Z: The Tree of Might",
+      "releaseInfo": "1990",
+      "poster": "https://images.metahub.space/poster/small/tt0142233/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0142240",
+      "type": "movie",
+      "name": "Dragon Ball Z: The World's Strongest",
+      "releaseInfo": "1990",
+      "poster": "https://images.metahub.space/poster/small/tt0142240/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1125254",
+      "type": "movie",
+      "name": "Dragon Ball Z: Cooler's Revenge",
+      "releaseInfo": "1991",
+      "poster": "https://images.metahub.space/poster/small/tt1125254/img",
       "posterShape": "poster"
     },
     {
@@ -25,11 +49,11 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt1286785",
+      "id": "tt0142237",
       "type": "movie",
-      "name": "Dragon Ball Z Gaiden: Saiya-jin Zetsumetsu Keikaku",
-      "releaseInfo": "1993",
-      "poster": "https://images.metahub.space/poster/small/tt1286785/img",
+      "name": "Dragon Ball Z: The Return of Cooler",
+      "releaseInfo": "1992",
+      "poster": "https://images.metahub.space/poster/small/tt0142237/img",
       "posterShape": "poster"
     },
     {
@@ -38,6 +62,14 @@
       "name": "Dragon Ball Z: Bojack Unbound",
       "releaseInfo": "1993",
       "poster": "https://images.metahub.space/poster/small/tt0142238/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0142242",
+      "type": "movie",
+      "name": "Dragon Ball Z: Broly - The Legendary Super Saiyan",
+      "releaseInfo": "1993",
+      "poster": "https://images.metahub.space/poster/small/tt0142242/img",
       "posterShape": "poster"
     },
     {
@@ -65,50 +97,10 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt0142233",
-      "type": "movie",
-      "name": "Dragon Ball Z: The Tree of Might",
-      "releaseInfo": "1998",
-      "poster": "https://images.metahub.space/poster/small/tt0142233/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0142240",
-      "type": "movie",
-      "name": "Dragon Ball Z: The World's Strongest",
-      "releaseInfo": "1998",
-      "poster": "https://images.metahub.space/poster/small/tt0142240/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt1125254",
-      "type": "movie",
-      "name": "Dragon Ball Z: Cooler's Revenge",
-      "releaseInfo": "2002",
-      "poster": "https://images.metahub.space/poster/small/tt1125254/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0142237",
-      "type": "movie",
-      "name": "Dragon Ball Z: The Return of Cooler",
-      "releaseInfo": "2002",
-      "poster": "https://images.metahub.space/poster/small/tt0142237/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0142242",
-      "type": "movie",
-      "name": "Dragon Ball Z: Broly - The Legendary Super Saiyan",
-      "releaseInfo": "2003",
-      "poster": "https://images.metahub.space/poster/small/tt0142242/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt0142243",
       "type": "movie",
       "name": "Dragon Ball Z: Wrath of the Dragon",
-      "releaseInfo": "2006",
+      "releaseInfo": "1995",
       "poster": "https://images.metahub.space/poster/small/tt0142243/img",
       "posterShape": "poster"
     },
@@ -116,7 +108,7 @@
       "id": "tt2263944",
       "type": "movie",
       "name": "Dragon Ball Z: Battle of Gods",
-      "releaseInfo": "2014",
+      "releaseInfo": "2013",
       "poster": "https://images.metahub.space/poster/small/tt2263944/img",
       "posterShape": "poster"
     },

@@ -7,9 +7,7 @@
       "type": "movie",
       "count": 19,
       "state": "published",
-      "unresolved_seeds": [
-        "Wonder Woman|2017"
-      ],
+      "unresolved_seeds": [],
       "sources": [
         "https://mdblist.com/franchises/dc-extended-universe/",
         "https://mdblist.com/franchises/dc-universe/"
@@ -20,23 +18,9 @@
       "id": "dc-dcamu",
       "name": "DC Animated Movie Universe",
       "type": "movie",
-      "count": 3,
+      "count": 16,
       "state": "published",
-      "unresolved_seeds": [
-        "Justice League: The Flashpoint Paradox|2013",
-        "Justice League: War|2014",
-        "Son of Batman|2014",
-        "Justice League: Throne of Atlantis|2015",
-        "Batman vs. Robin|2015",
-        "Batman: Bad Blood|2016",
-        "Justice League vs. Teen Titans|2016",
-        "Teen Titans: The Judas Contract|2017",
-        "Suicide Squad: Hell to Pay|2018",
-        "The Death of Superman|2018",
-        "Reign of the Supermen|2019",
-        "Batman: Hush|2019",
-        "Justice League Dark: Apokolips War|2020"
-      ],
+      "unresolved_seeds": [],
       "sources": []
     },
     {
@@ -44,11 +28,9 @@
       "id": "dc-tomorrowverse",
       "name": "Tomorrowverse",
       "type": "movie",
-      "count": 9,
+      "count": 10,
       "state": "published",
-      "unresolved_seeds": [
-        "Superman: Man of Tomorrow|2020"
-      ],
+      "unresolved_seeds": [],
       "sources": []
     },
     {
@@ -310,7 +292,7 @@
       "id": "st-kelvin",
       "name": "Kelvin Timeline Movies",
       "type": "movie",
-      "count": 4,
+      "count": 3,
       "state": "published",
       "unresolved_seeds": [],
       "sources": []
@@ -364,11 +346,9 @@
       "id": "pk-all-films",
       "name": "All Animated Movies",
       "type": "movie",
-      "count": 25,
+      "count": 24,
       "state": "published",
-      "unresolved_seeds": [
-        "Pokémon: Destiny Deoxys|2004"
-      ],
+      "unresolved_seeds": [],
       "sources": [
         "https://mdblist.com/lists/tresevan/pokemon-movies",
         "https://mdblist.com/lists/commanderdarren/pokemon-movies"
@@ -409,7 +389,7 @@
       "id": "pk-bw",
       "name": "Black & White Movies",
       "type": "movie",
-      "count": 5,
+      "count": 4,
       "state": "published",
       "unresolved_seeds": [],
       "sources": []
@@ -429,7 +409,7 @@
       "id": "pk-alternate",
       "name": "Alternate Timeline Movies",
       "type": "movie",
-      "count": 3,
+      "count": 4,
       "state": "published",
       "unresolved_seeds": [],
       "sources": []
@@ -439,11 +419,9 @@
       "id": "pk-spinoffs",
       "name": "Spin-off Series",
       "type": "series",
-      "count": 13,
+      "count": 12,
       "state": "published",
-      "unresolved_seeds": [
-        "Pokémon Chronicles|2002"
-      ],
+      "unresolved_seeds": [],
       "sources": []
     },
     {
@@ -451,7 +429,7 @@
       "id": "pk-live",
       "name": "Live Action",
       "type": "movie",
-      "count": 3,
+      "count": 1,
       "state": "published",
       "unresolved_seeds": [],
       "sources": []
@@ -461,15 +439,10 @@
       "id": "pk-specials",
       "name": "Specials",
       "type": "movie",
-      "count": 1,
+      "count": 6,
       "state": "published",
       "unresolved_seeds": [
-        "Pokémon: Mewtwo Returns|2000",
-        "Pokémon: The Legend of Thunder!|2001",
-        "Pokémon: The Arceus Chronicles|2022",
-        "Pokémon: Pikachu's Vacation|1998",
-        "Pokémon: Pikachu's Rescue Adventure|1999",
-        "Pokémon: Pikachu & Pichu|2000"
+        "Pokémon: The Legend of Thunder!|2001"
       ],
       "sources": []
     },
@@ -488,11 +461,9 @@
       "id": "db-all",
       "name": "All Dragon Ball Movies",
       "type": "movie",
-      "count": 22,
+      "count": 21,
       "state": "published",
-      "unresolved_seeds": [
-        "Dragon Ball Z: Dead Zone|1989"
-      ],
+      "unresolved_seeds": [],
       "sources": [
         "https://mdblist.com/lists/tresevan/dragon-ball-movies",
         "https://mdblist.com/lists/kennyg10/dragon-ballzsuper-movies"
@@ -503,7 +474,7 @@
       "id": "db-original",
       "name": "Dragon Ball Movies",
       "type": "movie",
-      "count": 3,
+      "count": 4,
       "state": "published",
       "unresolved_seeds": [],
       "sources": []
@@ -513,7 +484,7 @@
       "id": "db-z",
       "name": "Dragon Ball Z Movies",
       "type": "movie",
-      "count": 16,
+      "count": 15,
       "state": "published",
       "unresolved_seeds": [],
       "sources": []
@@ -565,14 +536,9 @@
       "id": "db-ovas",
       "name": "OVAs",
       "type": "movie",
-      "count": 0,
-      "state": "empty (not registered)",
-      "unresolved_seeds": [
-        "Dragon Ball Z: Plan to Eradicate the Saiyans|1993",
-        "Dragon Ball: Yo! Son Goku and His Friends Return!!|2008",
-        "Dragon Ball Z: Plan to Eradicate the Super Saiyans|2010",
-        "Dragon Ball: Episode of Bardock|2011"
-      ],
+      "count": 4,
+      "state": "published",
+      "unresolved_seeds": [],
       "sources": []
     }
   ],

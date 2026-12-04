@@ -9,19 +9,19 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt0142247",
+      "type": "movie",
+      "name": "Dragon Ball Z: The History of Trunks",
+      "releaseInfo": "1993",
+      "poster": "https://images.metahub.space/poster/small/tt0142247/img",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt0142232",
       "type": "movie",
       "name": "Dragon Ball GT: A Hero's Legacy",
       "releaseInfo": "1997",
       "poster": "https://images.metahub.space/poster/small/tt0142232/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0142247",
-      "type": "movie",
-      "name": "Dragon Ball Z: The History of Trunks",
-      "releaseInfo": "2001",
-      "poster": "https://images.metahub.space/poster/small/tt0142247/img",
       "posterShape": "poster"
     }
   ]

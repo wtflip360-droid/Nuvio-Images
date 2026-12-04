@@ -1,14 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0092007",
-      "type": "movie",
-      "name": "Star Trek IV: The Voyage Home",
-      "releaseInfo": "1986",
-      "poster": "https://images.metahub.space/poster/small/tt0092007/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt0796366",
       "type": "movie",
       "name": "Star Trek",

@@ -286,6 +286,12 @@
       "type": "movie",
       "name": "TV Specials",
       "extra": []
+    },
+    {
+      "id": "db-ovas",
+      "type": "movie",
+      "name": "OVAs",
+      "extra": []
     }
   ]
 }

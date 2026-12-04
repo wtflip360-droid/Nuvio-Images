@@ -3,8 +3,8 @@
     {
       "id": "tt0190641",
       "type": "movie",
-      "name": "Pokémon: The First Movie - Mewtwo Strikes Back",
-      "releaseInfo": "1999",
+      "name": "Pokémon: The First Movie",
+      "releaseInfo": "1998",
       "poster": "https://images.metahub.space/poster/small/tt0190641/img",
       "posterShape": "poster"
     },
@@ -12,32 +12,32 @@
       "id": "tt0210234",
       "type": "movie",
       "name": "Pokémon the Movie 2000",
-      "releaseInfo": "2000",
+      "releaseInfo": "1999",
       "poster": "https://images.metahub.space/poster/small/tt0210234/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0304564",
-      "type": "movie",
-      "name": "Pokémon: Mewtwo Returns",
-      "releaseInfo": "2000",
-      "poster": "https://images.metahub.space/poster/small/tt0304564/img",
       "posterShape": "poster"
     },
     {
       "id": "tt0235679",
       "type": "movie",
-      "name": "Pokémon 3 the Movie: Spell of the Unown",
-      "releaseInfo": "2001",
+      "name": "Pokémon 3: The Movie",
+      "releaseInfo": "2000",
       "poster": "https://images.metahub.space/poster/small/tt0235679/img",
       "posterShape": "poster"
     },
     {
       "id": "tt0287635",
       "type": "movie",
-      "name": "Pokemon 4Ever: Celebi - Voice of the Forest",
-      "releaseInfo": "2002",
+      "name": "Pokémon 4Ever",
+      "releaseInfo": "2001",
       "poster": "https://images.metahub.space/poster/small/tt0287635/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0347791",
+      "type": "movie",
+      "name": "Pokémon Heroes",
+      "releaseInfo": "2002",
+      "poster": "https://images.metahub.space/poster/small/tt0347791/img",
       "posterShape": "poster"
     }
   ]
