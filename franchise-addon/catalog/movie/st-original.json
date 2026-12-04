@@ -1,0 +1,52 @@
+{
+  "metas": [
+    {
+      "id": "tt0079945",
+      "type": "movie",
+      "name": "Star Trek: The Motion Picture",
+      "releaseInfo": "1979",
+      "poster": "https://images.metahub.space/poster/small/tt0079945/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0084726",
+      "type": "movie",
+      "name": "Star Trek II: The Wrath of Khan",
+      "releaseInfo": "1982",
+      "poster": "https://images.metahub.space/poster/small/tt0084726/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0088170",
+      "type": "movie",
+      "name": "Star Trek III: The Search for Spock",
+      "releaseInfo": "1984",
+      "poster": "https://images.metahub.space/poster/small/tt0088170/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0092007",
+      "type": "movie",
+      "name": "Star Trek IV: The Voyage Home",
+      "releaseInfo": "1986",
+      "poster": "https://images.metahub.space/poster/small/tt0092007/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0098382",
+      "type": "movie",
+      "name": "Star Trek V: The Final Frontier",
+      "releaseInfo": "1989",
+      "poster": "https://images.metahub.space/poster/small/tt0098382/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0102975",
+      "type": "movie",
+      "name": "Star Trek VI: The Undiscovered Country",
+      "releaseInfo": "1991",
+      "poster": "https://images.metahub.space/poster/small/tt0102975/img",
+      "posterShape": "poster"
+    }
+  ]
+}

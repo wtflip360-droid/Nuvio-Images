@@ -1,0 +1,28 @@
+{
+  "metas": [
+    {
+      "id": "tt3183660",
+      "type": "movie",
+      "name": "Fantastic Beasts and Where to Find Them",
+      "releaseInfo": "2016",
+      "poster": "https://images.metahub.space/poster/small/tt3183660/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4123430",
+      "type": "movie",
+      "name": "Fantastic Beasts: The Crimes of Grindelwald",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/small/tt4123430/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4123432",
+      "type": "movie",
+      "name": "Fantastic Beasts: The Secrets of Dumbledore",
+      "releaseInfo": "2022",
+      "poster": "https://images.metahub.space/poster/small/tt4123432/img",
+      "posterShape": "poster"
+    }
+  ]
+}

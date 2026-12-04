@@ -1,0 +1,124 @@
+{
+  "metas": [
+    {
+      "id": "tt2008565",
+      "type": "movie",
+      "name": "Lego Star Wars: Revenge of the Brick",
+      "releaseInfo": "2005",
+      "poster": "https://images.metahub.space/poster/small/tt2008565/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1509637",
+      "type": "movie",
+      "name": "Lego Star Wars: The Quest for R2-D2",
+      "releaseInfo": "2009",
+      "poster": "https://images.metahub.space/poster/small/tt1509637/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1808255",
+      "type": "movie",
+      "name": "Lego Star Wars: Bombad Bounty",
+      "releaseInfo": "2010",
+      "poster": "https://images.metahub.space/poster/small/tt1808255/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2005268",
+      "type": "movie",
+      "name": "Lego Star Wars: The Padawan Menace",
+      "releaseInfo": "2011",
+      "poster": "https://images.metahub.space/poster/small/tt2005268/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2402600",
+      "type": "movie",
+      "name": "Lego Star Wars: The Empire Strikes Out",
+      "releaseInfo": "2012",
+      "poster": "https://images.metahub.space/poster/small/tt2402600/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3014650",
+      "type": "series",
+      "name": "Lego Star Wars: The Yoda Chronicles",
+      "releaseInfo": "2013",
+      "poster": "https://images.metahub.space/poster/small/tt3014650/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4855868",
+      "type": "series",
+      "name": "Lego Star Wars: Droid Tales",
+      "releaseInfo": "2015",
+      "poster": "https://images.metahub.space/poster/small/tt4855868/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5459566",
+      "type": "series",
+      "name": "Lego Star Wars: The Freemaker Adventures",
+      "releaseInfo": "2016",
+      "poster": "https://images.metahub.space/poster/small/tt5459566/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt8352934",
+      "type": "series",
+      "name": "LEGO Star Wars: The Resistance Rises",
+      "releaseInfo": "2016",
+      "poster": "https://live.metahub.space/poster/small/tt8352934/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9297164",
+      "type": "series",
+      "name": "Lego Star Wars: All-Stars",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/small/tt9297164/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt14068896",
+      "type": "series",
+      "name": "LEGO Star Wars: Celebrate The Season",
+      "releaseInfo": "2020",
+      "poster": "https://live.metahub.space/poster/small/tt14068896/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt12885438",
+      "type": "movie",
+      "name": "The Lego Star Wars Holiday Special",
+      "releaseInfo": "2020",
+      "poster": "https://images.metahub.space/poster/small/tt12885438/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt15164924",
+      "type": "movie",
+      "name": "Lego Star Wars Terrifying Tales",
+      "releaseInfo": "2021",
+      "poster": "https://images.metahub.space/poster/small/tt15164924/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt20784210",
+      "type": "movie",
+      "name": "Lego Star Wars Summer Vacation",
+      "releaseInfo": "2022",
+      "poster": "https://images.metahub.space/poster/small/tt20784210/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32306451",
+      "type": "series",
+      "name": "Lego Star Wars: Rebuild the Galaxy",
+      "releaseInfo": "2024",
+      "poster": "https://images.metahub.space/poster/small/tt32306451/img",
+      "posterShape": "poster"
+    }
+  ]
+}

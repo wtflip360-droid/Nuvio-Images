@@ -1,0 +1,108 @@
+{
+  "metas": [
+    {
+      "id": "tt1294022",
+      "type": "series",
+      "name": "Pokémon Chronicles",
+      "releaseInfo": "1998",
+      "poster": "https://images.metahub.space/poster/small/tt1294022/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4453068",
+      "type": "series",
+      "name": "Pokemon the 'Bridged Series",
+      "releaseInfo": "2010",
+      "poster": "https://images.metahub.space/poster/small/tt4453068/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3218680",
+      "type": "series",
+      "name": "Pokémon Origins",
+      "releaseInfo": "2013",
+      "poster": "https://live.metahub.space/poster/small/tt3218680/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3657074",
+      "type": "series",
+      "name": "Pokémon: Mega Evolution",
+      "releaseInfo": "2014",
+      "poster": "https://images.metahub.space/poster/medium/tt3657074/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6071336",
+      "type": "series",
+      "name": "Pokémon Generations",
+      "releaseInfo": "2016",
+      "poster": "https://images.metahub.space/poster/small/tt6071336/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt11547516",
+      "type": "series",
+      "name": "Pokémon: Twilight Wings",
+      "releaseInfo": "2020",
+      "poster": "https://live.metahub.space/poster/small/tt11547516/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt15356258",
+      "type": "series",
+      "name": "Pokémon Evolutions",
+      "releaseInfo": "2021",
+      "poster": "https://live.metahub.space/poster/small/tt15356258/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt19848562",
+      "type": "series",
+      "name": "Pokémon: Hisuian Snow",
+      "releaseInfo": "2022",
+      "poster": "https://live.metahub.space/poster/small/tt19848562/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt21970564",
+      "type": "series",
+      "name": "Pokémon: The Arceus Chronicles",
+      "releaseInfo": "2022",
+      "poster": "https://images.metahub.space/poster/small/tt21970564/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt26916286",
+      "type": "series",
+      "name": "Pokémon Concierge",
+      "releaseInfo": "2023",
+      "poster": "https://images.metahub.space/poster/small/tt26916286/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt29604743",
+      "type": "series",
+      "name": "Pokémon: Paldean Winds",
+      "releaseInfo": "2023",
+      "poster": "https://images.metahub.space/poster/medium/tt29604743/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt28664721",
+      "type": "series",
+      "name": "Pokémon: Path to the Peak",
+      "releaseInfo": "2023",
+      "poster": "https://live.metahub.space/poster/small/tt28664721/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt33051864",
+      "type": "series",
+      "name": "Pokémon: Trainer Tour",
+      "releaseInfo": "2024",
+      "poster": "https://live.metahub.space/poster/small/tt33051864/img",
+      "posterShape": "poster"
+    }
+  ]
+}

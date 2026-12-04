@@ -1,0 +1,548 @@
+{
+  "metas": [
+    {
+      "id": "tt5963338",
+      "type": "series",
+      "name": "The Adventures of Superboy",
+      "releaseInfo": "1966",
+      "poster": "https://live.metahub.space/poster/small/tt5963338/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0060012",
+      "type": "series",
+      "name": "The New Adventures of Superman",
+      "releaseInfo": "1966",
+      "poster": "https://images.metahub.space/poster/small/tt0060012/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0433278",
+      "type": "series",
+      "name": "Aquaman",
+      "releaseInfo": "1967",
+      "poster": "https://images.metahub.space/poster/small/tt0433278/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0231046",
+      "type": "series",
+      "name": "The Superman/Aquaman Hour of Adventure",
+      "releaseInfo": "1967",
+      "poster": "https://images.metahub.space/poster/small/tt0231046/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0069641",
+      "type": "series",
+      "name": "Super Friends",
+      "releaseInfo": "1973",
+      "poster": "https://images.metahub.space/poster/small/tt0069641/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0075543",
+      "type": "series",
+      "name": "The New Adventures of Batman",
+      "releaseInfo": "1977",
+      "poster": "https://images.metahub.space/poster/small/tt0075543/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0077088",
+      "type": "series",
+      "name": "Tarzan and the Super 7",
+      "releaseInfo": "1978",
+      "poster": "https://live.metahub.space/poster/small/tt0077088/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3555446",
+      "type": "series",
+      "name": "The Freedom Force",
+      "releaseInfo": "1978",
+      "poster": "https://images.metahub.space/poster/small/tt3555446/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0242224",
+      "type": "series",
+      "name": "Plastic Man",
+      "releaseInfo": "1979",
+      "poster": "https://images.metahub.space/poster/small/tt0242224/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0103359",
+      "type": "series",
+      "name": "Batman: The Animated Series",
+      "releaseInfo": "1992",
+      "poster": "https://images.metahub.space/poster/small/tt0103359/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0251515",
+      "type": "series",
+      "name": "WildC.A.T.S: Covert Action Teams",
+      "releaseInfo": "1994",
+      "poster": "https://live.metahub.space/poster/small/tt0251515/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0115378",
+      "type": "series",
+      "name": "Superman: The Animated Series",
+      "releaseInfo": "1996",
+      "poster": "https://images.metahub.space/poster/small/tt0115378/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0118266",
+      "type": "series",
+      "name": "The New Batman Adventures",
+      "releaseInfo": "1997",
+      "poster": "https://images.metahub.space/poster/small/tt0118266/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0147746",
+      "type": "series",
+      "name": "Batman Beyond",
+      "releaseInfo": "1999",
+      "poster": "https://images.metahub.space/poster/small/tt0147746/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0337763",
+      "type": "series",
+      "name": "Gotham Girls",
+      "releaseInfo": "2000",
+      "poster": "https://images.metahub.space/poster/small/tt0337763/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0247729",
+      "type": "series",
+      "name": "Static Shock",
+      "releaseInfo": "2000",
+      "poster": "https://images.metahub.space/poster/small/tt0247729/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0275137",
+      "type": "series",
+      "name": "Justice League",
+      "releaseInfo": "2001",
+      "poster": "https://images.metahub.space/poster/small/tt0275137/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0260662",
+      "type": "series",
+      "name": "The Zeta Project",
+      "releaseInfo": "2001",
+      "poster": "https://images.metahub.space/poster/small/tt0260662/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0343314",
+      "type": "series",
+      "name": "Teen Titans",
+      "releaseInfo": "2003",
+      "poster": "https://images.metahub.space/poster/small/tt0343314/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6025022",
+      "type": "series",
+      "name": "Justice League Unlimited",
+      "releaseInfo": "2004",
+      "poster": "https://images.metahub.space/poster/small/tt6025022/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0398417",
+      "type": "series",
+      "name": "The Batman",
+      "releaseInfo": "2004",
+      "poster": "https://images.metahub.space/poster/small/tt0398417/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0437018",
+      "type": "series",
+      "name": "Krypto the Superdog",
+      "releaseInfo": "2005",
+      "poster": "https://images.metahub.space/poster/small/tt0437018/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0775372",
+      "type": "series",
+      "name": "Legion of Super Heroes",
+      "releaseInfo": "2006",
+      "poster": "https://images.metahub.space/poster/small/tt0775372/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1614951",
+      "type": "series",
+      "name": "Batman Adventures: Mad Love",
+      "releaseInfo": "2008",
+      "poster": "https://live.metahub.space/poster/small/tt1614951/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1458796",
+      "type": "series",
+      "name": "Batman: Black and White",
+      "releaseInfo": "2008",
+      "poster": "https://images.metahub.space/poster/small/tt1458796/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1213218",
+      "type": "series",
+      "name": "Batman: The Brave and the Bold",
+      "releaseInfo": "2008",
+      "poster": "https://images.metahub.space/poster/small/tt1213218/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1322240",
+      "type": "series",
+      "name": "Watchmen",
+      "releaseInfo": "2008",
+      "poster": "https://images.metahub.space/poster/small/tt1322240/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1757683",
+      "type": "series",
+      "name": "Batgirl: Year One",
+      "releaseInfo": "2009",
+      "poster": "https://live.metahub.space/poster/small/tt1757683/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1668121",
+      "type": "series",
+      "name": "Jonah Hex: Motion Comics",
+      "releaseInfo": "2010",
+      "poster": "https://images.metahub.space/poster/small/tt1668121/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1718438",
+      "type": "series",
+      "name": "Mad",
+      "releaseInfo": "2010",
+      "poster": "https://images.metahub.space/poster/small/tt1718438/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1641384",
+      "type": "series",
+      "name": "Young Justice",
+      "releaseInfo": "2010",
+      "poster": "https://images.metahub.space/poster/small/tt1641384/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1724587",
+      "type": "series",
+      "name": "Green Lantern: The Animated Series",
+      "releaseInfo": "2011",
+      "poster": "https://images.metahub.space/poster/small/tt1724587/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2263761",
+      "type": "series",
+      "name": "New Teen Titans",
+      "releaseInfo": "2011",
+      "poster": "https://images.metahub.space/poster/small/tt2263761/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2273975",
+      "type": "series",
+      "name": "World's Funnest",
+      "releaseInfo": "2011",
+      "poster": "https://live.metahub.space/poster/small/tt2273975/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2313615",
+      "type": "series",
+      "name": "Animal Man",
+      "releaseInfo": "2012",
+      "poster": "https://live.metahub.space/poster/small/tt2313615/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3803130",
+      "type": "series",
+      "name": "Bad Days",
+      "releaseInfo": "2012",
+      "poster": "https://images.metahub.space/poster/small/tt3803130/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2266141",
+      "type": "series",
+      "name": "Plastic Man",
+      "releaseInfo": "2012",
+      "poster": "https://images.metahub.space/poster/small/tt2266141/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2303889",
+      "type": "series",
+      "name": "Super Best Friends Forever",
+      "releaseInfo": "2012",
+      "poster": "https://live.metahub.space/poster/small/tt2303889/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2319439",
+      "type": "series",
+      "name": "Sword of the Atom",
+      "releaseInfo": "2012",
+      "poster": "https://live.metahub.space/poster/small/tt2319439/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2273962",
+      "type": "series",
+      "name": "The Bat Man of Shanghai",
+      "releaseInfo": "2012",
+      "poster": "https://images.metahub.space/poster/small/tt2273962/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2294159",
+      "type": "series",
+      "name": "スーパーマン @ Tokyo",
+      "releaseInfo": "2012",
+      "poster": "https://live.metahub.space/poster/small/tt2294159/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2303065",
+      "type": "series",
+      "name": "Amethyst: Princess of Gemworld",
+      "releaseInfo": "2013",
+      "poster": "https://live.metahub.space/poster/small/tt2303065/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2329077",
+      "type": "series",
+      "name": "Beware the Batman",
+      "releaseInfo": "2013",
+      "poster": "https://images.metahub.space/poster/small/tt2329077/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2898664",
+      "type": "series",
+      "name": "DC Super-Pets",
+      "releaseInfo": "2013",
+      "poster": "https://live.metahub.space/poster/small/tt2898664/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3209004",
+      "type": "series",
+      "name": "Deadman",
+      "releaseInfo": "2013",
+      "poster": "https://live.metahub.space/poster/small/tt3209004/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3081442",
+      "type": "series",
+      "name": "Metal Men",
+      "releaseInfo": "2013",
+      "poster": "https://live.metahub.space/poster/small/tt3081442/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2912048",
+      "type": "series",
+      "name": "Tales of Metropolis",
+      "releaseInfo": "2013",
+      "poster": "https://images.metahub.space/poster/small/tt2912048/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2771780",
+      "type": "series",
+      "name": "Teen Titans Go!",
+      "releaseInfo": "2013",
+      "poster": "https://images.metahub.space/poster/small/tt2771780/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2304199",
+      "type": "series",
+      "name": "Thunder and Lightning",
+      "releaseInfo": "2013",
+      "poster": "https://live.metahub.space/poster/small/tt2304199/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3035862",
+      "type": "series",
+      "name": "Wonder Woman",
+      "releaseInfo": "2013",
+      "poster": "https://images.metahub.space/poster/small/tt3035862/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3673346",
+      "type": "series",
+      "name": "Green Arrow",
+      "releaseInfo": "2014",
+      "poster": "https://images.metahub.space/poster/small/tt3673346/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3081532",
+      "type": "series",
+      "name": "Shazam!",
+      "releaseInfo": "2014",
+      "poster": "https://live.metahub.space/poster/small/tt3081532/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3851668",
+      "type": "series",
+      "name": "The Creature Commandos",
+      "releaseInfo": "2014",
+      "poster": "https://live.metahub.space/poster/small/tt3851668/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5468690",
+      "type": "series",
+      "name": "DC Super Friends",
+      "releaseInfo": "2015",
+      "poster": "https://images.metahub.space/poster/small/tt5468690/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5456714",
+      "type": "series",
+      "name": "Gotham Stories",
+      "releaseInfo": "2016",
+      "poster": "https://images.metahub.space/poster/small/tt5456714/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5419200",
+      "type": "series",
+      "name": "Justice League Action",
+      "releaseInfo": "2016",
+      "poster": "https://images.metahub.space/poster/small/tt5419200/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6404896",
+      "type": "series",
+      "name": "Constantine: City of Demons",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/small/tt6404896/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9628244",
+      "type": "series",
+      "name": "DC Super Hero Girls",
+      "releaseInfo": "2019",
+      "poster": "https://images.metahub.space/poster/small/tt9628244/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6927444",
+      "type": "series",
+      "name": "DC Super Hero Girls: Super Shorts",
+      "releaseInfo": "2019",
+      "poster": "https://images.metahub.space/poster/small/tt6927444/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7658402",
+      "type": "series",
+      "name": "Harley Quinn",
+      "releaseInfo": "2019",
+      "poster": "https://images.metahub.space/poster/small/tt7658402/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt10394706",
+      "type": "series",
+      "name": "Deathstroke: Knights & Dragons",
+      "releaseInfo": "2020",
+      "poster": "https://images.metahub.space/poster/small/tt10394706/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt11639062",
+      "type": "series",
+      "name": "Aquaman: King of Atlantis",
+      "releaseInfo": "2021",
+      "poster": "https://images.metahub.space/poster/small/tt11639062/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt14681924",
+      "type": "series",
+      "name": "My Adventures with Superman",
+      "releaseInfo": "2023",
+      "poster": "https://images.metahub.space/poster/small/tt14681924/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt14681596",
+      "type": "series",
+      "name": "Batman: Caped Crusader",
+      "releaseInfo": "2024",
+      "poster": "https://images.metahub.space/poster/small/tt14681596/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt26545355",
+      "type": "series",
+      "name": "Creature Commandos",
+      "releaseInfo": "2024",
+      "poster": "https://images.metahub.space/poster/small/tt26545355/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt19853518",
+      "type": "series",
+      "name": "Kite Man: Hell Yeah!",
+      "releaseInfo": "2024",
+      "poster": "https://images.metahub.space/poster/small/tt19853518/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt28279848",
+      "type": "series",
+      "name": "Suicide Squad Isekai",
+      "releaseInfo": "2024",
+      "poster": "https://images.metahub.space/poster/small/tt28279848/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt37899471",
+      "type": "series",
+      "name": "Krypto Saves the Day!",
+      "releaseInfo": "2025",
+      "poster": "https://live.metahub.space/poster/small/tt37899471/img",
+      "posterShape": "poster"
+    }
+  ]
+}

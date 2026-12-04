@@ -1,0 +1,156 @@
+{
+  "metas": [
+    {
+      "id": "tt0770828",
+      "type": "movie",
+      "name": "Man of Steel",
+      "releaseInfo": "2013",
+      "poster": "https://images.metahub.space/poster/small/tt0770828/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2975590",
+      "type": "movie",
+      "name": "Batman v Superman: Dawn of Justice",
+      "releaseInfo": "2016",
+      "poster": "https://images.metahub.space/poster/small/tt2975590/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1386697",
+      "type": "movie",
+      "name": "Suicide Squad",
+      "releaseInfo": "2016",
+      "poster": "https://images.metahub.space/poster/small/tt1386697/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0974015",
+      "type": "movie",
+      "name": "Justice League",
+      "releaseInfo": "2017",
+      "poster": "https://images.metahub.space/poster/small/tt0974015/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0451279",
+      "type": "movie",
+      "name": "Wonder Woman",
+      "releaseInfo": "2017",
+      "poster": "https://images.metahub.space/poster/small/tt0451279/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1477834",
+      "type": "movie",
+      "name": "Aquaman",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/small/tt1477834/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0448115",
+      "type": "movie",
+      "name": "Shazam!",
+      "releaseInfo": "2019",
+      "poster": "https://images.metahub.space/poster/small/tt0448115/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7713068",
+      "type": "movie",
+      "name": "Birds of Prey and the Fantabulous Emancipation of One Harley Quinn",
+      "releaseInfo": "2020",
+      "poster": "https://images.metahub.space/poster/small/tt7713068/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7126948",
+      "type": "movie",
+      "name": "Wonder Woman 1984",
+      "releaseInfo": "2020",
+      "poster": "https://images.metahub.space/poster/small/tt7126948/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6334354",
+      "type": "movie",
+      "name": "The Suicide Squad",
+      "releaseInfo": "2021",
+      "poster": "https://images.metahub.space/poster/small/tt6334354/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt12361974",
+      "type": "movie",
+      "name": "Zack Snyder's Justice League",
+      "releaseInfo": "2021",
+      "poster": "https://images.metahub.space/poster/small/tt12361974/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6443346",
+      "type": "movie",
+      "name": "Black Adam",
+      "releaseInfo": "2022",
+      "poster": "https://images.metahub.space/poster/small/tt6443346/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9663764",
+      "type": "movie",
+      "name": "Aquaman and the Lost Kingdom",
+      "releaseInfo": "2023",
+      "poster": "https://images.metahub.space/poster/small/tt9663764/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9362930",
+      "type": "movie",
+      "name": "Blue Beetle",
+      "releaseInfo": "2023",
+      "poster": "https://images.metahub.space/poster/small/tt9362930/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt10151854",
+      "type": "movie",
+      "name": "Shazam! Fury of the Gods",
+      "releaseInfo": "2023",
+      "poster": "https://images.metahub.space/poster/small/tt10151854/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0439572",
+      "type": "movie",
+      "name": "The Flash",
+      "releaseInfo": "2023",
+      "poster": "https://images.metahub.space/poster/small/tt0439572/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5950044",
+      "type": "movie",
+      "name": "Superman",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/small/tt5950044/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34890576",
+      "type": "movie",
+      "name": "Clayface",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt34890576/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt8814476",
+      "type": "movie",
+      "name": "Supergirl",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt8814476/img",
+      "posterShape": "poster"
+    }
+  ]
+}

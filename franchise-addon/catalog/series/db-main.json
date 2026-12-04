@@ -1,0 +1,36 @@
+{
+  "metas": [
+    {
+      "id": "tt0088509",
+      "type": "series",
+      "name": "Dragon Ball",
+      "releaseInfo": "1986",
+      "poster": "https://images.metahub.space/poster/small/tt0088509/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0121220",
+      "type": "series",
+      "name": "Dragon Ball Z",
+      "releaseInfo": "1989",
+      "poster": "https://images.metahub.space/poster/small/tt0121220/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4644488",
+      "type": "series",
+      "name": "Dragon Ball Super",
+      "releaseInfo": "2015",
+      "poster": "https://images.metahub.space/poster/small/tt4644488/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt29485149",
+      "type": "series",
+      "name": "Dragon Ball Daima",
+      "releaseInfo": "2024",
+      "poster": "https://images.metahub.space/poster/small/tt29485149/img",
+      "posterShape": "poster"
+    }
+  ]
+}

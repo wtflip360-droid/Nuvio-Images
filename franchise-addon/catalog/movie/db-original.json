@@ -1,0 +1,28 @@
+{
+  "metas": [
+    {
+      "id": "tt0142249",
+      "type": "movie",
+      "name": "Dragon Ball: Sleeping Princess in Devil's Castle",
+      "releaseInfo": "1987",
+      "poster": "https://images.metahub.space/poster/small/tt0142249/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0142248",
+      "type": "movie",
+      "name": "Dragon Ball: Mystical Adventure",
+      "releaseInfo": "1988",
+      "poster": "https://images.metahub.space/poster/small/tt0142248/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0142251",
+      "type": "movie",
+      "name": "Dragon Ball: Curse of the Blood Rubies",
+      "releaseInfo": "1995",
+      "poster": "https://images.metahub.space/poster/small/tt0142251/img",
+      "posterShape": "poster"
+    }
+  ]
+}

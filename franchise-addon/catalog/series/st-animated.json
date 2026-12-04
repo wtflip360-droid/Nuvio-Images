@@ -1,0 +1,28 @@
+{
+  "metas": [
+    {
+      "id": "tt0069637",
+      "type": "series",
+      "name": "Star Trek: The Animated Series",
+      "releaseInfo": "1973",
+      "poster": "https://images.metahub.space/poster/small/tt0069637/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9184820",
+      "type": "series",
+      "name": "Star Trek: Lower Decks",
+      "releaseInfo": "2020",
+      "poster": "https://images.metahub.space/poster/small/tt9184820/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9795876",
+      "type": "series",
+      "name": "Star Trek: Prodigy",
+      "releaseInfo": "2021",
+      "poster": "https://images.metahub.space/poster/small/tt9795876/img",
+      "posterShape": "poster"
+    }
+  ]
+}

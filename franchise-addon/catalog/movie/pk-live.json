@@ -1,0 +1,28 @@
+{
+  "metas": [
+    {
+      "id": "tt8495002",
+      "type": "series",
+      "name": "Detective Pikachu Gameplay",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/small/tt8495002/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5884052",
+      "type": "movie",
+      "name": "Pokémon: Detective Pikachu",
+      "releaseInfo": "2019",
+      "poster": "https://images.metahub.space/poster/small/tt5884052/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9664112",
+      "type": "movie",
+      "name": "Detective Pikachu 2",
+      "releaseInfo": "2024",
+      "poster": "https://images.metahub.space/poster/small/tt9664112/img",
+      "posterShape": "poster"
+    }
+  ]
+}

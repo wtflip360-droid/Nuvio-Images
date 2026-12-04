@@ -1,0 +1,28 @@
+{
+  "metas": [
+    {
+      "id": "tt0974015",
+      "type": "movie",
+      "name": "Justice League",
+      "releaseInfo": "2017",
+      "poster": "https://images.metahub.space/poster/small/tt0974015/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9177882",
+      "type": "movie",
+      "name": "Constantine: City of Demons",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/small/tt9177882/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt8752498",
+      "type": "movie",
+      "name": "Wonder Woman: Bloodlines",
+      "releaseInfo": "2019",
+      "poster": "https://images.metahub.space/poster/small/tt8752498/img",
+      "posterShape": "poster"
+    }
+  ]
+}

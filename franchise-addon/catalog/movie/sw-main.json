@@ -1,0 +1,76 @@
+{
+  "metas": [
+    {
+      "id": "tt0120915",
+      "type": "movie",
+      "name": "Star Wars: Episode I - The Phantom Menace",
+      "releaseInfo": "1999",
+      "poster": "https://images.metahub.space/poster/small/tt0120915/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0121765",
+      "type": "movie",
+      "name": "Star Wars: Episode II - Attack of the Clones",
+      "releaseInfo": "2002",
+      "poster": "https://images.metahub.space/poster/small/tt0121765/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0121766",
+      "type": "movie",
+      "name": "Star Wars: Episode III - Revenge of the Sith",
+      "releaseInfo": "2005",
+      "poster": "https://images.metahub.space/poster/small/tt0121766/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0076759",
+      "type": "movie",
+      "name": "Star Wars: Episode IV - A New Hope",
+      "releaseInfo": "1977",
+      "poster": "https://images.metahub.space/poster/small/tt0076759/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0080684",
+      "type": "movie",
+      "name": "Star Wars: Episode V - The Empire Strikes Back",
+      "releaseInfo": "1980",
+      "poster": "https://images.metahub.space/poster/small/tt0080684/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0086190",
+      "type": "movie",
+      "name": "Star Wars: Episode VI - Return of the Jedi",
+      "releaseInfo": "1983",
+      "poster": "https://images.metahub.space/poster/small/tt0086190/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2488496",
+      "type": "movie",
+      "name": "Star Wars: Episode VII - The Force Awakens",
+      "releaseInfo": "2015",
+      "poster": "https://images.metahub.space/poster/small/tt2488496/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2527336",
+      "type": "movie",
+      "name": "Star Wars: Episode VIII - The Last Jedi",
+      "releaseInfo": "2017",
+      "poster": "https://images.metahub.space/poster/small/tt2527336/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2527338",
+      "type": "movie",
+      "name": "Star Wars: Episode IX - The Rise of Skywalker",
+      "releaseInfo": "2019",
+      "poster": "https://images.metahub.space/poster/small/tt2527338/img",
+      "posterShape": "poster"
+    }
+  ]
+}

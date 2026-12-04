@@ -1,0 +1,28 @@
+{
+  "metas": [
+    {
+      "id": "tt0139774",
+      "type": "series",
+      "name": "Dragon Ball GT",
+      "releaseInfo": "1996",
+      "poster": "https://images.metahub.space/poster/small/tt0139774/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1409055",
+      "type": "series",
+      "name": "Dragon Ball Z Kai",
+      "releaseInfo": "2009",
+      "poster": "https://images.metahub.space/poster/small/tt1409055/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt39395275",
+      "type": "series",
+      "name": "Dragon Ball Super: Beerus",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt39395275/img",
+      "posterShape": "poster"
+    }
+  ]
+}

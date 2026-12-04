@@ -1,0 +1,28 @@
+{
+  "metas": [
+    {
+      "id": "tt0903624",
+      "type": "movie",
+      "name": "The Hobbit: An Unexpected Journey",
+      "releaseInfo": "2012",
+      "poster": "https://images.metahub.space/poster/small/tt0903624/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1170358",
+      "type": "movie",
+      "name": "The Hobbit: The Desolation of Smaug",
+      "releaseInfo": "2013",
+      "poster": "https://images.metahub.space/poster/small/tt1170358/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2310332",
+      "type": "movie",
+      "name": "The Hobbit: The Battle of the Five Armies",
+      "releaseInfo": "2014",
+      "poster": "https://images.metahub.space/poster/small/tt2310332/img",
+      "posterShape": "poster"
+    }
+  ]
+}

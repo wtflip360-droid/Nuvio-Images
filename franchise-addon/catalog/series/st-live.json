@@ -1,0 +1,84 @@
+{
+  "metas": [
+    {
+      "id": "tt0060028",
+      "type": "series",
+      "name": "Star Trek",
+      "releaseInfo": "1966",
+      "poster": "https://images.metahub.space/poster/small/tt0060028/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0092455",
+      "type": "series",
+      "name": "Star Trek: The Next Generation",
+      "releaseInfo": "1987",
+      "poster": "https://images.metahub.space/poster/small/tt0092455/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0106145",
+      "type": "series",
+      "name": "Star Trek: Deep Space Nine",
+      "releaseInfo": "1993",
+      "poster": "https://images.metahub.space/poster/small/tt0106145/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0112178",
+      "type": "series",
+      "name": "Star Trek: Voyager",
+      "releaseInfo": "1995",
+      "poster": "https://images.metahub.space/poster/small/tt0112178/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0244365",
+      "type": "series",
+      "name": "Star Trek: Enterprise",
+      "releaseInfo": "2001",
+      "poster": "https://images.metahub.space/poster/small/tt0244365/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5171438",
+      "type": "series",
+      "name": "Star Trek: Discovery",
+      "releaseInfo": "2017",
+      "poster": "https://images.metahub.space/poster/small/tt5171438/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9059594",
+      "type": "series",
+      "name": "Star Trek: Short Treks",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/small/tt9059594/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt8806524",
+      "type": "series",
+      "name": "Star Trek: Picard",
+      "releaseInfo": "2020",
+      "poster": "https://images.metahub.space/poster/small/tt8806524/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt12327578",
+      "type": "series",
+      "name": "Star Trek: Strange New Worlds",
+      "releaseInfo": "2022",
+      "poster": "https://images.metahub.space/poster/small/tt12327578/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt8622160",
+      "type": "series",
+      "name": "Star Trek: Starfleet Academy",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt8622160/img",
+      "posterShape": "poster"
+    }
+  ]
+}

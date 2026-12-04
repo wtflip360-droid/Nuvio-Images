@@ -1,0 +1,36 @@
+{
+  "metas": [
+    {
+      "id": "tt0092007",
+      "type": "movie",
+      "name": "Star Trek IV: The Voyage Home",
+      "releaseInfo": "1986",
+      "poster": "https://images.metahub.space/poster/small/tt0092007/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0796366",
+      "type": "movie",
+      "name": "Star Trek",
+      "releaseInfo": "2009",
+      "poster": "https://images.metahub.space/poster/small/tt0796366/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1408101",
+      "type": "movie",
+      "name": "Star Trek Into Darkness",
+      "releaseInfo": "2013",
+      "poster": "https://images.metahub.space/poster/small/tt1408101/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2660888",
+      "type": "movie",
+      "name": "Star Trek Beyond",
+      "releaseInfo": "2016",
+      "poster": "https://images.metahub.space/poster/small/tt2660888/img",
+      "posterShape": "poster"
+    }
+  ]
+}
