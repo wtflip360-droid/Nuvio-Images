@@ -20,6 +20,7 @@ def get(url,as_json=False):
             time.sleep(1.5*(n+1))
 def norm(s): return re.sub(r"[^a-z0-9]","",unicodedata.normalize("NFKD",s).encode("ascii","ignore").decode().lower())
 def year(m):
+    if m.get("canonicalYear"):return int(m["canonicalYear"])
     v=str(m.get("releaseInfo") or m.get("year") or m.get("released") or "")
     x=re.search(r"(?:18|19|20)\d{2}",v)
     return int(x[0]) if x else 0
@@ -53,7 +54,11 @@ def seed_match(seed,kind):
     title=parts[0]; y=int(parts[1]); kind=parts[2] if len(parts)>2 else kind
     if ident:
         m=meta(kind,ident)
-        return m if m and abs(year(m)-y)<=1 else None
+        if m:
+            # Explicit curated IDs are authoritative; keep original release year rather than dubbed release dates.
+            m["canonicalYear"]=y
+            m["canonicalName"]=title
+        return m
     candidates=search(kind,title)
     exact=[m for m in candidates if norm(m.get("name",""))==norm(title) and abs(year(m)-y)<=1]
     if not exact:
@@ -61,7 +66,11 @@ def seed_match(seed,kind):
         q=norm(title)
         exact=[m for m in candidates if year(m)==y and len(q)>10 and (q in norm(m.get("name","")) or norm(m.get("name","")) in q and len(norm(m.get("name","")))>10)]
     if len({m.get("id") for m in exact})!=1:return None
-    return meta(kind,exact[0]["id"])
+    m=meta(kind,exact[0]["id"])
+    if m:
+        m["canonicalYear"]=y
+        m["canonicalName"]=title
+    return m
 def upstream(url):
     ids=set()
     for p in range(8):
@@ -82,7 +91,7 @@ def upstream(url):
     if not ids:raise ValueError("No IMDb cards")
     return ids
 def preview(m):
-    return {"id":m["id"],"type":m["type"],"name":m["name"],"releaseInfo":str(year(m)),"poster":m.get("poster") or f"https://images.metahub.space/poster/medium/{m['id']}/img","posterShape":"poster"}
+    return {"id":m["id"],"type":m["type"],"name":m.get("canonicalName") or m["name"],"releaseInfo":str(year(m)),"poster":m.get("poster") or f"https://images.metahub.space/poster/medium/{m['id']}/img","posterShape":"poster"}
 def allow(m,r,seed=False):
     if not m or not released(m):return False
     if not r.get("mixed") and m["type"]!=r["type"]:return False
@@ -92,6 +101,7 @@ def allow(m,r,seed=False):
     if not seed and r.get("pattern") and not re.search(r["pattern"],name,re.I):return False
     if not seed and r.get("exclude") and re.search(r["exclude"],name,re.I):return False
     genres={str(g).lower() for g in m.get("genres",[])}
+    if seed and r.get("requireSeedGenre") and r["requireSeedGenre"].lower() not in genres:return False
     if not seed and r.get("genres") and not genres.intersection(g.lower() for g in r["genres"]):return False
     if not seed and genres.intersection(g.lower() for g in r.get("excludeGenres",[])):return False
     if not seed and r.get("minRuntime"):
@@ -133,11 +143,11 @@ for r in cfg["rows"]:
     for url in r["sources"]:
         for x in up[url]:
             m=metas.get(x)
-            if allow(m,r):out[(m["type"],m["id"])]=preview(m)
+            if allow(m,r):out.setdefault((m["type"],m["id"]),preview(m))
     if r.get("from"):
         for m in results.get(r["from"],[]):
             lo,hi=r.get("years",[0,9999])
-            if lo<=year(m)<=hi and (not r.get("fromPattern") or re.search(r["fromPattern"],m["name"],re.I)):
+            if lo<=year(m)<=hi and (not r.get("fromIds") or m["id"] in r["fromIds"]) and (not r.get("fromPattern") or re.search(r["fromPattern"],m["name"],re.I)):
                 out[(m["type"],m["id"])]=m
     for q in r.get("search",[]):
         for t in (["movie","series"] if r.get("mixed") else [kind]):
@@ -145,12 +155,12 @@ for r in cfg["rows"]:
                 if not re.search(r.get("searchPattern") or r.get("pattern") or r"$^",hit.get("name",""),re.I):continue
                 if r.get("searchExclude") and re.search(r["searchExclude"],hit.get("name",""),re.I):continue
                 m=metas.get((t,hit.get("id")))
-                if allow(m,r):out[(m["type"],m["id"])]=preview(m)
+                if allow(m,r):out.setdefault((m["type"],m["id"]),preview(m))
     items=list(out.values())
     if not r.get("ordered"):items.sort(key=lambda m:(year(m),m["name"].casefold(),m["id"]))
     # Never replace a previous good list with a partial result after a source outage.
     prior=json.loads(oldpath.read_text()).get("metas",[]) if oldpath.exists() else []
-    if prior and (not items or any(not up[u] for u in r["sources"]) or len(items)<len(prior)*.8):
+    if prior and (not items or any(not up[u] for u in r["sources"])):
         items=prior;state="retained previous snapshot"
     elif items:state="published"
     else:state="empty (not registered)"

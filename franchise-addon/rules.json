@@ -19,7 +19,7 @@
         "Man of Steel|2013",
         "Batman v Superman: Dawn of Justice|2016",
         "Suicide Squad|2016",
-        "Wonder Woman|2017",
+        "tt0451279|Wonder Woman|2017",
         "Justice League|2017",
         "Aquaman|2018",
         "Shazam!|2019",
@@ -50,26 +50,28 @@
       "name": "DC Animated Movie Universe",
       "type": "movie",
       "seed": [
-        "Justice League: The Flashpoint Paradox|2013",
-        "Justice League: War|2014",
-        "Son of Batman|2014",
-        "Justice League: Throne of Atlantis|2015",
-        "Batman vs. Robin|2015",
-        "Batman: Bad Blood|2016",
-        "Justice League vs. Teen Titans|2016",
-        "Justice League Dark|2017",
-        "Teen Titans: The Judas Contract|2017",
-        "Suicide Squad: Hell to Pay|2018",
-        "The Death of Superman|2018",
-        "Constantine: City of Demons - The Movie|2018",
-        "Reign of the Supermen|2019",
-        "Batman: Hush|2019",
-        "Wonder Woman: Bloodlines|2019",
-        "Justice League Dark: Apokolips War|2020"
+        "tt2820466|Justice League: The Flashpoint Paradox|2013",
+        "tt3060952|Justice League: War|2014",
+        "tt3139072|Son of Batman|2014",
+        "tt3878542|Justice League: Throne of Atlantis|2015",
+        "tt4324274|Batman vs. Robin|2015",
+        "tt4870838|Batman: Bad Blood|2016",
+        "tt5091548|Justice League vs. Teen Titans|2016",
+        "tt2494376|Justice League Dark|2017",
+        "tt6315800|Teen Titans: The Judas Contract|2017",
+        "tt7167602|Suicide Squad: Hell to Pay|2018",
+        "tt7167658|The Death of Superman|2018",
+        "tt9177882|Constantine: City of Demons - The Movie|2018",
+        "tt7167686|Reign of the Supermen|2019",
+        "tt8752440|Batman: Hush|2019",
+        "tt8752498|Wonder Woman: Bloodlines|2019",
+        "tt11079148|Justice League Dark: Apokolips War|2020"
       ],
       "sources": [],
       "pattern": "",
-      "exclude": ""
+      "exclude": "",
+      "requireSeedGenre": "Animation",
+      "ordered": true
     },
     {
       "folder": "DC Universe",
@@ -77,7 +79,7 @@
       "name": "Tomorrowverse",
       "type": "movie",
       "seed": [
-        "Superman: Man of Tomorrow|2020",
+        "tt11079116|Superman: Man of Tomorrow|2020",
         "Justice Society: World War II|2021",
         "Batman: The Long Halloween, Part One|2021",
         "Batman: The Long Halloween, Part Two|2021",
@@ -90,7 +92,9 @@
       ],
       "sources": [],
       "pattern": "",
-      "exclude": ""
+      "exclude": "",
+      "requireSeedGenre": "Animation",
+      "ordered": true
     },
     {
       "folder": "DC Universe",
@@ -503,6 +507,7 @@
       "name": "Documentaries and Specials",
       "type": "movie",
       "seed": [
+        "tt0301246|A Passage to Middle-earth: The Making of 'Lord of the Rings'|2001",
         "The Lord of the Rings: The Quest Fulfilled|2003",
         "The Lord of the Rings: The Making of the Movie Trilogy|2002",
         "J.R.R. Tolkien: Master of the Rings|2002",
@@ -590,14 +595,13 @@
       "pattern": "",
       "exclude": "",
       "from": "st-all",
-      "years": [
-        2009,
-        2016
-      ],
-      "search": [
-        "Star Trek"
-      ],
-      "searchPattern": "^star trek (4|iv)\\b"
+      "search": [],
+      "searchPattern": "^star trek (4|iv)\\b",
+      "fromIds": [
+        "tt0796366",
+        "tt1408101",
+        "tt2660888"
+      ]
     },
     {
       "folder": "Star Trek",
@@ -681,37 +685,37 @@
       "name": "All Animated Movies",
       "type": "movie",
       "seed": [
-        "Pokémon: The First Movie|1998",
-        "Pokémon the Movie 2000|1999",
-        "Pokémon 3: The Movie|2000",
-        "Pokémon 4Ever|2001",
-        "Pokémon Heroes|2002",
-        "Pokémon: Jirachi - Wish Maker|2003",
-        "Pokémon: Destiny Deoxys|2004",
-        "Pokémon: Lucario and the Mystery of Mew|2005",
-        "Pokémon Ranger and the Temple of the Sea|2006",
-        "Pokémon: The Rise of Darkrai|2007",
-        "Pokémon: Giratina and the Sky Warrior|2008",
-        "Pokémon: Arceus and the Jewel of Life|2009",
-        "Pokémon: Zoroark - Master of Illusions|2010",
-        "Pokémon the Movie: Black - Victini and Reshiram|2011",
-        "Pokémon the Movie: White - Victini and Zekrom|2011",
-        "Pokémon the Movie: Kyurem vs. the Sword of Justice|2012",
-        "Pokémon the Movie: Genesect and the Legend Awakened|2013",
-        "Pokémon the Movie: Diancie and the Cocoon of Destruction|2014",
-        "Pokémon the Movie: Hoopa and the Clash of Ages|2015",
-        "Pokémon the Movie: Volcanion and the Mechanical Marvel|2016",
-        "Pokémon the Movie: I Choose You!|2017",
-        "Pokémon the Movie: The Power of Us|2018",
-        "Pokémon: Mewtwo Strikes Back - Evolution|2019",
-        "Pokémon the Movie: Secrets of the Jungle|2020"
+        "tt0190641|Pokémon: The First Movie|1998",
+        "tt0210234|Pokémon the Movie 2000|1999",
+        "tt0235679|Pokémon 3: The Movie|2000",
+        "tt0287635|Pokémon 4Ever|2001",
+        "tt0347791|Pokémon Heroes|2002",
+        "tt0420076|Pokémon: Jirachi - Wish Maker|2003",
+        "tt0435286|Pokémon: Destiny Deoxys|2004",
+        "tt0875609|Pokémon: Lucario and the Mystery of Mew|2005",
+        "tt1000095|Pokémon Ranger and the Temple of the Sea|2006",
+        "tt1226251|Pokémon: The Rise of Darkrai|2007",
+        "tt1160525|Pokémon: Giratina and the Sky Warrior|2008",
+        "tt1468843|Pokémon: Arceus and the Jewel of Life|2009",
+        "tt1690470|Pokémon: Zoroark - Master of Illusions|2010",
+        "tt1961324|Pokémon the Movie: Black - Victini and Reshiram|2011",
+        "tt1739212|Pokémon the Movie: White - Victini and Zekrom|2011",
+        "tt2549540|Pokémon the Movie: Kyurem vs. the Sword of Justice|2012",
+        "tt3257582|Pokémon the Movie: Genesect and the Legend Awakened|2013",
+        "tt3918368|Pokémon the Movie: Diancie and the Cocoon of Destruction|2014",
+        "tt4503906|Pokémon the Movie: Hoopa and the Clash of Ages|2015",
+        "tt5889204|Pokémon the Movie: Volcanion and the Mechanical Marvel|2016",
+        "tt6595896|Pokémon the Movie: I Choose You!|2017",
+        "tt8108230|Pokémon the Movie: The Power of Us|2018",
+        "tt8856470|Pokémon: Mewtwo Strikes Back - Evolution|2019",
+        "tt11819890|Pokémon the Movie: Secrets of the Jungle|2020"
       ],
       "sources": [
         "https://mdblist.com/lists/tresevan/pokemon-movies",
         "https://mdblist.com/lists/commanderdarren/pokemon-movies"
       ],
       "pattern": "pok.mon",
-      "exclude": "trading card|trainer video|pikachu.*(vacation|rescue|winter|adventure|music squad)|documentary|detective pikachu",
+      "exclude": "trading card|trainer video|pikachu.*(vacation|rescue|winter|adventure|music squad)|documentary|detective pikachu|mewtwo returns|arceus chronicles",
       "genres": [
         "Animation"
       ],
@@ -719,7 +723,10 @@
         "Short",
         "Documentary"
       ],
-      "minRuntime": 55
+      "minRuntime": 55,
+      "excludeIds": [
+        "tt0304564"
+      ]
     },
     {
       "folder": "Pokémon",
@@ -731,9 +738,12 @@
       "pattern": "",
       "exclude": "",
       "from": "pk-all-films",
-      "years": [
-        1998,
-        2002
+      "fromIds": [
+        "tt0190641",
+        "tt0210234",
+        "tt0235679",
+        "tt0287635",
+        "tt0347791"
       ]
     },
     {
@@ -746,9 +756,11 @@
       "pattern": "",
       "exclude": "",
       "from": "pk-all-films",
-      "years": [
-        2003,
-        2006
+      "fromIds": [
+        "tt0420076",
+        "tt0435286",
+        "tt0875609",
+        "tt1000095"
       ]
     },
     {
@@ -761,9 +773,11 @@
       "pattern": "",
       "exclude": "",
       "from": "pk-all-films",
-      "years": [
-        2007,
-        2010
+      "fromIds": [
+        "tt1226251",
+        "tt1160525",
+        "tt1468843",
+        "tt1690470"
       ]
     },
     {
@@ -776,9 +790,11 @@
       "pattern": "",
       "exclude": "",
       "from": "pk-all-films",
-      "years": [
-        2011,
-        2013
+      "fromIds": [
+        "tt1961324",
+        "tt1739212",
+        "tt2549540",
+        "tt3257582"
       ]
     },
     {
@@ -791,9 +807,10 @@
       "pattern": "",
       "exclude": "",
       "from": "pk-all-films",
-      "years": [
-        2014,
-        2016
+      "fromIds": [
+        "tt3918368",
+        "tt4503906",
+        "tt5889204"
       ]
     },
     {
@@ -806,9 +823,11 @@
       "pattern": "",
       "exclude": "",
       "from": "pk-all-films",
-      "years": [
-        2017,
-        2020
+      "fromIds": [
+        "tt6595896",
+        "tt8108230",
+        "tt8856470",
+        "tt11819890"
       ]
     },
     {
@@ -817,7 +836,7 @@
       "name": "Spin-off Series",
       "type": "series",
       "seed": [
-        "Pokémon Chronicles|2002",
+        "tt1294022|Pokémon Chronicles|2002",
         "Pokémon Origins|2013",
         "Pokémon Generations|2016",
         "Pokémon: Twilight Wings|2020",
@@ -833,7 +852,7 @@
       "search": [
         "Pokémon"
       ],
-      "searchPattern": "^pok.mon",
+      "searchPattern": "^pok.mon.*(chronicles|origins|generations|twilight wings|evolutions|hisuian snow|paldean winds|concierge|path to the peak|mega evolution|trainer tour)$",
       "excludeIds": [
         "tt0168366"
       ],
@@ -850,13 +869,15 @@
       "sources": [],
       "pattern": "",
       "exclude": "",
-      "mixed": true,
-      "search": [
-        "Pokémon Detective Pikachu"
-      ],
+      "mixed": false,
+      "search": [],
       "searchPattern": "detective pikachu",
       "excludeGenres": [
         "Animation"
+      ],
+      "excludeIds": [
+        "tt8495002",
+        "tt9664112"
       ]
     },
     {
@@ -865,13 +886,13 @@
       "name": "Specials",
       "type": "movie",
       "seed": [
-        "Pokémon: Mewtwo Returns|2000",
-        "Pokémon: The Mastermind of Mirage Pokémon|2006",
-        "Pokémon: The Legend of Thunder!|2001",
-        "Pokémon: The Arceus Chronicles|2022",
-        "Pokémon: Pikachu's Vacation|1998",
-        "Pokémon: Pikachu's Rescue Adventure|1999",
-        "Pokémon: Pikachu & Pichu|2000"
+        "tt0304564|Pokémon: Mewtwo Returns|2000",
+        "tt1371721|The Mastermind of Mirage Pokémon|2006",
+        "tt21970564|Pokémon: The Arceus Chronicles|2022|series",
+        "tt0210233|Pokémon: Pikachu's Vacation|1998",
+        "tt0210235|Pokémon: Pikachu's Rescue Adventure|1999",
+        "tt0235680|Pikachu & Pichu|2000",
+        "Pokémon: The Legend of Thunder!|2001"
       ],
       "sources": [],
       "pattern": "",
@@ -890,14 +911,18 @@
       "type": "series",
       "seed": [
         "Dragon Ball|1986",
-        "Dragon Ball Z|1989",
+        "tt0121220|Dragon Ball Z|1989",
         "Dragon Ball Super|2015",
         "Dragon Ball Daima|2024"
       ],
       "sources": [],
       "pattern": "",
       "exclude": "",
-      "ordered": true
+      "ordered": true,
+      "search": [
+        "Dragon Ball Super"
+      ],
+      "searchPattern": "^dragon ball super.*galactic patrol"
     },
     {
       "folder": "Dragon Ball",
@@ -905,36 +930,42 @@
       "name": "All Dragon Ball Movies",
       "type": "movie",
       "seed": [
-        "Dragon Ball: Curse of the Blood Rubies|1986",
-        "Dragon Ball: Sleeping Princess in Devil's Castle|1987",
-        "Dragon Ball: Mystical Adventure|1988",
-        "Dragon Ball Z: Dead Zone|1989",
-        "Dragon Ball Z: The World's Strongest|1990",
-        "Dragon Ball Z: The Tree of Might|1990",
-        "Dragon Ball Z: Lord Slug|1991",
-        "Dragon Ball Z: Cooler's Revenge|1991",
-        "Dragon Ball Z: The Return of Cooler|1992",
-        "Dragon Ball Z: Super Android 13!|1992",
-        "Dragon Ball Z: Broly - The Legendary Super Saiyan|1993",
-        "Dragon Ball Z: Bojack Unbound|1993",
-        "Dragon Ball Z: Broly - Second Coming|1994",
-        "Dragon Ball Z: Bio-Broly|1994",
-        "Dragon Ball Z: Fusion Reborn|1995",
-        "Dragon Ball Z: Wrath of the Dragon|1995",
-        "Dragon Ball: The Path to Power|1996",
-        "Dragon Ball Z: Battle of Gods|2013",
-        "Dragon Ball Z: Resurrection 'F'|2015",
-        "Dragon Ball Super: Broly|2018",
-        "Dragon Ball Super: Super Hero|2022"
+        "tt0142251|Dragon Ball: Curse of the Blood Rubies|1986",
+        "tt0142249|Dragon Ball: Sleeping Princess in Devil's Castle|1987",
+        "tt0142248|Dragon Ball: Mystical Adventure|1988",
+        "tt0142235|Dragon Ball Z: Dead Zone|1989",
+        "tt0142240|Dragon Ball Z: The World's Strongest|1990",
+        "tt0142233|Dragon Ball Z: The Tree of Might|1990",
+        "tt0142244|Dragon Ball Z: Lord Slug|1991",
+        "tt1125254|Dragon Ball Z: Cooler's Revenge|1991",
+        "tt0142237|Dragon Ball Z: The Return of Cooler|1992",
+        "tt0142241|Dragon Ball Z: Super Android 13!|1992",
+        "tt0142242|Dragon Ball Z: Broly - The Legendary Super Saiyan|1993",
+        "tt0142238|Dragon Ball Z: Bojack Unbound|1993",
+        "tt0142239|Dragon Ball Z: Broly - Second Coming|1994",
+        "tt0142234|Dragon Ball Z: Bio-Broly|1994",
+        "tt0142236|Dragon Ball Z: Fusion Reborn|1995",
+        "tt0142243|Dragon Ball Z: Wrath of the Dragon|1995",
+        "tt0142250|Dragon Ball: The Path to Power|1996",
+        "tt2263944|Dragon Ball Z: Battle of Gods|2013",
+        "tt3819668|Dragon Ball Z: Resurrection 'F'|2015",
+        "tt7961060|Dragon Ball Super: Broly|2018",
+        "tt14614892|Dragon Ball Super: Super Hero|2022"
       ],
       "sources": [
         "https://mdblist.com/lists/tresevan/dragon-ball-movies",
         "https://mdblist.com/lists/kennyg10/dragon-ballzsuper-movies"
       ],
       "pattern": "^dragon ball",
-      "exclude": "bardock|history of trunks|hero.s legacy|plan to eradicate|yo!|episode of bardock|evolution|documentary|special|goku.*fire|goku.*traffic",
+      "exclude": "bardock|history of trunks|hero.s legacy|plan to eradicate|yo!|episode of bardock|evolution|documentary|special|goku.*fire|goku.*traffic|gaiden",
       "genres": [
         "Animation"
+      ],
+      "excludeIds": [
+        "tt1286785",
+        "tt1317478",
+        "tt4008518",
+        "tt2980736"
       ]
     },
     {
@@ -947,11 +978,12 @@
       "pattern": "",
       "exclude": "",
       "from": "db-all",
-      "years": [
-        1986,
-        1996
-      ],
-      "fromPattern": "^dragon ball(?! z| super| gt)"
+      "fromIds": [
+        "tt0142251",
+        "tt0142249",
+        "tt0142248",
+        "tt0142250"
+      ]
     },
     {
       "folder": "Dragon Ball",
@@ -963,7 +995,23 @@
       "pattern": "",
       "exclude": "",
       "from": "db-all",
-      "fromPattern": "^dragon ball z"
+      "fromIds": [
+        "tt0142235",
+        "tt0142240",
+        "tt0142233",
+        "tt0142244",
+        "tt1125254",
+        "tt0142237",
+        "tt0142241",
+        "tt0142242",
+        "tt0142238",
+        "tt0142239",
+        "tt0142234",
+        "tt0142236",
+        "tt0142243",
+        "tt2263944",
+        "tt3819668"
+      ]
     },
     {
       "folder": "Dragon Ball",
@@ -1036,10 +1084,10 @@
       "name": "OVAs",
       "type": "movie",
       "seed": [
-        "Dragon Ball Z: Plan to Eradicate the Saiyans|1993",
-        "Dragon Ball: Yo! Son Goku and His Friends Return!!|2008",
-        "Dragon Ball Z: Plan to Eradicate the Super Saiyans|2010",
-        "Dragon Ball: Episode of Bardock|2011"
+        "tt1286785|Dragon Ball Z Side Story: Plan to Eradicate the Saiyans|1993",
+        "tt1317478|Dragon Ball: The Return of Son Goku and Friends!|2008",
+        "tt4008518|Dragon Ball: Plan to Eradicate the Super Saiyans|2010",
+        "tt2980736|Dragon Ball: Episode of Bardock|2011"
       ],
       "sources": [],
       "pattern": "",
