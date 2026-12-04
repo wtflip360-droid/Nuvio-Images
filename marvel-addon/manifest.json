@@ -180,8 +180,8 @@
       "extra": []
     },
     {
-      "id": "studio-ghibli",
       "type": "movie",
+      "id": "studio-ghibli",
       "name": "Studio Ghibli Movies",
       "extra": []
     }
