@@ -1,0 +1,81 @@
+name: Apply catalogue presentation and logo corrections
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/catalog-presentation.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: normalize-logos
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - run: python -m pip install Pillow==11.3.0 CairoSVG==2.8.2 requests==2.32.5
+      - name: Apply catalogue naming, exclusions and vote-count sorting
+        run: python scripts/apply_catalog_presentation.py
+      - name: Replace only the two approved logos
+        run: |
+          python - <<'PY'
+          import hashlib,io,json,urllib.parse
+          import requests,cairosvg
+          from PIL import Image,ImageChops
+          from pathlib import Path
+          report=[]
+          for name,filename in [("Channel 4","Channel 4 logo 2004.svg"),("Star Wars","Star Wars Yellow Logo.svg")]:
+              fn=filename.replace(" ","_")
+              h=hashlib.md5(fn.encode()).hexdigest()
+              url=f"https://upload.wikimedia.org/wikipedia/commons/{h[0]}/{h[:2]}/{urllib.parse.quote(fn,safe='')}"
+              r=requests.get(url,headers={"User-Agent":"NuvioPersonalArtwork/1.0 (https://github.com/wtflip360-droid/Nuvio-Images)"},timeout=40)
+              r.raise_for_status()
+              im=Image.open(io.BytesIO(cairosvg.svg2png(bytestring=r.content,output_width=2212))).convert("RGBA")
+              if name=="Channel 4":
+                  # Extract only the white numeral; black backdrop, if present, becomes transparent.
+                  mask=ImageChops.multiply(im.convert("L"),im.getchannel("A"))
+                  mask=mask.point(lambda x:0 if x<25 else x)
+                  im=Image.new("RGBA",im.size,(255,255,255,0))
+                  im.putalpha(mask)
+              else:
+                  # Preserve yellow glyphs, excluding any opaque neutral background.
+                  px=im.load()
+                  for y in range(im.height):
+                      for x in range(im.width):
+                          r,g,b,a=px[x,y]
+                          if a and (r<100 or g<65 or r-b<35 or g-b<20):
+                              px[x,y]=(0,0,0,0)
+              a=im.getchannel("A")
+              box=a.getbbox()
+              assert box and a.getextrema()[0]==0,(name,"missing transparency")
+              trim=a.crop(box); coverage=sum(trim.histogram()[128:])/(trim.width*trim.height)
+              assert .08<coverage<.85,(name,"not a transparent glyph",coverage)
+              im.save(Path("Logos")/(name+".png"))
+              report.append({"name":name,"source":url,"commons":"https://commons.wikimedia.org/wiki/File:"+urllib.parse.quote(fn),"opaque_fraction_in_trim":round(coverage,4),"trim":list(box)})
+              print("LOGO VERIFIED",name,coverage,flush=True)
+          Path("logo-correction-report.json").write_text(json.dumps(report,indent=2)+"\n")
+          PY
+          python scripts/normalize_logos.py
+      - name: Validate and publish
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from PIL import Image
+          for p in ("marvel-addon","anime-addon","franchise-addon"):
+              m=json.loads((Path(p)/"manifest.json").read_text())
+              for c in m["catalogs"]:
+                  assert c["name"].endswith(("Movie","Movies","Series")),c
+                  assert json.loads((Path(p)/"catalog"/c["type"]/(c["id"]+".json")).read_text())["metas"]
+          for n in ("Channel 4","Star Wars"):
+              with Image.open(Path("Logos")/(n+".png")) as im:
+                  assert im.size==(2292,1382) and im.mode=="RGBA" and im.getchannel("A").getextrema()[0]==0
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add marvel-addon anime-addon franchise-addon 'Logos/Channel 4.png' 'Logos/Star Wars.png' logo-standard.json logo-correction-report.json
+          if ! git diff --cached --quiet; then git commit -m "Publish approved catalogue labels, rankings, exclusions and corrected logos"; git pull --rebase origin main; git push; fi
