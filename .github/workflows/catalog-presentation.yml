@@ -28,7 +28,7 @@ jobs:
           from PIL import Image,ImageChops
           from pathlib import Path
           report=[]
-          for name,filename in [("Channel 4","Channel 4 logo 2004.svg"),("Star Wars","Star Wars Yellow Logo.svg")]:
+          for name,filename in [("Channel 4","Channel 4 Logo 2023.svg"),("Star Wars","Star Wars Yellow Logo.svg")]:
               fn=filename.replace(" ","_")
               h=hashlib.md5(fn.encode()).hexdigest()
               url=f"https://upload.wikimedia.org/wikipedia/commons/{h[0]}/{h[:2]}/{urllib.parse.quote(fn,safe='')}"
@@ -37,8 +37,9 @@ jobs:
               im=Image.open(io.BytesIO(cairosvg.svg2png(bytestring=r.content,output_width=2212))).convert("RGBA")
               if name=="Channel 4":
                   # Extract only the white numeral; black backdrop, if present, becomes transparent.
-                  mask=ImageChops.multiply(im.convert("L"),im.getchannel("A"))
-                  mask=mask.point(lambda x:0 if x<25 else x)
+                  # The current logo is black on bright green. Isolate the dark numeral, not its backing.
+                  mx=ImageChops.lighter(ImageChops.lighter(im.getchannel("R"),im.getchannel("G")),im.getchannel("B"))
+                  mask=ImageChops.multiply(mx.point(lambda v:255 if v<50 else max(0,round((130-v)*255/80)) if v<130 else 0),im.getchannel("A"))
                   im=Image.new("RGBA",im.size,(255,255,255,0))
                   im.putalpha(mask)
               else:
