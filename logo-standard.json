@@ -249,6 +249,36 @@
       ],
       "sha256": "5488475d7aa335d8d96937dddd93dbf28bf58f950ce9751cc5d4c865d50e62d9"
     },
+    "Logos/Crunchyroll.png": {
+      "pretrim": [
+        600,
+        336
+      ],
+      "trim_box": [
+        0,
+        0,
+        600,
+        336
+      ],
+      "trimmed": [
+        600,
+        336
+      ],
+      "resized": [
+        2212,
+        1239
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 71,
+      "bottom": 72,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "4361c672126053e0bef48f8b3a464ed8c8653fdfdcb10837c86f1ff67e9f542e"
+    },
     "Logos/Disney+.png": {
       "pretrim": [
         2252,
