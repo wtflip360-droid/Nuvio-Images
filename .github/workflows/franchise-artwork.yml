@@ -1,0 +1,80 @@
+name: Publish franchise artwork
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/franchise-artwork.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: normalize-logos
+  cancel-in-progress: false
+jobs:
+  artwork:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - run: python -m pip install Pillow==11.3.0 CairoSVG==2.8.2 requests==2.32.5
+      - run: |
+          python - <<'PY'
+          import hashlib, io, json, time, urllib.parse
+          from pathlib import Path
+          import requests,cairosvg
+          from PIL import Image,ImageOps
+          HEAD={"User-Agent":"NuvioPersonalArtwork/1.0 (https://github.com/wtflip360-droid/Nuvio-Images)"}
+          def get(url):
+              for i in range(3):
+                  try:
+                      r=requests.get(url,headers=HEAD,timeout=25)
+                      r.raise_for_status()
+                      return r
+                  except requests.RequestException:
+                      if i==2:raise
+                      time.sleep(2*(i+1))
+          specs=[
+            ("DC Universe","DC Comics 2024.svg","movie","tt2975590"),
+            ("Star Wars","Star Wars Logo.svg","movie","tt0076759"),
+            ("Wizarding World","Wizarding World logo.svg","movie","tt0241527"),
+            ("Middle Earth","The Lord of the Rings logo.svg","movie","tt0120737"),
+            ("Star Trek","Star Trek text logo.svg","movie","tt0796366"),
+            ("Pokémon","International Pokémon logo.svg","series","tt0168366"),
+            ("Dragon Ball","Dragonball Anime-Serie Original-Logo.svg","series","tt0214341"),
+          ]
+          report=[]
+          for name,filename,kind,ident in specs:
+              try:
+                  fn=filename.replace(" ","_")
+                  h=hashlib.md5(fn.encode()).hexdigest()
+                  url=f"https://upload.wikimedia.org/wikipedia/commons/{h[0]}/{h[:2]}/{urllib.parse.quote(fn,safe='')}"
+                  svg=get(url).content
+                  im=Image.open(io.BytesIO(cairosvg.svg2png(bytestring=svg,output_width=2212))).convert("RGBA")
+                  assert im.getchannel("A").getbbox()
+                  opaque=[p for p in im.getdata() if p[3]>200]
+                  assert opaque
+                  lightened=sum(max(p[:3]) for p in opaque)/len(opaque)<100
+                  if lightened:
+                      light=Image.new("RGBA",im.size,(255,255,255,0))
+                      light.putalpha(im.getchannel("A"));im=light
+                  im.save(Path("Logos")/(name+".png"))
+                  m=get(f"https://v3-cinemeta.strem.io/meta/{kind}/{ident}.json").json()["meta"]
+                  assert m["id"]==ident
+                  bg=m["background"]
+                  pic=Image.open(io.BytesIO(get(bg).content)).convert("RGB")
+                  assert pic.width>=720 and pic.width>pic.height
+                  ImageOps.fit(pic,(1920,1080),method=Image.Resampling.LANCZOS).save(Path("Backgrounds")/(name+".jpg"),quality=92)
+                  report.append({"name":name,"logo":"https://commons.wikimedia.org/wiki/File:"+urllib.parse.quote(fn),"source":url,"lightened":lightened,"background_title":m["name"],"background":bg,"status":"ready"})
+              except Exception as e:
+                  report.append({"name":name,"status":"error","error":str(e)[:250]})
+              print(report[-1],flush=True)
+          Path("franchise-artwork-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
+          PY
+          python scripts/normalize_logos.py
+      - name: Publish artwork
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Logos Backgrounds logo-standard.json franchise-artwork-report.json
+          if ! git diff --cached --quiet; then git commit -m "Publish franchise folder artwork"; git pull --rebase origin main; git push; fi
