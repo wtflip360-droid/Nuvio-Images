@@ -1,0 +1,1053 @@
+{
+  "version": "1.0.0",
+  "folders": [
+    "DC Universe",
+    "Star Wars",
+    "Wizarding World",
+    "Middle Earth",
+    "Star Trek",
+    "Pokémon",
+    "Dragon Ball"
+  ],
+  "rows": [
+    {
+      "folder": "DC Universe",
+      "id": "dc-main-movies",
+      "name": "DC Extended Universe Movies",
+      "type": "movie",
+      "seed": [
+        "Man of Steel|2013",
+        "Batman v Superman: Dawn of Justice|2016",
+        "Suicide Squad|2016",
+        "Wonder Woman|2017",
+        "Justice League|2017",
+        "Aquaman|2018",
+        "Shazam!|2019",
+        "Birds of Prey|2020",
+        "Wonder Woman 1984|2020",
+        "Zack Snyder's Justice League|2021",
+        "The Suicide Squad|2021",
+        "Black Adam|2022",
+        "Shazam! Fury of the Gods|2023",
+        "The Flash|2023",
+        "Blue Beetle|2023",
+        "Aquaman and the Lost Kingdom|2023",
+        "Superman|2025"
+      ],
+      "sources": [
+        "https://mdblist.com/franchises/dc-extended-universe/",
+        "https://mdblist.com/franchises/dc-universe/"
+      ],
+      "pattern": "",
+      "exclude": "documentary|making of",
+      "excludeGenres": [
+        "Documentary"
+      ]
+    },
+    {
+      "folder": "DC Universe",
+      "id": "dc-dcamu",
+      "name": "DC Animated Movie Universe",
+      "type": "movie",
+      "seed": [
+        "Justice League: The Flashpoint Paradox|2013",
+        "Justice League: War|2014",
+        "Son of Batman|2014",
+        "Justice League: Throne of Atlantis|2015",
+        "Batman vs. Robin|2015",
+        "Batman: Bad Blood|2016",
+        "Justice League vs. Teen Titans|2016",
+        "Justice League Dark|2017",
+        "Teen Titans: The Judas Contract|2017",
+        "Suicide Squad: Hell to Pay|2018",
+        "The Death of Superman|2018",
+        "Constantine: City of Demons - The Movie|2018",
+        "Reign of the Supermen|2019",
+        "Batman: Hush|2019",
+        "Wonder Woman: Bloodlines|2019",
+        "Justice League Dark: Apokolips War|2020"
+      ],
+      "sources": [],
+      "pattern": "",
+      "exclude": ""
+    },
+    {
+      "folder": "DC Universe",
+      "id": "dc-tomorrowverse",
+      "name": "Tomorrowverse",
+      "type": "movie",
+      "seed": [
+        "Superman: Man of Tomorrow|2020",
+        "Justice Society: World War II|2021",
+        "Batman: The Long Halloween, Part One|2021",
+        "Batman: The Long Halloween, Part Two|2021",
+        "Green Lantern: Beware My Power|2022",
+        "Legion of Super-Heroes|2023",
+        "Justice League: Warworld|2023",
+        "Justice League: Crisis on Infinite Earths Part One|2024",
+        "Justice League: Crisis on Infinite Earths Part Two|2024",
+        "Justice League: Crisis on Infinite Earths Part Three|2024"
+      ],
+      "sources": [],
+      "pattern": "",
+      "exclude": ""
+    },
+    {
+      "folder": "DC Universe",
+      "id": "dc-live-series",
+      "name": "DC Live Action Series",
+      "type": "series",
+      "seed": [
+        "Adventures of Superman|1952",
+        "Batman|1966",
+        "Wonder Woman|1975",
+        "Superboy|1988",
+        "The Flash|1990",
+        "Lois & Clark: The New Adventures of Superman|1993",
+        "Smallville|2001",
+        "Birds of Prey|2002",
+        "Arrow|2012",
+        "Gotham|2014",
+        "The Flash|2014",
+        "Constantine|2014",
+        "Supergirl|2015",
+        "Legends of Tomorrow|2016",
+        "Lucifer|2016",
+        "Black Lightning|2018",
+        "Titans|2018",
+        "Doom Patrol|2019",
+        "Swamp Thing|2019",
+        "Batwoman|2019",
+        "Stargirl|2020",
+        "Superman & Lois|2021",
+        "Peacemaker|2022",
+        "The Sandman|2022",
+        "Gotham Knights|2023",
+        "The Penguin|2024"
+      ],
+      "sources": [
+        "https://mdblist.com/lists/vcalsado/dc-universe-series"
+      ],
+      "pattern": "",
+      "exclude": "documentary|making of",
+      "excludeGenres": [
+        "Animation",
+        "Documentary",
+        "Reality-TV"
+      ]
+    },
+    {
+      "folder": "DC Universe",
+      "id": "dc-animated-series",
+      "name": "DC Animated Series",
+      "type": "series",
+      "seed": [
+        "Super Friends|1973",
+        "Batman: The Animated Series|1992",
+        "Superman: The Animated Series|1996",
+        "The New Batman Adventures|1997",
+        "Batman Beyond|1999",
+        "Static Shock|2000",
+        "Justice League|2001",
+        "Teen Titans|2003",
+        "Justice League Unlimited|2004",
+        "The Batman|2004",
+        "Legion of Super Heroes|2006",
+        "Batman: The Brave and the Bold|2008",
+        "Young Justice|2010",
+        "Green Lantern: The Animated Series|2011",
+        "Teen Titans Go!|2013",
+        "Beware the Batman|2013",
+        "Justice League Action|2016",
+        "Harley Quinn|2019",
+        "DC Super Hero Girls|2019",
+        "My Adventures with Superman|2023",
+        "Batman: Caped Crusader|2024",
+        "Creature Commandos|2024"
+      ],
+      "sources": [
+        "https://mdblist.com/lists/vcalsado/dc-universe-series"
+      ],
+      "pattern": "",
+      "exclude": "documentary",
+      "genres": [
+        "Animation"
+      ]
+    },
+    {
+      "folder": "DC Universe",
+      "id": "dc-batman",
+      "name": "Batman Movies",
+      "type": "movie",
+      "seed": [
+        "Batman|1966",
+        "Batman|1989",
+        "Batman Returns|1992",
+        "Batman: Mask of the Phantasm|1993",
+        "Batman Forever|1995",
+        "Batman & Robin|1997",
+        "Batman Begins|2005",
+        "The Dark Knight|2008",
+        "The Dark Knight Rises|2012",
+        "Batman v Superman: Dawn of Justice|2016",
+        "The LEGO Batman Movie|2017",
+        "The Batman|2022"
+      ],
+      "sources": [
+        "https://mdblist.com/franchises/batman-all-films/",
+        "https://mdblist.com/lists/drazzilb/batman-universe"
+      ],
+      "pattern": "batman|dark knight",
+      "exclude": "documentary|making of|behind the scenes",
+      "excludeGenres": [
+        "Documentary"
+      ]
+    },
+    {
+      "folder": "DC Universe",
+      "id": "dc-superman",
+      "name": "Superman Movies",
+      "type": "movie",
+      "seed": [
+        "Superman|1978",
+        "Superman II|1980",
+        "Superman III|1983",
+        "Superman IV: The Quest for Peace|1987",
+        "Superman Returns|2006",
+        "Man of Steel|2013",
+        "Batman v Superman: Dawn of Justice|2016",
+        "Superman|2025"
+      ],
+      "sources": [
+        "https://mdblist.com/franchises/superman/",
+        "https://mdblist.com/franchises/dc-universe/"
+      ],
+      "pattern": "superman|man of steel",
+      "exclude": "documentary|making of",
+      "excludeGenres": [
+        "Documentary"
+      ]
+    },
+    {
+      "folder": "Star Wars",
+      "id": "sw-main",
+      "name": "Star Wars",
+      "type": "movie",
+      "seed": [
+        "tt0120915|Star Wars: Episode I - The Phantom Menace|1999",
+        "tt0121765|Star Wars: Episode II - Attack of the Clones|2002",
+        "tt0121766|Star Wars: Episode III - Revenge of the Sith|2005",
+        "tt0076759|Star Wars|1977",
+        "tt0080684|The Empire Strikes Back|1980",
+        "tt0086190|Return of the Jedi|1983",
+        "tt2488496|Star Wars: The Force Awakens|2015",
+        "tt2527336|Star Wars: The Last Jedi|2017",
+        "tt2527338|Star Wars: The Rise of Skywalker|2019"
+      ],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "ordered": true
+    },
+    {
+      "folder": "Star Wars",
+      "id": "sw-standalones",
+      "name": "Star Wars Standalones",
+      "type": "movie",
+      "seed": [
+        "Star Wars: The Clone Wars|2008",
+        "Rogue One: A Star Wars Story|2016",
+        "Solo: A Star Wars Story|2018"
+      ],
+      "sources": [
+        "https://mdblist.com/franchises/star-wars-universe/"
+      ],
+      "pattern": "",
+      "exclude": "lego|episode [ivx]+\\b|holiday special|documentary|making of",
+      "excludeIds": [
+        "tt0120915",
+        "tt0121765",
+        "tt0121766",
+        "tt0076759",
+        "tt0080684",
+        "tt0086190",
+        "tt2488496",
+        "tt2527336",
+        "tt2527338"
+      ],
+      "excludeGenres": [
+        "Documentary",
+        "Short"
+      ]
+    },
+    {
+      "folder": "Star Wars",
+      "id": "sw-live",
+      "name": "Live Action Series",
+      "type": "series",
+      "seed": [
+        "The Mandalorian|2019",
+        "The Book of Boba Fett|2021",
+        "Obi-Wan Kenobi|2022",
+        "Andor|2022",
+        "Ahsoka|2023",
+        "The Acolyte|2024",
+        "Star Wars: Skeleton Crew|2024"
+      ],
+      "sources": [
+        "https://mdblist.com/lists/pawdog/star-wars-tv-series-collection"
+      ],
+      "pattern": "",
+      "exclude": "lego|gallery|documentary|making of",
+      "excludeGenres": [
+        "Animation",
+        "Documentary"
+      ]
+    },
+    {
+      "folder": "Star Wars",
+      "id": "sw-animation",
+      "name": "Animated Series",
+      "type": "series",
+      "seed": [
+        "Star Wars: Droids|1985",
+        "Star Wars: Ewoks|1985",
+        "Star Wars: Clone Wars|2003",
+        "Star Wars: The Clone Wars|2008",
+        "Star Wars Rebels|2014",
+        "Star Wars Resistance|2018",
+        "Star Wars: The Bad Batch|2021",
+        "Star Wars: Visions|2021",
+        "Star Wars: Tales of the Jedi|2022",
+        "Star Wars: Young Jedi Adventures|2023",
+        "Star Wars: Tales of the Empire|2024",
+        "Star Wars: Tales of the Underworld|2025"
+      ],
+      "sources": [
+        "https://mdblist.com/lists/pawdog/star-wars-tv-series-collection"
+      ],
+      "pattern": "",
+      "exclude": "lego|gallery",
+      "genres": [
+        "Animation"
+      ]
+    },
+    {
+      "folder": "Star Wars",
+      "id": "sw-lego",
+      "name": "LEGO Star Wars",
+      "type": "series",
+      "seed": [
+        "LEGO Star Wars: The Yoda Chronicles|2013",
+        "LEGO Star Wars: Droid Tales|2015",
+        "LEGO Star Wars: The Freemaker Adventures|2016",
+        "LEGO Star Wars: All-Stars|2018",
+        "LEGO Star Wars: Rebuild the Galaxy|2024",
+        "The LEGO Star Wars Holiday Special|2020|movie",
+        "LEGO Star Wars Terrifying Tales|2021|movie",
+        "LEGO Star Wars Summer Vacation|2022|movie"
+      ],
+      "sources": [
+        "https://mdblist.com/lists/pawdog/star-wars-tv-series-collection",
+        "https://mdblist.com/lists/gillanogilvie/everything-star-wars"
+      ],
+      "pattern": "lego.*star wars",
+      "exclude": "",
+      "mixed": true
+    },
+    {
+      "folder": "Wizarding World",
+      "id": "ww-harry-potter",
+      "name": "Harry Potter",
+      "type": "movie",
+      "seed": [
+        "tt0241527|Harry Potter and the Sorcerer's Stone|2001",
+        "tt0295297|Harry Potter and the Chamber of Secrets|2002",
+        "tt0304141|Harry Potter and the Prisoner of Azkaban|2004",
+        "tt0330373|Harry Potter and the Goblet of Fire|2005",
+        "tt0373889|Harry Potter and the Order of the Phoenix|2007",
+        "tt0417741|Harry Potter and the Half-Blood Prince|2009",
+        "tt0926084|Harry Potter and the Deathly Hallows: Part 1|2010",
+        "tt1201607|Harry Potter and the Deathly Hallows: Part 2|2011"
+      ],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "ordered": true
+    },
+    {
+      "folder": "Wizarding World",
+      "id": "ww-beasts",
+      "name": "Fantastic Beasts",
+      "type": "movie",
+      "seed": [
+        "tt3183660|Fantastic Beasts and Where to Find Them|2016",
+        "tt4123430|Fantastic Beasts: The Crimes of Grindelwald|2018",
+        "tt4123432|Fantastic Beasts: The Secrets of Dumbledore|2022"
+      ],
+      "sources": [
+        "https://mdblist.com/franchises/wizarding-world/"
+      ],
+      "pattern": "fantastic beasts",
+      "exclude": "documentary|making of",
+      "excludeGenres": [
+        "Documentary"
+      ]
+    },
+    {
+      "folder": "Wizarding World",
+      "id": "ww-harry-series",
+      "name": "Harry Potter Series",
+      "type": "series",
+      "seed": [],
+      "sources": [],
+      "pattern": "^harry potter$",
+      "exclude": "",
+      "search": [
+        "Harry Potter"
+      ],
+      "earliest": 2026,
+      "optional": true
+    },
+    {
+      "folder": "Wizarding World",
+      "id": "ww-specials",
+      "name": "Documentaries and Specials",
+      "type": "movie",
+      "seed": [
+        "Harry Potter 20th Anniversary: Return to Hogwarts|2022",
+        "Harry Potter: A History of Magic|2017",
+        "Creating the World of Harry Potter, Part 1: The Magic Begins|2009",
+        "Harry Potter: Hogwarts Tournament of Houses|2021|series",
+        "Harry Potter: Wizards of Baking|2024|series"
+      ],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "mixed": true,
+      "search": [
+        "Harry Potter"
+      ],
+      "searchPattern": "return to hogwarts|history of magic|creating the world of harry potter|hogwarts tournament|wizards of baking|behind the magic"
+    },
+    {
+      "folder": "Middle Earth",
+      "id": "me-lotr",
+      "name": "The Lord of the Rings",
+      "type": "movie",
+      "seed": [
+        "tt0120737|The Lord of the Rings: The Fellowship of the Ring|2001",
+        "tt0167261|The Lord of the Rings: The Two Towers|2002",
+        "tt0167260|The Lord of the Rings: The Return of the King|2003"
+      ],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "ordered": true
+    },
+    {
+      "folder": "Middle Earth",
+      "id": "me-hobbit",
+      "name": "The Hobbit",
+      "type": "movie",
+      "seed": [
+        "tt0903624|The Hobbit: An Unexpected Journey|2012",
+        "tt1170358|The Hobbit: The Desolation of Smaug|2013",
+        "tt2310332|The Hobbit: The Battle of the Five Armies|2014"
+      ],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "ordered": true
+    },
+    {
+      "folder": "Middle Earth",
+      "id": "me-animated",
+      "name": "Animated Movies",
+      "type": "movie",
+      "seed": [
+        "The Hobbit|1977",
+        "The Lord of the Rings|1978",
+        "The Return of the King|1980",
+        "The Lord of the Rings: The War of the Rohirrim|2024"
+      ],
+      "sources": [
+        "https://mdblist.com/lists/andyhawks/universe-middle-earth"
+      ],
+      "pattern": "",
+      "exclude": "",
+      "genres": [
+        "Animation"
+      ]
+    },
+    {
+      "folder": "Middle Earth",
+      "id": "me-series",
+      "name": "Middle Earth Series",
+      "type": "series",
+      "seed": [
+        "tt7631058|The Lord of the Rings: The Rings of Power|2022"
+      ],
+      "sources": [
+        "https://mdblist.com/lists/andyhawks/universe-middle-earth"
+      ],
+      "pattern": "lord of the rings|middle.earth|hobbit",
+      "exclude": "documentary",
+      "excludeGenres": [
+        "Documentary"
+      ]
+    },
+    {
+      "folder": "Middle Earth",
+      "id": "me-specials",
+      "name": "Documentaries and Specials",
+      "type": "movie",
+      "seed": [
+        "The Lord of the Rings: The Quest Fulfilled|2003",
+        "The Lord of the Rings: The Making of the Movie Trilogy|2002",
+        "J.R.R. Tolkien: Master of the Rings|2002",
+        "The Lord of the Rings: The Rings of Power Global Fan Screening|2022"
+      ],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "mixed": true,
+      "search": [
+        "The Lord of the Rings documentary",
+        "The Hobbit documentary"
+      ],
+      "searchPattern": "making of|behind the scenes|quest fulfilled|master of the rings|journey through middle"
+    },
+    {
+      "folder": "Star Trek",
+      "id": "st-all",
+      "name": "All Star Trek Movies",
+      "type": "movie",
+      "seed": [
+        "Star Trek: The Motion Picture|1979",
+        "Star Trek II: The Wrath of Khan|1982",
+        "Star Trek III: The Search for Spock|1984",
+        "Star Trek IV: The Voyage Home|1986",
+        "Star Trek V: The Final Frontier|1989",
+        "Star Trek VI: The Undiscovered Country|1991",
+        "Star Trek Generations|1994",
+        "Star Trek: First Contact|1996",
+        "Star Trek: Insurrection|1998",
+        "Star Trek: Nemesis|2002",
+        "Star Trek|2009",
+        "Star Trek Into Darkness|2013",
+        "Star Trek Beyond|2016",
+        "Star Trek: Section 31|2025"
+      ],
+      "sources": [
+        "https://mdblist.com/franchises/star-trek-all-films/",
+        "https://mdblist.com/lists/drazzilb/star-trek-universe"
+      ],
+      "pattern": "^star trek",
+      "exclude": "documentary|making of|trekkies|fan film",
+      "excludeGenres": [
+        "Documentary",
+        "Short"
+      ]
+    },
+    {
+      "folder": "Star Trek",
+      "id": "st-original",
+      "name": "Original Series Movies",
+      "type": "movie",
+      "seed": [],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "from": "st-all",
+      "years": [
+        1979,
+        1991
+      ]
+    },
+    {
+      "folder": "Star Trek",
+      "id": "st-tng",
+      "name": "Next Generation Movies",
+      "type": "movie",
+      "seed": [],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "from": "st-all",
+      "years": [
+        1994,
+        2002
+      ]
+    },
+    {
+      "folder": "Star Trek",
+      "id": "st-kelvin",
+      "name": "Kelvin Timeline Movies",
+      "type": "movie",
+      "seed": [],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "from": "st-all",
+      "years": [
+        2009,
+        2016
+      ],
+      "search": [
+        "Star Trek"
+      ],
+      "searchPattern": "^star trek (4|iv)\\b"
+    },
+    {
+      "folder": "Star Trek",
+      "id": "st-live",
+      "name": "Live Action Series",
+      "type": "series",
+      "seed": [
+        "Star Trek|1966",
+        "Star Trek: The Next Generation|1987",
+        "Star Trek: Deep Space Nine|1993",
+        "Star Trek: Voyager|1995",
+        "Star Trek: Enterprise|2001",
+        "Star Trek: Discovery|2017",
+        "Star Trek: Short Treks|2018",
+        "Star Trek: Picard|2020",
+        "Star Trek: Strange New Worlds|2022",
+        "Star Trek: Starfleet Academy|2026"
+      ],
+      "sources": [
+        "https://mdblist.com/lists/drazzilb/star-trek-universe"
+      ],
+      "pattern": "^star trek",
+      "exclude": "documentary|making of",
+      "excludeGenres": [
+        "Animation",
+        "Documentary"
+      ]
+    },
+    {
+      "folder": "Star Trek",
+      "id": "st-animated",
+      "name": "Animated Series",
+      "type": "series",
+      "seed": [
+        "Star Trek: The Animated Series|1973",
+        "Star Trek: Lower Decks|2020",
+        "Star Trek: Prodigy|2021"
+      ],
+      "sources": [
+        "https://mdblist.com/lists/drazzilb/star-trek-universe"
+      ],
+      "pattern": "^star trek",
+      "exclude": "",
+      "genres": [
+        "Animation"
+      ]
+    },
+    {
+      "folder": "Pokémon",
+      "id": "pk-ash",
+      "name": "Ash's Journey",
+      "type": "series",
+      "seed": [
+        "tt0168366|Pokémon|1997"
+      ],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "ordered": true
+    },
+    {
+      "folder": "Pokémon",
+      "id": "pk-horizons",
+      "name": "Pokémon Horizons",
+      "type": "series",
+      "seed": [
+        "Pokémon Horizons: The Series|2023"
+      ],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "search": [
+        "Pokémon Horizons"
+      ],
+      "searchPattern": "^pok.mon horizons",
+      "earliest": 2023
+    },
+    {
+      "folder": "Pokémon",
+      "id": "pk-all-films",
+      "name": "All Animated Movies",
+      "type": "movie",
+      "seed": [
+        "Pokémon: The First Movie|1998",
+        "Pokémon the Movie 2000|1999",
+        "Pokémon 3: The Movie|2000",
+        "Pokémon 4Ever|2001",
+        "Pokémon Heroes|2002",
+        "Pokémon: Jirachi - Wish Maker|2003",
+        "Pokémon: Destiny Deoxys|2004",
+        "Pokémon: Lucario and the Mystery of Mew|2005",
+        "Pokémon Ranger and the Temple of the Sea|2006",
+        "Pokémon: The Rise of Darkrai|2007",
+        "Pokémon: Giratina and the Sky Warrior|2008",
+        "Pokémon: Arceus and the Jewel of Life|2009",
+        "Pokémon: Zoroark - Master of Illusions|2010",
+        "Pokémon the Movie: Black - Victini and Reshiram|2011",
+        "Pokémon the Movie: White - Victini and Zekrom|2011",
+        "Pokémon the Movie: Kyurem vs. the Sword of Justice|2012",
+        "Pokémon the Movie: Genesect and the Legend Awakened|2013",
+        "Pokémon the Movie: Diancie and the Cocoon of Destruction|2014",
+        "Pokémon the Movie: Hoopa and the Clash of Ages|2015",
+        "Pokémon the Movie: Volcanion and the Mechanical Marvel|2016",
+        "Pokémon the Movie: I Choose You!|2017",
+        "Pokémon the Movie: The Power of Us|2018",
+        "Pokémon: Mewtwo Strikes Back - Evolution|2019",
+        "Pokémon the Movie: Secrets of the Jungle|2020"
+      ],
+      "sources": [
+        "https://mdblist.com/lists/tresevan/pokemon-movies",
+        "https://mdblist.com/lists/commanderdarren/pokemon-movies"
+      ],
+      "pattern": "pok.mon",
+      "exclude": "trading card|trainer video|pikachu.*(vacation|rescue|winter|adventure|music squad)|documentary|detective pikachu",
+      "genres": [
+        "Animation"
+      ],
+      "excludeGenres": [
+        "Short",
+        "Documentary"
+      ],
+      "minRuntime": 55
+    },
+    {
+      "folder": "Pokémon",
+      "id": "pk-original",
+      "name": "Original Series Movies",
+      "type": "movie",
+      "seed": [],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "from": "pk-all-films",
+      "years": [
+        1998,
+        2002
+      ]
+    },
+    {
+      "folder": "Pokémon",
+      "id": "pk-advanced",
+      "name": "Advanced Generation Movies",
+      "type": "movie",
+      "seed": [],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "from": "pk-all-films",
+      "years": [
+        2003,
+        2006
+      ]
+    },
+    {
+      "folder": "Pokémon",
+      "id": "pk-dp",
+      "name": "Diamond & Pearl Movies",
+      "type": "movie",
+      "seed": [],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "from": "pk-all-films",
+      "years": [
+        2007,
+        2010
+      ]
+    },
+    {
+      "folder": "Pokémon",
+      "id": "pk-bw",
+      "name": "Black & White Movies",
+      "type": "movie",
+      "seed": [],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "from": "pk-all-films",
+      "years": [
+        2011,
+        2013
+      ]
+    },
+    {
+      "folder": "Pokémon",
+      "id": "pk-xy",
+      "name": "XY Movies",
+      "type": "movie",
+      "seed": [],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "from": "pk-all-films",
+      "years": [
+        2014,
+        2016
+      ]
+    },
+    {
+      "folder": "Pokémon",
+      "id": "pk-alternate",
+      "name": "Alternate Timeline Movies",
+      "type": "movie",
+      "seed": [],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "from": "pk-all-films",
+      "years": [
+        2017,
+        2020
+      ]
+    },
+    {
+      "folder": "Pokémon",
+      "id": "pk-spinoffs",
+      "name": "Spin-off Series",
+      "type": "series",
+      "seed": [
+        "Pokémon Chronicles|2002",
+        "Pokémon Origins|2013",
+        "Pokémon Generations|2016",
+        "Pokémon: Twilight Wings|2020",
+        "Pokémon Evolutions|2021",
+        "Pokémon: Hisuian Snow|2022",
+        "Pokémon: Paldean Winds|2023",
+        "Pokémon Concierge|2023",
+        "Pokémon: Path to the Peak|2023"
+      ],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "search": [
+        "Pokémon"
+      ],
+      "searchPattern": "^pok.mon",
+      "excludeIds": [
+        "tt0168366"
+      ],
+      "searchExclude": "horizons|indigo league|advanced|diamond and pearl|black and white|sun and moon|journeys|xy|master journeys|ultimate journeys"
+    },
+    {
+      "folder": "Pokémon",
+      "id": "pk-live",
+      "name": "Live Action",
+      "type": "movie",
+      "seed": [
+        "tt5884052|Pokémon Detective Pikachu|2019"
+      ],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "mixed": true,
+      "search": [
+        "Pokémon Detective Pikachu"
+      ],
+      "searchPattern": "detective pikachu",
+      "excludeGenres": [
+        "Animation"
+      ]
+    },
+    {
+      "folder": "Pokémon",
+      "id": "pk-specials",
+      "name": "Specials",
+      "type": "movie",
+      "seed": [
+        "Pokémon: Mewtwo Returns|2000",
+        "Pokémon: The Mastermind of Mirage Pokémon|2006",
+        "Pokémon: The Legend of Thunder!|2001",
+        "Pokémon: The Arceus Chronicles|2022",
+        "Pokémon: Pikachu's Vacation|1998",
+        "Pokémon: Pikachu's Rescue Adventure|1999",
+        "Pokémon: Pikachu & Pichu|2000"
+      ],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "mixed": true,
+      "search": [
+        "Pokémon special",
+        "Pokémon Pikachu"
+      ],
+      "searchPattern": "pikachu.*(vacation|rescue|winter|adventure|music squad)|mewtwo returns|mirage pok.mon|legend of thunder|arceus chronicles"
+    },
+    {
+      "folder": "Dragon Ball",
+      "id": "db-main",
+      "name": "Mainline Dragon Ball Series",
+      "type": "series",
+      "seed": [
+        "Dragon Ball|1986",
+        "Dragon Ball Z|1989",
+        "Dragon Ball Super|2015",
+        "Dragon Ball Daima|2024"
+      ],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "ordered": true
+    },
+    {
+      "folder": "Dragon Ball",
+      "id": "db-all",
+      "name": "All Dragon Ball Movies",
+      "type": "movie",
+      "seed": [
+        "Dragon Ball: Curse of the Blood Rubies|1986",
+        "Dragon Ball: Sleeping Princess in Devil's Castle|1987",
+        "Dragon Ball: Mystical Adventure|1988",
+        "Dragon Ball Z: Dead Zone|1989",
+        "Dragon Ball Z: The World's Strongest|1990",
+        "Dragon Ball Z: The Tree of Might|1990",
+        "Dragon Ball Z: Lord Slug|1991",
+        "Dragon Ball Z: Cooler's Revenge|1991",
+        "Dragon Ball Z: The Return of Cooler|1992",
+        "Dragon Ball Z: Super Android 13!|1992",
+        "Dragon Ball Z: Broly - The Legendary Super Saiyan|1993",
+        "Dragon Ball Z: Bojack Unbound|1993",
+        "Dragon Ball Z: Broly - Second Coming|1994",
+        "Dragon Ball Z: Bio-Broly|1994",
+        "Dragon Ball Z: Fusion Reborn|1995",
+        "Dragon Ball Z: Wrath of the Dragon|1995",
+        "Dragon Ball: The Path to Power|1996",
+        "Dragon Ball Z: Battle of Gods|2013",
+        "Dragon Ball Z: Resurrection 'F'|2015",
+        "Dragon Ball Super: Broly|2018",
+        "Dragon Ball Super: Super Hero|2022"
+      ],
+      "sources": [
+        "https://mdblist.com/lists/tresevan/dragon-ball-movies",
+        "https://mdblist.com/lists/kennyg10/dragon-ballzsuper-movies"
+      ],
+      "pattern": "^dragon ball",
+      "exclude": "bardock|history of trunks|hero.s legacy|plan to eradicate|yo!|episode of bardock|evolution|documentary|special|goku.*fire|goku.*traffic",
+      "genres": [
+        "Animation"
+      ]
+    },
+    {
+      "folder": "Dragon Ball",
+      "id": "db-original",
+      "name": "Dragon Ball Movies",
+      "type": "movie",
+      "seed": [],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "from": "db-all",
+      "years": [
+        1986,
+        1996
+      ],
+      "fromPattern": "^dragon ball(?! z| super| gt)"
+    },
+    {
+      "folder": "Dragon Ball",
+      "id": "db-z",
+      "name": "Dragon Ball Z Movies",
+      "type": "movie",
+      "seed": [],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "from": "db-all",
+      "fromPattern": "^dragon ball z"
+    },
+    {
+      "folder": "Dragon Ball",
+      "id": "db-super",
+      "name": "Dragon Ball Super Movies",
+      "type": "movie",
+      "seed": [],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "from": "db-all",
+      "fromPattern": "^dragon ball super"
+    },
+    {
+      "folder": "Dragon Ball",
+      "id": "db-alternate",
+      "name": "Remakes & Alternate Versions",
+      "type": "series",
+      "seed": [
+        "Dragon Ball Z Kai|2009",
+        "Dragon Ball GT|1996"
+      ],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "search": [
+        "Dragon Ball Super Beerus"
+      ],
+      "searchPattern": "dragon ball super.*beerus|dragon ball.*kai"
+    },
+    {
+      "folder": "Dragon Ball",
+      "id": "db-spin",
+      "name": "Spin-off Series",
+      "type": "series",
+      "seed": [
+        "Super Dragon Ball Heroes|2018"
+      ],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "search": [
+        "Super Dragon Ball Heroes",
+        "Dragon Ball"
+      ],
+      "searchPattern": "dragon ball heroes|dragon ball.*spin.off"
+    },
+    {
+      "folder": "Dragon Ball",
+      "id": "db-specials",
+      "name": "TV Specials",
+      "type": "movie",
+      "seed": [
+        "Dragon Ball Z: Bardock - The Father of Goku|1990",
+        "Dragon Ball Z: The History of Trunks|1993",
+        "Dragon Ball GT: A Hero's Legacy|1997",
+        "Dragon Ball Z: The World of Dragon Ball Z|2000"
+      ],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "search": [
+        "Dragon Ball Z specials"
+      ],
+      "searchPattern": "bardock.*father|history of trunks|hero.s legacy|world of dragon ball"
+    },
+    {
+      "folder": "Dragon Ball",
+      "id": "db-ovas",
+      "name": "OVAs",
+      "type": "movie",
+      "seed": [
+        "Dragon Ball Z: Plan to Eradicate the Saiyans|1993",
+        "Dragon Ball: Yo! Son Goku and His Friends Return!!|2008",
+        "Dragon Ball Z: Plan to Eradicate the Super Saiyans|2010",
+        "Dragon Ball: Episode of Bardock|2011"
+      ],
+      "sources": [],
+      "pattern": "",
+      "exclude": "",
+      "search": [
+        "Dragon Ball OVA"
+      ],
+      "searchPattern": "plan to eradicate|son goku and his friends|episode of bardock"
+    }
+  ]
+}

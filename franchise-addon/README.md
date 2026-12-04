@@ -1,0 +1,2 @@
+# Franchise Collections
+Catalog-only add-on. Daily refresh uses public MDBList sources, Cinemeta metadata and fixed release-era lists. Inspect source-report.json for missing matches and upstream failures. Empty rows are not registered; future Harry Potter series becomes eligible after release, and may require manifest refresh and a new collection reference. Static snapshots; no streaming resources or edition-specific duplicates.
