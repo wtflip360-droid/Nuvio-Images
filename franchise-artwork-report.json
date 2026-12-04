@@ -1,0 +1,65 @@
+[
+  {
+    "name": "DC Universe",
+    "logo": "https://commons.wikimedia.org/wiki/File:DC_Comics_2024.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/71/DC_Comics_2024.svg",
+    "lightened": false,
+    "background_title": "Batman v Superman: Dawn of Justice",
+    "background": "https://images.metahub.space/background/medium/tt2975590/img",
+    "status": "ready"
+  },
+  {
+    "name": "Star Wars",
+    "logo": "https://commons.wikimedia.org/wiki/File:Star_Wars_Logo.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Star_Wars_Logo.svg",
+    "lightened": true,
+    "background_title": "Star Wars: Episode IV - A New Hope",
+    "background": "https://images.metahub.space/background/medium/tt0076759/img",
+    "status": "ready"
+  },
+  {
+    "name": "Wizarding World",
+    "logo": "https://commons.wikimedia.org/wiki/File:Wizarding_World_logo.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Wizarding_World_logo.svg",
+    "lightened": true,
+    "background_title": "Harry Potter and the Sorcerer's Stone",
+    "background": "https://images.metahub.space/background/medium/tt0241527/img",
+    "status": "ready"
+  },
+  {
+    "name": "Middle Earth",
+    "logo": "https://commons.wikimedia.org/wiki/File:The_Lord_of_the_Rings_logo.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/39/The_Lord_of_the_Rings_logo.svg",
+    "lightened": true,
+    "background_title": "The Lord of the Rings: The Fellowship of the Ring",
+    "background": "https://images.metahub.space/background/medium/tt0120737/img",
+    "status": "ready"
+  },
+  {
+    "name": "Star Trek",
+    "logo": "https://commons.wikimedia.org/wiki/File:Star_Trek_text_logo.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/af/Star_Trek_text_logo.svg",
+    "lightened": false,
+    "background_title": "Star Trek",
+    "background": "https://images.metahub.space/background/medium/tt0796366/img",
+    "status": "ready"
+  },
+  {
+    "name": "Pokémon",
+    "logo": "https://commons.wikimedia.org/wiki/File:International_Pok%C3%A9mon_logo.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/98/International_Pok%C3%A9mon_logo.svg",
+    "lightened": false,
+    "background_title": "Pokémon",
+    "background": "https://images.metahub.space/background/medium/tt0168366/img",
+    "status": "ready"
+  },
+  {
+    "name": "Dragon Ball",
+    "logo": "https://commons.wikimedia.org/wiki/File:Dragonball_Anime-Serie_Original-Logo.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/81/Dragonball_Anime-Serie_Original-Logo.svg",
+    "lightened": false,
+    "background_title": "Dragon Ball Z",
+    "background": "https://images.metahub.space/background/medium/tt0214341/img",
+    "status": "ready"
+  }
+]

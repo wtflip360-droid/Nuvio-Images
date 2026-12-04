@@ -339,6 +339,36 @@
       ],
       "sha256": "4361c672126053e0bef48f8b3a464ed8c8653fdfdcb10837c86f1ff67e9f542e"
     },
+    "Logos/DC Universe.png": {
+      "pretrim": [
+        2212,
+        2212
+      ],
+      "trim_box": [
+        0,
+        0,
+        2211,
+        2211
+      ],
+      "trimmed": [
+        2211,
+        2211
+      ],
+      "resized": [
+        1382,
+        1382
+      ],
+      "left": 455,
+      "right": 455,
+      "top": 0,
+      "bottom": 0,
+      "height_limited": true,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "96596d32d8c9210b0204af766fff04fce2cef090e4e4d5e4c6ac6072407d49f7"
+    },
     "Logos/Disney+.png": {
       "pretrim": [
         2252,
@@ -368,6 +398,36 @@
         1382
       ],
       "sha256": "fcd61c34088b58504778f908f57b89fc78d26d75491405e3b8b279d0df153d95"
+    },
+    "Logos/Dragon Ball.png": {
+      "pretrim": [
+        2212,
+        1659
+      ],
+      "trim_box": [
+        126,
+        171,
+        2086,
+        1488
+      ],
+      "trimmed": [
+        1960,
+        1317
+      ],
+      "resized": [
+        2057,
+        1382
+      ],
+      "left": 117,
+      "right": 118,
+      "top": 0,
+      "bottom": 0,
+      "height_limited": true,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "9a52a56545f0002cfba8398488b96ba4e1553c778ee6171292134c582b9e684a"
     },
     "Logos/DreamWorks.png": {
       "pretrim": [
@@ -489,6 +549,36 @@
       ],
       "sha256": "29be965e547999b2662c74ec4d5b32da5facded5419fdd6fdd4693260abe9a94"
     },
+    "Logos/Middle Earth.png": {
+      "pretrim": [
+        2212,
+        1745
+      ],
+      "trim_box": [
+        0,
+        0,
+        2212,
+        1745
+      ],
+      "trimmed": [
+        2212,
+        1745
+      ],
+      "resized": [
+        1752,
+        1382
+      ],
+      "left": 270,
+      "right": 270,
+      "top": 0,
+      "bottom": 0,
+      "height_limited": true,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "b155ec69a8fc306e38736fb0b6ae9668d63de049822aed84b8b6a1f492d516c3"
+    },
     "Logos/Netflix.png": {
       "pretrim": [
         2252,
@@ -609,6 +699,36 @@
       ],
       "sha256": "0f6789676f4783ba403511fe6ae44854a51f1c565965a2c98d3bc4efb67f4a27"
     },
+    "Logos/Pokémon.png": {
+      "pretrim": [
+        2212,
+        812
+      ],
+      "trim_box": [
+        0,
+        0,
+        2212,
+        812
+      ],
+      "trimmed": [
+        2212,
+        812
+      ],
+      "resized": [
+        2212,
+        812
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 285,
+      "bottom": 285,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "1f408cc2700673bf8b411e25ff3a969e120ff18718c0c220d8463eb01efff92f"
+    },
     "Logos/Prime Video.png": {
       "pretrim": [
         2252,
@@ -668,6 +788,66 @@
         1382
       ],
       "sha256": "45f45c482d885141a4dbeb64d1836c299773a522edf69ac0a28e003eda8659d9"
+    },
+    "Logos/Star Trek.png": {
+      "pretrim": [
+        2212,
+        2212
+      ],
+      "trim_box": [
+        131,
+        535,
+        2129,
+        1631
+      ],
+      "trimmed": [
+        1998,
+        1096
+      ],
+      "resized": [
+        2212,
+        1213
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 84,
+      "bottom": 85,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "d06897d6e4301fd27776b534d50fd669743332fc4935083c1c2b760836e97c75"
+    },
+    "Logos/Star Wars.png": {
+      "pretrim": [
+        2212,
+        1337
+      ],
+      "trim_box": [
+        0,
+        0,
+        2212,
+        1337
+      ],
+      "trimmed": [
+        2212,
+        1337
+      ],
+      "resized": [
+        2212,
+        1337
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 22,
+      "bottom": 23,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "ae7a0857b657c66711f473ca871b367510e4b44ab7e32fb14c979bca51e13170"
     },
     "Logos/Studio Ghibli.png": {
       "pretrim": [
@@ -758,6 +938,36 @@
         1382
       ],
       "sha256": "d5486e59e6f669e8d14286e131b387698447ff49e29e64030d69f84dfe7dcd46"
+    },
+    "Logos/Wizarding World.png": {
+      "pretrim": [
+        2212,
+        714
+      ],
+      "trim_box": [
+        0,
+        0,
+        2212,
+        714
+      ],
+      "trimmed": [
+        2212,
+        714
+      ],
+      "resized": [
+        2212,
+        714
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 334,
+      "bottom": 334,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "b1bbf4d0bfb27a3ed7f08dc7b0f58494d7a69a620b44a99e43ec45987b25cd30"
     }
   }
 }
