@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Paramount+",
+    "logo_source": "https://commons.wikimedia.org/wiki/File:Paramount%2B_logo.svg",
+    "logo_original": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Paramount%2B_logo.svg",
+    "lightened": false,
+    "background_title": "Star Trek: Strange New Worlds",
+    "background_source": "https://images.metahub.space/background/medium/tt12327578/img",
+    "background_size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "name": "Channel 4",
+    "logo_source": "https://commons.wikimedia.org/wiki/File:Channel_4_Logo_2023.svg",
+    "logo_original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Channel_4_Logo_2023.svg",
+    "lightened": false,
+    "background_title": "Derry Girls",
+    "background_source": "https://images.metahub.space/background/medium/tt7120662/img",
+    "background_size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "name": "BBC iPlayer",
+    "logo_source": "https://commons.wikimedia.org/wiki/File:BBC_iPlayer_2021_%28Alt%29.svg",
+    "logo_original": "https://upload.wikimedia.org/wikipedia/commons/c/c4/BBC_iPlayer_2021_%28Alt%29.svg",
+    "lightened": false,
+    "background_title": "Planet Earth II",
+    "background_source": "https://images.metahub.space/background/medium/tt5491994/img",
+    "background_size": [
+      1920,
+      1080
+    ]
+  }
+]

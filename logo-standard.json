@@ -189,6 +189,36 @@
       ],
       "sha256": "af5e6b1805040c899feaa9ba93337098bf2581dcfa2c191ad165a72a18694938"
     },
+    "Logos/BBC iPlayer.png": {
+      "pretrim": [
+        2212,
+        996
+      ],
+      "trim_box": [
+        0,
+        0,
+        2212,
+        996
+      ],
+      "trimmed": [
+        2212,
+        996
+      ],
+      "resized": [
+        2212,
+        996
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 193,
+      "bottom": 193,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "66a11c5046010defda3e1130216669f4869856f46953054beeb3e82fbd47b116"
+    },
     "Logos/Blue Sky.png": {
       "pretrim": [
         2212,
@@ -218,6 +248,36 @@
         1382
       ],
       "sha256": "35de576f9f8e090d169fdcb4c1b23f51891572ebb56fd7f19c54d4c6b4ce8d38"
+    },
+    "Logos/Channel 4.png": {
+      "pretrim": [
+        2212,
+        2212
+      ],
+      "trim_box": [
+        0,
+        0,
+        2212,
+        2212
+      ],
+      "trimmed": [
+        2212,
+        2212
+      ],
+      "resized": [
+        1382,
+        1382
+      ],
+      "left": 455,
+      "right": 455,
+      "top": 0,
+      "bottom": 0,
+      "height_limited": true,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "40ff33a7e9c6b6068cf0cb03a990d555a0f7ebc27ea25095a1d1cb141c3cd527"
     },
     "Logos/CoMix Wave Films.png": {
       "pretrim": [
@@ -488,6 +548,36 @@
         1382
       ],
       "sha256": "9cfafd6c8c72988b14c897954bf0e2aff9fec858160408abd2e9409e81f62707"
+    },
+    "Logos/Paramount+.png": {
+      "pretrim": [
+        2212,
+        510
+      ],
+      "trim_box": [
+        0,
+        0,
+        2212,
+        510
+      ],
+      "trimmed": [
+        2212,
+        510
+      ],
+      "resized": [
+        2212,
+        510
+      ],
+      "left": 40,
+      "right": 40,
+      "top": 436,
+      "bottom": 436,
+      "height_limited": false,
+      "final": [
+        2292,
+        1382
+      ],
+      "sha256": "49f66812724fd648489e9b5606389a0c44c854eec297c6ae8089c7839889a95d"
     },
     "Logos/Pixar.png": {
       "pretrim": [
