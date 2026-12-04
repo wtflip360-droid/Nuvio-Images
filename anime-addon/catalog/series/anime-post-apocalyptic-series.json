@@ -1086,6 +1086,23 @@
       ]
     },
     {
+      "id": "tt43613803",
+      "type": "series",
+      "name": "Fool Night",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43613803.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller",
+        "Post-Apocalyptic",
+        "Cyberpunk"
+      ]
+    },
+    {
       "id": "tt9348718",
       "type": "series",
       "name": "7SEEDS",
@@ -1137,23 +1154,6 @@
         "Drama",
         "Psychological",
         "Sci-Fi",
-        "Post-Apocalyptic",
-        "Cyberpunk"
-      ]
-    },
-    {
-      "id": "tt43613803",
-      "type": "series",
-      "name": "Fool Night",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43613803.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "genres": [
-        "Drama",
-        "Psychological",
-        "Sci-Fi",
-        "Thriller",
         "Post-Apocalyptic",
         "Cyberpunk"
       ]
@@ -1287,7 +1287,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0978215.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2006",
-      "imdbRating": "7.2",
+      "imdbRating": "7.3",
       "genres": [
         "Action",
         "Drama",

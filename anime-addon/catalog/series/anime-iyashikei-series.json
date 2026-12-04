@@ -1015,6 +1015,22 @@
       ]
     },
     {
+      "id": "tt32639706",
+      "type": "series",
+      "name": "Blue Box",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32639706.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "genres": [
+        "Romance",
+        "Slice of Life",
+        "Sports",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt6638842",
       "type": "series",
       "name": "Kino's Journey -the Beautiful World- the Animated Series",
@@ -1028,22 +1044,6 @@
         "Fantasy",
         "Psychological",
         "Slice of Life",
-        "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt32639706",
-      "type": "series",
-      "name": "Blue Box",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32639706.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "8.1",
-      "genres": [
-        "Romance",
-        "Slice of Life",
-        "Sports",
-        "School",
         "Iyashikei"
       ]
     },
@@ -1519,6 +1519,20 @@
       ]
     },
     {
+      "id": "tt43650300",
+      "type": "series",
+      "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650300.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt30643998",
       "type": "series",
       "name": "'Tis Time for \"Torture,\" Princess",
@@ -1531,23 +1545,6 @@
         "Fantasy",
         "Slice of Life",
         "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt31975268",
-      "type": "series",
-      "name": "Studio Apartment, Good Lighting, Angel Included",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31975268.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "6.9",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life",
-        "Supernatural",
-        "Iyashikei",
-        "School"
       ]
     }
   ]

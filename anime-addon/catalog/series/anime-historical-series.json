@@ -41,7 +41,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7078180.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2018",
-      "imdbRating": "8.5",
+      "imdbRating": "8.4",
       "genres": [
         "Drama",
         "Fantasy",
@@ -885,6 +885,20 @@
       ]
     },
     {
+      "id": "tt39394153",
+      "type": "series",
+      "name": "Firefly Wedding",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39394153.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Historical"
+      ]
+    },
+    {
       "id": "tt22249034",
       "type": "series",
       "name": "Rurouni Kenshin (2023)",
@@ -899,20 +913,6 @@
         "Historical",
         "Adventure",
         "Military"
-      ]
-    },
-    {
-      "id": "tt39394153",
-      "type": "series",
-      "name": "Firefly Wedding",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39394153.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Historical"
       ]
     },
     {
