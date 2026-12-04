@@ -1,0 +1,98 @@
+name: Publish streaming service artwork
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/streaming-services-artwork.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: normalize-logos
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - run: python -m pip install Pillow==11.3.0 CairoSVG==2.8.2 requests==2.32.5
+      - name: Fetch and prepare artwork
+        run: |
+          python - <<'PY'
+          import hashlib, io, json, time, urllib.parse
+          from pathlib import Path
+          import requests, cairosvg
+          from PIL import Image, ImageOps
+          session=requests.Session()
+          session.headers["User-Agent"]="NuvioPersonalArtwork/1.0 (https://github.com/wtflip360-droid/Nuvio-Images)"
+          def get(url):
+              for n in range(3):
+                  try:
+                      r=session.get(url,timeout=25)
+                      r.raise_for_status()
+                      return r
+                  except requests.RequestException:
+                      if n==2: raise
+                      time.sleep(2*(n+1))
+          items=[
+              ("Paramount+","Paramount+ logo.svg","tt12327578","Star Trek: Strange New Worlds"),
+              ("Channel 4","Channel 4 Logo 2023.svg","tt7120662","Derry Girls"),
+              ("BBC iPlayer","BBC iPlayer 2021 (Alt).svg","tt5491994","Planet Earth II")
+          ]
+          report=[]
+          for name,filename,imdb,expected in items:
+              fn=filename.replace(" ","_")
+              h=hashlib.md5(fn.encode()).hexdigest()
+              url=f"https://upload.wikimedia.org/wikipedia/commons/{h[0]}/{h[:2]}/{urllib.parse.quote(fn,safe='')}"
+              raw=get(url).content
+              png=cairosvg.svg2png(bytestring=raw,output_width=2212)
+              im=Image.open(io.BytesIO(png)).convert("RGBA")
+              assert im.getchannel("A").getbbox()
+              # Keep the original mark; brighten dark monochrome artwork for the dark tile.
+              colors=im.getdata()
+              opaque=[(r,g,b) for r,g,b,a in colors if a>200]
+              assert opaque
+              mean=sum(max(p) for p in opaque)/len(opaque)
+              recolored=mean<105
+              if recolored:
+                  light=Image.new("RGBA",im.size,(255,255,255,0))
+                  light.putalpha(im.getchannel("A"))
+                  im=light
+              im.save(Path("Logos")/(name+".png"))
+              meta=get(f"https://v3-cinemeta.strem.io/meta/series/{imdb}.json").json()["meta"]
+              assert meta["id"]==imdb and meta["name"].lower()==expected.lower(),meta.get("name")
+              bg=meta.get("background")
+              assert bg and bg.startswith("https://")
+              pic=Image.open(io.BytesIO(get(bg).content)).convert("RGB")
+              assert pic.width>=720 and pic.width>pic.height, (name,pic.size)
+              pic=ImageOps.fit(pic,(1920,1080),method=Image.Resampling.LANCZOS)
+              pic.save(Path("Backgrounds")/(name+".jpg"),quality=92)
+              report.append({"name":name,"logo_source":"https://commons.wikimedia.org/wiki/File:"+urllib.parse.quote(fn),"logo_original":url,"lightened":recolored,"background_title":expected,"background_source":bg,"background_size":[1920,1080]})
+              print("ARTWORK READY",name,expected,flush=True)
+          Path("streaming-artwork-report.json").write_text(json.dumps(report,indent=2)+"\n")
+          PY
+          python scripts/normalize_logos.py
+          python - <<'PY'
+          from PIL import Image
+          from pathlib import Path
+          for name in ("Paramount+","Channel 4","BBC iPlayer"):
+              with Image.open(Path("Logos")/(name+".png")) as im:
+                  assert im.mode=="RGBA" and im.size==(2292,1382)
+              with Image.open(Path("Backgrounds")/(name+".jpg")) as im:
+                  assert im.size==(1920,1080)
+          PY
+          cat > streaming-artwork-attribution.md <<'EOF'
+          # Streaming-service artwork sources
+          - Paramount+ logo: https://commons.wikimedia.org/wiki/File:Paramount%2B_logo.svg (Paramount Global).
+          - Channel 4 Logo 2023: LCampC4, https://commons.wikimedia.org/wiki/File:Channel_4_Logo_2023.svg, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/. The normalized/recolored derivative is shared under the same license.
+          - BBC iPlayer 2021 (Alt): https://commons.wikimedia.org/wiki/File:BBC_iPlayer_2021_(Alt).svg.
+          Logos were rasterized, normalized to the collection canvas and, where needed, lightened for dark tiles. Backgrounds use public Cinemeta series artwork; see streaming-artwork-report.json for original URLs.
+          EOF
+      - name: Publish artwork
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Logos Backgrounds logo-standard.json streaming-artwork-report.json streaming-artwork-attribution.md
+          if ! git diff --cached --quiet; then git commit -m "Publish three streaming services artwork sets"; git pull --rebase origin main; git push; fi
