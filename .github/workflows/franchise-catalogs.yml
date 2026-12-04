@@ -21,6 +21,7 @@ jobs:
           ref: main
       - run: python -m pip install requests==2.32.5 beautifulsoup4==4.13.4
       - run: python franchise-addon/build_catalogs.py
+      - run: python scripts/apply_catalog_presentation.py franchise-addon
       - name: Publish validated catalog data
         run: |
           git config user.name "github-actions[bot]"

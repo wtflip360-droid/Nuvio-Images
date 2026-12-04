@@ -20,6 +20,7 @@ jobs:
         with:
           ref: main
       - run: python anime-addon/build_anime_catalogs.py
+      - run: python scripts/apply_catalog_presentation.py anime-addon
       - name: Publish validated snapshots
         run: |
           git config user.name "github-actions[bot]"

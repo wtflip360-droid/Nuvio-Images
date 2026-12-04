@@ -25,8 +25,8 @@ for name in ("manifest.json","source-report.json"):
     path=ROOT/name
     v=json.loads(path.read_text())
     v["catalogs"]=[x for x in v["catalogs"] if x["id"]!="studio-ghibli"]
-    entry={"id":"studio-ghibli","type":"movie","name":"Studio Ghibli"}
-    if name=="manifest.json": entry["extra"]=[];v["version"]="1.0.2"
+    entry={"id":"studio-ghibli","type":"movie","name":"Studio Ghibli Movies"}
+    if name=="manifest.json": entry["extra"]=[];v["version"]="1.0.5"
     else: entry["count"]=25
     v["catalogs"].append(entry)
     write(path,v)

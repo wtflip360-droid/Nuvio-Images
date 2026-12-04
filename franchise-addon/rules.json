@@ -138,6 +138,18 @@
         "Animation",
         "Documentary",
         "Reality-TV"
+      ],
+      "excludeIds": [
+        "tt0421167",
+        "tt0783417",
+        "tt0472095",
+        "tt1570914",
+        "tt1851730",
+        "tt2309056",
+        "tt2304251",
+        "tt6527696",
+        "tt9005714",
+        "tt25829474"
       ]
     },
     {
@@ -176,6 +188,37 @@
       "exclude": "documentary",
       "genres": [
         "Animation"
+      ],
+      "excludeIds": [
+        "tt0337763",
+        "tt1614951",
+        "tt1458796",
+        "tt1757683",
+        "tt1668121",
+        "tt1718438",
+        "tt2263761",
+        "tt2273975",
+        "tt2313615",
+        "tt3803130",
+        "tt2266141",
+        "tt2303889",
+        "tt2319439",
+        "tt2273962",
+        "tt2294159",
+        "tt2303065",
+        "tt2898664",
+        "tt3209004",
+        "tt3081442",
+        "tt2912048",
+        "tt2304199",
+        "tt3035862",
+        "tt3673346",
+        "tt3081532",
+        "tt3851668",
+        "tt5468690",
+        "tt5456714",
+        "tt6927444",
+        "tt37899471"
       ]
     },
     {
@@ -306,6 +349,14 @@
       "excludeGenres": [
         "Animation",
         "Documentary"
+      ],
+      "excludeIds": [
+        "tt6957252",
+        "tt11382524",
+        "tt11719872",
+        "tt15516280",
+        "tt14578626",
+        "tt32638141"
       ]
     },
     {
@@ -334,6 +385,17 @@
       "exclude": "lego|gallery",
       "genres": [
         "Animation"
+      ],
+      "excludeIds": [
+        "tt2362866",
+        "tt6023834",
+        "tt11281500",
+        "tt6779076",
+        "tt9353248",
+        "tt10799452",
+        "tt18352748",
+        "tt15719948",
+        "tt19712356"
       ]
     },
     {
@@ -854,7 +916,9 @@
       ],
       "searchPattern": "^pok.mon.*(chronicles|origins|generations|twilight wings|evolutions|hisuian snow|paldean winds|concierge|path to the peak|mega evolution|trainer tour)$",
       "excludeIds": [
-        "tt0168366"
+        "tt0168366",
+        "tt3657074",
+        "tt29604743"
       ],
       "searchExclude": "horizons|indigo league|advanced|diamond and pearl|black and white|sun and moon|journeys|xy|master journeys|ultimate journeys"
     },
