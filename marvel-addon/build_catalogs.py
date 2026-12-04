@@ -216,7 +216,7 @@ def main():
         "spider-man-all-films": catalogs.pop("spider-man-all-films"),
         **dict(sorted(catalogs.items(),key=lambda x:x[1][0].casefold()))
     }
-    manifest = {"id":"org.nuvio.personal.marvel.catalogs","version":"1.0.3",
+    manifest = {"id":"org.nuvio.personal.marvel.catalogs","version":"1.0.4",
                 "name":"Marvel Collections","description":"Public Marvel franchise and timeline catalogs; metadata only.",
                 "resources":["catalog"],"types":["movie","series"],"catalogs":[]}
     report = {"source":TIMELINE,"timelineMovieCount":len(movies),"excludedSeries":tv,"unresolved":skipped,"catalogs":[]}
@@ -230,11 +230,6 @@ def main():
         metas = json.loads(extra.read_text(encoding="utf-8"))["metas"]
         manifest["catalogs"].append({"type":"movie","id":"studio-ghibli","name":"Studio Ghibli","extra":[]})
         report["catalogs"].append({"id":"studio-ghibli","type":"movie","name":"Studio Ghibli","count":len(metas)})
-    anime_file = OUT/"anime-catalogs.json"
-    if anime_file.exists():
-        anime = json.loads(anime_file.read_text(encoding="utf-8"))
-        manifest["catalogs"].extend(anime["catalogs"])
-        report["catalogs"].extend(anime["report"])
     write(OUT/"manifest.json",manifest)
     write(OUT/"source-report.json",report)
     print(json.dumps(report,ensure_ascii=False))
