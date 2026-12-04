@@ -1,0 +1,44 @@
+name: Refresh Anime Collections
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/anime-catalogs.yml', 'anime-addon/build_anime_catalogs.py', 'anime-addon/anime-genres.json']
+  schedule:
+    - cron: '31 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: marvel-catalogs
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - run: python anime-addon/build_anime_catalogs.py
+      - name: Publish validated snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add anime-addon
+          if ! git diff --cached --quiet; then git commit -m "Refresh Anime Collections"; git pull --rebase origin main; git push; fi
+      - name: Verify published manifest and catalogs
+        run: |
+          python - <<'PY'
+          import json, urllib.request, subprocess, concurrent.futures
+          sha=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
+          base="https://raw.githubusercontent.com/wtflip360-droid/Nuvio-Images/"+sha+"/anime-addon/"
+          def read(path):
+              with urllib.request.urlopen(base+path,timeout=20) as r: return json.load(r)
+          m=read("manifest.json")
+          assert m["id"]=="org.nuvio.personal.anime.catalogs" and len(m["catalogs"])==40
+          def test(c):
+              metas=read("catalog/"+c["type"]+"/"+c["id"]+".json")["metas"]
+              assert metas and all(x["type"]==c["type"] for x in metas)
+              print("PUBLIC OK",c["name"],len(metas),flush=True)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool: list(pool.map(test,m["catalogs"]))
+          PY
