@@ -1336,22 +1336,6 @@
       ]
     },
     {
-      "id": "tt19869172",
-      "type": "series",
-      "name": "My Happy Marriage",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt19869172.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "7.6",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Supernatural",
-        "Historical",
-        "Military"
-      ]
-    },
-    {
       "id": "tt37532356",
       "type": "series",
       "name": "Daemons of the Shadow Realm",
@@ -1365,6 +1349,22 @@
         "Comedy",
         "Fantasy",
         "Supernatural"
+      ]
+    },
+    {
+      "id": "tt19869172",
+      "type": "series",
+      "name": "My Happy Marriage",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt19869172.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Supernatural",
+        "Historical",
+        "Military"
       ]
     },
     {

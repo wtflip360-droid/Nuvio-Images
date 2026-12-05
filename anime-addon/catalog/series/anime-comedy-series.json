@@ -943,6 +943,22 @@
       ]
     },
     {
+      "id": "tt5857720",
+      "type": "series",
+      "name": "ReLIFE",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5857720.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.8",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life",
+        "School"
+      ]
+    },
+    {
       "id": "tt1316554",
       "type": "series",
       "name": "Black Butler",
@@ -958,22 +974,6 @@
         "Supernatural",
         "Historical",
         "Detective"
-      ]
-    },
-    {
-      "id": "tt5857720",
-      "type": "series",
-      "name": "ReLIFE",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5857720.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "7.8",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance",
-        "Slice of Life",
-        "School"
       ]
     },
     {
@@ -1184,20 +1184,6 @@
       ]
     },
     {
-      "id": "tt6112556",
-      "type": "series",
-      "name": "Yuri!!! on ICE",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6112556.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "8.0",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Sports"
-      ]
-    },
-    {
       "id": "tt21621494",
       "type": "series",
       "name": "Delicious in Dungeon",
@@ -1209,6 +1195,20 @@
         "Adventure",
         "Comedy",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt6112556",
+      "type": "series",
+      "name": "Yuri!!! on ICE",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6112556.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sports"
       ]
     },
     {

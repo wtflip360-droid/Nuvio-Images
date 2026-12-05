@@ -428,6 +428,22 @@
       ]
     },
     {
+      "id": "tt0159172",
+      "type": "series",
+      "name": "Mobile Suit Gundam",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0159172.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1979",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama",
+        "Mecha",
+        "Sci-Fi",
+        "Military",
+        "Space"
+      ]
+    },
+    {
       "id": "tt3398976",
       "type": "series",
       "name": "Knights of Sidonia",
@@ -443,22 +459,6 @@
         "Space",
         "Post-Apocalyptic",
         "Military"
-      ]
-    },
-    {
-      "id": "tt0159172",
-      "type": "series",
-      "name": "Mobile Suit Gundam",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0159172.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "1979",
-      "imdbRating": "7.8",
-      "genres": [
-        "Drama",
-        "Mecha",
-        "Sci-Fi",
-        "Military",
-        "Space"
       ]
     },
     {
@@ -1122,22 +1122,6 @@
       ]
     },
     {
-      "id": "tt8774888",
-      "type": "series",
-      "name": "Planet With",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8774888.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "6.9",
-      "genres": [
-        "Action",
-        "Mecha",
-        "Sci-Fi",
-        "School",
-        "Space"
-      ]
-    },
-    {
       "id": "tt0409612",
       "type": "series",
       "name": "Scrapped Princess",
@@ -1152,6 +1136,22 @@
         "Fantasy",
         "Mecha",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt8774888",
+      "type": "series",
+      "name": "Planet With",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8774888.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Mecha",
+        "Sci-Fi",
+        "School",
+        "Space"
       ]
     },
     {

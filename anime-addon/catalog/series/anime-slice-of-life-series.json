@@ -1424,6 +1424,21 @@
       ]
     },
     {
+      "id": "tt37614297",
+      "type": "series",
+      "name": "Smoking Behind the Supermarket with You",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37614297.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt7474942",
       "type": "series",
       "name": "Girls' Last Tour",
@@ -1438,21 +1453,6 @@
         "Post-Apocalyptic",
         "Iyashikei",
         "Military"
-      ]
-    },
-    {
-      "id": "tt37614297",
-      "type": "series",
-      "name": "Smoking Behind the Supermarket with You",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37614297.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life",
-        "Iyashikei"
       ]
     },
     {

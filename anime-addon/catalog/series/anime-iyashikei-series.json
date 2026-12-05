@@ -239,6 +239,21 @@
       ]
     },
     {
+      "id": "tt37614297",
+      "type": "series",
+      "name": "Smoking Behind the Supermarket with You",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37614297.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt7474942",
       "type": "series",
       "name": "Girls' Last Tour",
@@ -253,21 +268,6 @@
         "Post-Apocalyptic",
         "Iyashikei",
         "Military"
-      ]
-    },
-    {
-      "id": "tt37614297",
-      "type": "series",
-      "name": "Smoking Behind the Supermarket with You",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37614297.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life",
-        "Iyashikei"
       ]
     },
     {
@@ -1460,6 +1460,20 @@
       ]
     },
     {
+      "id": "tt37421046",
+      "type": "series",
+      "name": "The Guy She Was Interested In Wasn't a Guy At All",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2027",
+      "genres": [
+        "Music",
+        "Romance",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt38646949",
       "type": "series",
       "name": "Kunon the Sorcerer Can See",
@@ -1471,20 +1485,6 @@
         "Action",
         "Adventure",
         "Fantasy",
-        "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt37421046",
-      "type": "series",
-      "name": "The Guy She Was Interested In Wasn't a Guy At All",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2027",
-      "genres": [
-        "Music",
-        "Romance",
-        "School",
         "Iyashikei"
       ]
     },

@@ -1315,6 +1315,22 @@
       ]
     },
     {
+      "id": "tt32645928",
+      "type": "series",
+      "name": "Delico's Nursery",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32645928.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.7",
+      "genres": [
+        "Fantasy",
+        "Mystery",
+        "Supernatural",
+        "Historical",
+        "Detective"
+      ]
+    },
+    {
       "id": "tt5321096",
       "type": "series",
       "name": "Haruchika - Haruta & Chika",
@@ -1328,22 +1344,6 @@
         "Romance",
         "Slice of Life",
         "School",
-        "Detective"
-      ]
-    },
-    {
-      "id": "tt32645928",
-      "type": "series",
-      "name": "Delico's Nursery",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32645928.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "6.7",
-      "genres": [
-        "Fantasy",
-        "Mystery",
-        "Supernatural",
-        "Historical",
         "Detective"
       ]
     },

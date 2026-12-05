@@ -1153,22 +1153,6 @@
       ]
     },
     {
-      "id": "tt6197170",
-      "type": "series",
-      "name": "Scum's Wish",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6197170.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "6.8",
-      "genres": [
-        "Drama",
-        "Ecchi",
-        "Psychological",
-        "Romance",
-        "School"
-      ]
-    },
-    {
       "id": "tt1158671",
       "type": "series",
       "name": "Spice and Wolf",
@@ -1182,6 +1166,22 @@
         "Romance",
         "Slice of Life",
         "Historical"
+      ]
+    },
+    {
+      "id": "tt6197170",
+      "type": "series",
+      "name": "Scum's Wish",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6197170.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "6.8",
+      "genres": [
+        "Drama",
+        "Ecchi",
+        "Psychological",
+        "Romance",
+        "School"
       ]
     },
     {
