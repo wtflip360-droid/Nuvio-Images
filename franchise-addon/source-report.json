@@ -141,7 +141,7 @@
       "name": "LEGO Star Wars Movies & Series",
       "type": "series",
       "count": 15,
-      "state": "published",
+      "state": "retained previous snapshot",
       "unresolved_seeds": [
         "The LEGO Star Wars Holiday Special|2020|movie",
         "LEGO Star Wars Terrifying Tales|2021|movie"
@@ -188,7 +188,7 @@
       "id": "ww-specials",
       "name": "Documentary & Special Movies & Series",
       "type": "movie",
-      "count": 7,
+      "count": 6,
       "state": "published",
       "unresolved_seeds": [
         "Creating the World of Harry Potter, Part 1: The Magic Begins|2009"
@@ -544,5 +544,10 @@
       "sources": []
     }
   ],
-  "source_errors": []
+  "source_errors": [
+    {
+      "source": "https://mdblist.com/lists/gillanogilvie/everything-star-wars",
+      "error": "No IMDb cards"
+    }
+  ]
 }
