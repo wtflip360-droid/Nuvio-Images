@@ -162,17 +162,17 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt21066182",
-      "type": "series",
-      "name": "Wonder Man",
-      "poster": "https://image.tmdb.org/t/p/w500/6yy9nQlFt2l6UVWzrfhszFCaZ5C.jpg",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt23112594",
       "type": "series",
       "name": "VisionQuest",
       "poster": "https://image.tmdb.org/t/p/w500/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt21066182",
+      "type": "series",
+      "name": "Wonder Man",
+      "poster": "https://image.tmdb.org/t/p/w500/6yy9nQlFt2l6UVWzrfhszFCaZ5C.jpg",
       "posterShape": "poster"
     },
     {
