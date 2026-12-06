@@ -1574,20 +1574,6 @@
       ]
     },
     {
-      "id": "tt12457334",
-      "type": "series",
-      "name": "Wandering Witch: The Journey of Elaina",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12457334.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "7.3",
-      "genres": [
-        "Adventure",
-        "Fantasy",
-        "Slice of Life"
-      ]
-    },
-    {
       "id": "tt27417996",
       "type": "series",
       "name": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too",
@@ -1602,6 +1588,20 @@
         "Romance",
         "Isekai",
         "School"
+      ]
+    },
+    {
+      "id": "tt12457334",
+      "type": "series",
+      "name": "Wandering Witch: The Journey of Elaina",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12457334.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.3",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Slice of Life"
       ]
     },
     {

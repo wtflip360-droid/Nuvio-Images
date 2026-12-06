@@ -817,6 +817,21 @@
       ]
     },
     {
+      "id": "tt26743760",
+      "type": "series",
+      "name": "The Apothecary Diaries",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt26743760.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.7",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Historical",
+        "Detective"
+      ]
+    },
+    {
       "id": "tt1480925",
       "type": "series",
       "name": "Bakemonogatari",
@@ -835,21 +850,6 @@
         "Post-Apocalyptic",
         "Detective",
         "School"
-      ]
-    },
-    {
-      "id": "tt26743760",
-      "type": "series",
-      "name": "The Apothecary Diaries",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt26743760.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "8.7",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Historical",
-        "Detective"
       ]
     },
     {

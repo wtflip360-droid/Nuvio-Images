@@ -294,23 +294,6 @@
       ]
     },
     {
-      "id": "tt12831098",
-      "type": "series",
-      "name": "Moriarty the Patriot",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12831098.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "8.1",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Psychological",
-        "Thriller",
-        "Detective",
-        "Historical"
-      ]
-    },
-    {
       "id": "tt5607616",
       "type": "series",
       "name": "Re:ZERO -Starting Life in Another World-",
@@ -328,6 +311,23 @@
         "Thriller",
         "Isekai",
         "Detective"
+      ]
+    },
+    {
+      "id": "tt12831098",
+      "type": "series",
+      "name": "Moriarty the Patriot",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12831098.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Thriller",
+        "Detective",
+        "Historical"
       ]
     },
     {

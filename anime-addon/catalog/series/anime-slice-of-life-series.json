@@ -406,12 +406,12 @@
       ]
     },
     {
-      "id": "tt3115338",
+      "id": "tt12635162",
       "type": "series",
-      "name": "Nisekoi",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3115338.jpg?tag=none",
+      "name": "DON'T TOY WITH ME, MISS NAGATORO",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12635162.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2014",
+      "releaseInfo": "2021",
       "imdbRating": "7.2",
       "genres": [
         "Comedy",
@@ -421,12 +421,12 @@
       ]
     },
     {
-      "id": "tt12635162",
+      "id": "tt3115338",
       "type": "series",
-      "name": "DON'T TOY WITH ME, MISS NAGATORO",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12635162.jpg?tag=none",
+      "name": "Nisekoi",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3115338.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2021",
+      "releaseInfo": "2014",
       "imdbRating": "7.2",
       "genres": [
         "Comedy",
@@ -1518,21 +1518,6 @@
       ]
     },
     {
-      "id": "tt32332831",
-      "type": "series",
-      "name": "Makeine: Too Many Losing Heroines!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32332831.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.7",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
       "id": "tt36034547",
       "type": "series",
       "name": "You and I Are Polar Opposites",
@@ -1546,6 +1531,21 @@
         "Slice of Life",
         "School",
         "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt32332831",
+      "type": "series",
+      "name": "Makeine: Too Many Losing Heroines!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32332831.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.7",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "School"
       ]
     }
   ]
