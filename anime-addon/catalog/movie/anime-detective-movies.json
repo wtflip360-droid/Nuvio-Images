@@ -75,21 +75,6 @@
       ]
     },
     {
-      "id": "tt1343046",
-      "type": "movie",
-      "name": "Detective Conan: The Raven Chaser",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1343046.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "7.7",
-      "genres": [
-        "Action",
-        "Drama",
-        "Mystery",
-        "Detective"
-      ]
-    },
-    {
       "id": "tt1068773",
       "type": "movie",
       "name": "Detective Conan: Captured in Her Eyes",
@@ -111,6 +96,21 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt19770970.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt1343046",
+      "type": "movie",
+      "name": "Detective Conan: The Raven Chaser",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1343046.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
       "imdbRating": "7.6",
       "genres": [
         "Action",

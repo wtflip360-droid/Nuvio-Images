@@ -125,6 +125,22 @@
       ]
     },
     {
+      "id": "tt13749654",
+      "type": "movie",
+      "name": "ARIA The CREPUSCOLO",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13749654.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.9",
+      "genres": [
+        "Fantasy",
+        "Sci-Fi",
+        "Slice of Life",
+        "Iyashikei",
+        "Space"
+      ]
+    },
+    {
       "id": "tt2061702",
       "type": "movie",
       "name": "Into the Forest of Fireflies' Light",
@@ -138,22 +154,6 @@
         "Romance",
         "Supernatural",
         "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt13749654",
-      "type": "movie",
-      "name": "ARIA The CREPUSCOLO",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13749654.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "7.8",
-      "genres": [
-        "Fantasy",
-        "Sci-Fi",
-        "Slice of Life",
-        "Iyashikei",
-        "Space"
       ]
     }
   ]

@@ -98,23 +98,6 @@
       ]
     },
     {
-      "id": "tt11032374",
-      "type": "movie",
-      "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11032374.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "8.3",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Fantasy",
-        "Mystery",
-        "Supernatural"
-      ]
-    },
-    {
       "id": "tt10068916",
       "type": "movie",
       "name": "Made in Abyss: Dawn of the Deep Soul",
@@ -131,6 +114,23 @@
         "Mystery",
         "Psychological",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt11032374",
+      "type": "movie",
+      "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11032374.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Supernatural"
       ]
     },
     {
@@ -214,8 +214,8 @@
         "Mahou Shoujo",
         "Mystery",
         "Supernatural",
-        "Isekai",
         "Space",
+        "Isekai",
         "Post-Apocalyptic",
         "Superhero"
       ]
@@ -497,6 +497,22 @@
       ]
     },
     {
+      "id": "tt13749654",
+      "type": "movie",
+      "name": "ARIA The CREPUSCOLO",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13749654.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.9",
+      "genres": [
+        "Fantasy",
+        "Sci-Fi",
+        "Slice of Life",
+        "Iyashikei",
+        "Space"
+      ]
+    },
+    {
       "id": "tt7339826",
       "type": "movie",
       "name": "Maquia: When the Promised Flower Blooms",
@@ -639,22 +655,6 @@
         "Thriller",
         "Detective",
         "Cyberpunk"
-      ]
-    },
-    {
-      "id": "tt13749654",
-      "type": "movie",
-      "name": "ARIA The CREPUSCOLO",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13749654.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "7.8",
-      "genres": [
-        "Fantasy",
-        "Sci-Fi",
-        "Slice of Life",
-        "Iyashikei",
-        "Space"
       ]
     },
     {

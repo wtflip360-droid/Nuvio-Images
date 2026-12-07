@@ -1426,6 +1426,21 @@
       ]
     },
     {
+      "id": "tt32550889",
+      "type": "series",
+      "name": "Witch Hat Atelier",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32550889.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.4",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "School"
+      ]
+    },
+    {
       "id": "tt10777610",
       "type": "series",
       "name": "Toilet-bound Hanako-kun",
@@ -1439,21 +1454,6 @@
         "Drama",
         "Mystery",
         "Supernatural",
-        "School"
-      ]
-    },
-    {
-      "id": "tt32550889",
-      "type": "series",
-      "name": "Witch Hat Atelier",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32550889.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Fantasy",
         "School"
       ]
     },

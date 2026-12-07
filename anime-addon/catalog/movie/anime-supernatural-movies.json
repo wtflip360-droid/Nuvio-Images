@@ -129,23 +129,6 @@
       ]
     },
     {
-      "id": "tt11032374",
-      "type": "movie",
-      "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11032374.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "8.3",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Fantasy",
-        "Mystery",
-        "Supernatural"
-      ]
-    },
-    {
       "id": "tt36956670",
       "type": "movie",
       "name": "JUJUTSU KAISEN: Hidden Inventory / Premature Death – The Movie",
@@ -156,6 +139,23 @@
       "genres": [
         "Action",
         "Drama",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tt11032374",
+      "type": "movie",
+      "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11032374.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mystery",
         "Supernatural"
       ]
     },
@@ -221,8 +221,8 @@
         "Mahou Shoujo",
         "Mystery",
         "Supernatural",
-        "Isekai",
         "Space",
+        "Isekai",
         "Post-Apocalyptic",
         "Superhero"
       ]

@@ -314,20 +314,6 @@
       ]
     },
     {
-      "id": "tt7161104",
-      "type": "series",
-      "name": "Welcome to the Ballroom",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7161104.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "7.9",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Sports"
-      ]
-    },
-    {
       "id": "tt2359704",
       "type": "series",
       "name": "JoJo's Bizarre Adventure (TV)",
@@ -342,6 +328,20 @@
         "Historical",
         "Drama",
         "Mystery",
+        "Sports"
+      ]
+    },
+    {
+      "id": "tt7161104",
+      "type": "series",
+      "name": "Welcome to the Ballroom",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7161104.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.9",
+      "genres": [
+        "Drama",
+        "Romance",
         "Sports"
       ]
     },

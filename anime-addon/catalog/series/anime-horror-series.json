@@ -667,8 +667,8 @@
         "Psychological",
         "Supernatural",
         "Thriller",
-        "Detective",
-        "Historical"
+        "Historical",
+        "Detective"
       ]
     },
     {
@@ -941,21 +941,6 @@
       ]
     },
     {
-      "id": "tt3894916",
-      "type": "series",
-      "name": "Terra Formars",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3894916.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "6.5",
-      "genres": [
-        "Action",
-        "Horror",
-        "Sci-Fi",
-        "Space"
-      ]
-    },
-    {
       "id": "tt35936938",
       "type": "series",
       "name": "This Monster Wants to Eat Me",
@@ -970,6 +955,21 @@
         "Romance",
         "Supernatural",
         "School"
+      ]
+    },
+    {
+      "id": "tt3894916",
+      "type": "series",
+      "name": "Terra Formars",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3894916.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "6.5",
+      "genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi",
+        "Space"
       ]
     },
     {

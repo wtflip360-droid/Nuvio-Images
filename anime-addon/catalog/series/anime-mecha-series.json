@@ -457,8 +457,8 @@
         "Mecha",
         "Sci-Fi",
         "Space",
-        "Post-Apocalyptic",
-        "Military"
+        "Military",
+        "Post-Apocalyptic"
       ]
     },
     {
@@ -693,8 +693,8 @@
         "Music",
         "Romance",
         "Sci-Fi",
-        "Space",
-        "Military"
+        "Military",
+        "Space"
       ]
     },
     {
@@ -982,8 +982,8 @@
         "Mecha",
         "Sci-Fi",
         "Cyberpunk",
-        "Space",
-        "Military"
+        "Military",
+        "Space"
       ]
     },
     {
@@ -1515,8 +1515,8 @@
         "Mecha",
         "Music",
         "Supernatural",
-        "Space",
         "Military",
+        "Space",
         "Cyberpunk"
       ]
     },

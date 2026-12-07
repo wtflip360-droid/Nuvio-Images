@@ -204,22 +204,6 @@
       ]
     },
     {
-      "id": "tt2622982",
-      "type": "series",
-      "name": "The Devil is a Part-Timer!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2622982.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "7.4",
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Romance",
-        "Slice of Life",
-        "Isekai"
-      ]
-    },
-    {
       "id": "tt30217403",
       "type": "series",
       "name": "DAN DA DAN",
@@ -235,6 +219,22 @@
         "Sci-Fi",
         "Supernatural",
         "School"
+      ]
+    },
+    {
+      "id": "tt2622982",
+      "type": "series",
+      "name": "The Devil is a Part-Timer!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2622982.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.4",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "Slice of Life",
+        "Isekai"
       ]
     },
     {
@@ -1434,20 +1434,6 @@
       ]
     },
     {
-      "id": "tt4616700",
-      "type": "series",
-      "name": "My Love Story!!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4616700.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "7.7",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "School"
-      ]
-    },
-    {
       "id": "tt32639706",
       "type": "series",
       "name": "Blue Box",
@@ -1459,6 +1445,20 @@
         "Romance",
         "Slice of Life",
         "Sports",
+        "School"
+      ]
+    },
+    {
+      "id": "tt4616700",
+      "type": "series",
+      "name": "My Love Story!!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4616700.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.7",
+      "genres": [
+        "Comedy",
+        "Romance",
         "School"
       ]
     },

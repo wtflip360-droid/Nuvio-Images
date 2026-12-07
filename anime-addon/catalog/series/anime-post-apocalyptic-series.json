@@ -1013,6 +1013,23 @@
       ]
     },
     {
+      "id": "tt43613803",
+      "type": "series",
+      "name": "Fool Night",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43613803.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller",
+        "Post-Apocalyptic",
+        "Cyberpunk"
+      ]
+    },
+    {
       "id": "tt3398976",
       "type": "series",
       "name": "Knights of Sidonia",
@@ -1026,8 +1043,8 @@
         "Mecha",
         "Sci-Fi",
         "Space",
-        "Post-Apocalyptic",
-        "Military"
+        "Military",
+        "Post-Apocalyptic"
       ]
     },
     {
@@ -1048,23 +1065,6 @@
         "Isekai",
         "Post-Apocalyptic",
         "Military"
-      ]
-    },
-    {
-      "id": "tt43613803",
-      "type": "series",
-      "name": "Fool Night",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43613803.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "genres": [
-        "Drama",
-        "Psychological",
-        "Sci-Fi",
-        "Thriller",
-        "Post-Apocalyptic",
-        "Cyberpunk"
       ]
     },
     {
@@ -1276,8 +1276,8 @@
         "Adventure",
         "Fantasy",
         "Sci-Fi",
-        "Post-Apocalyptic",
-        "Military"
+        "Military",
+        "Post-Apocalyptic"
       ]
     },
     {

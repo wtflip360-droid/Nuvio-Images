@@ -445,6 +445,24 @@
       ]
     },
     {
+      "id": "tt33165027",
+      "type": "series",
+      "name": "WITCH WATCH",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt33165027.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt6435350",
       "type": "series",
       "name": "Interviews with Monster Girls",
@@ -1446,20 +1464,6 @@
       ]
     },
     {
-      "id": "tt5321682",
-      "type": "series",
-      "name": "She and Her Cat -Everything Flows-",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5321682.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "7.4",
-      "genres": [
-        "Drama",
-        "Slice of Life",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt37421046",
       "type": "series",
       "name": "The Guy She Was Interested In Wasn't a Guy At All",
@@ -1474,17 +1478,16 @@
       ]
     },
     {
-      "id": "tt38646949",
+      "id": "tt5321682",
       "type": "series",
-      "name": "Kunon the Sorcerer Can See",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38646949.jpg?tag=none",
+      "name": "She and Her Cat -Everything Flows-",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5321682.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
+      "releaseInfo": "2016",
+      "imdbRating": "7.4",
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
+        "Drama",
+        "Slice of Life",
         "Iyashikei"
       ]
     },
@@ -1504,6 +1507,20 @@
       ]
     },
     {
+      "id": "tt43650300",
+      "type": "series",
+      "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650300.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt11405408",
       "type": "series",
       "name": "Asteroid in Love",
@@ -1515,20 +1532,6 @@
         "Comedy",
         "Slice of Life",
         "School",
-        "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt43650300",
-      "type": "series",
-      "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650300.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "genres": [
-        "Fantasy",
-        "Romance",
         "Iyashikei"
       ]
     },

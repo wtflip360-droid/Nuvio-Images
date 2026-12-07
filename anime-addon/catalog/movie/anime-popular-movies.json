@@ -364,23 +364,6 @@
       ]
     },
     {
-      "id": "tt11032374",
-      "type": "movie",
-      "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11032374.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "8.3",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Fantasy",
-        "Mystery",
-        "Supernatural"
-      ]
-    },
-    {
       "id": "tt31711040",
       "type": "movie",
       "name": "LOOK BACK",
@@ -472,6 +455,23 @@
       "genres": [
         "Action",
         "Drama",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tt11032374",
+      "type": "movie",
+      "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11032374.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mystery",
         "Supernatural"
       ]
     },
@@ -744,8 +744,8 @@
         "Mahou Shoujo",
         "Mystery",
         "Supernatural",
-        "Isekai",
         "Space",
+        "Isekai",
         "Post-Apocalyptic",
         "Superhero"
       ]
@@ -1138,8 +1138,8 @@
         "Drama",
         "Mahou Shoujo",
         "Sci-Fi",
-        "Space",
-        "School"
+        "School",
+        "Space"
       ]
     },
     {
@@ -1397,6 +1397,22 @@
       ]
     },
     {
+      "id": "tt13749654",
+      "type": "movie",
+      "name": "ARIA The CREPUSCOLO",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13749654.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.9",
+      "genres": [
+        "Fantasy",
+        "Sci-Fi",
+        "Slice of Life",
+        "Iyashikei",
+        "Space"
+      ]
+    },
+    {
       "id": "tt27521477",
       "type": "movie",
       "name": "Detective Conan: Black Iron Submarine",
@@ -1543,21 +1559,6 @@
         "Comedy",
         "Drama",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0079833",
-      "type": "movie",
-      "name": "Lupin The 3rd: The Castle of Cagliostro",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0079833.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "1979",
-      "imdbRating": "7.8",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Mystery"
       ]
     }
   ]
