@@ -613,6 +613,22 @@
       ]
     },
     {
+      "id": "tt10431290",
+      "type": "series",
+      "name": "Arifureta: From Commonplace to World's Strongest",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10431290.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Psychological",
+        "Isekai"
+      ]
+    },
+    {
       "id": "tt2902582",
       "type": "series",
       "name": "Danganronpa: The Animation",
@@ -630,22 +646,6 @@
         "School",
         "Post-Apocalyptic",
         "Action"
-      ]
-    },
-    {
-      "id": "tt10431290",
-      "type": "series",
-      "name": "Arifureta: From Commonplace to World's Strongest",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10431290.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "7.0",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Psychological",
-        "Isekai"
       ]
     },
     {

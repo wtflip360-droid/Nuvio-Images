@@ -1039,7 +1039,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32639706.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2024",
-      "imdbRating": "8.1",
+      "imdbRating": "8.2",
       "genres": [
         "Romance",
         "Slice of Life",
@@ -1433,6 +1433,20 @@
       ]
     },
     {
+      "id": "tt37421046",
+      "type": "series",
+      "name": "The Guy She Was Interested In Wasn't a Guy At All",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2027",
+      "genres": [
+        "Music",
+        "Romance",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt38273912",
       "type": "series",
       "name": "Botan Kamiina Fully Blossoms When Drunk",
@@ -1459,20 +1473,6 @@
         "Drama",
         "Romance",
         "Slice of Life",
-        "School",
-        "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt37421046",
-      "type": "series",
-      "name": "The Guy She Was Interested In Wasn't a Guy At All",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2027",
-      "genres": [
-        "Music",
-        "Romance",
         "School",
         "Iyashikei"
       ]

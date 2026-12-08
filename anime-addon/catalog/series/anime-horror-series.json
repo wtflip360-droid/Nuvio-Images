@@ -488,6 +488,21 @@
       ]
     },
     {
+      "id": "tt0985344",
+      "type": "series",
+      "name": "Claymore",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0985344.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "7.7",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Horror"
+      ]
+    },
+    {
       "id": "tt5537534",
       "type": "series",
       "name": "AJIN: Demi-Human",
@@ -502,21 +517,6 @@
         "Supernatural",
         "Military",
         "Detective"
-      ]
-    },
-    {
-      "id": "tt0985344",
-      "type": "series",
-      "name": "Claymore",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0985344.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "7.7",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Horror"
       ]
     },
     {
@@ -1471,22 +1471,6 @@
       ]
     },
     {
-      "id": "tt34754751",
-      "type": "series",
-      "name": "Hell Teacher: Jigoku Sensei Nube (2025)",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt34754751.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.9",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Horror",
-        "Supernatural",
-        "School"
-      ]
-    },
-    {
       "id": "tt0288355",
       "type": "series",
       "name": "Devilman",
@@ -1504,18 +1488,19 @@
       ]
     },
     {
-      "id": "tt31435652",
+      "id": "tt34754751",
       "type": "series",
-      "name": "Nyaight of the Living Cat",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31435652.jpg?tag=none",
+      "name": "Hell Teacher: Jigoku Sensei Nube (2025)",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt34754751.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2025",
-      "imdbRating": "6.1",
+      "imdbRating": "6.9",
       "genres": [
         "Action",
         "Comedy",
         "Horror",
-        "Post-Apocalyptic"
+        "Supernatural",
+        "School"
       ]
     },
     {
@@ -1532,6 +1517,21 @@
         "Horror",
         "Mystery",
         "Supernatural",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt31435652",
+      "type": "series",
+      "name": "Nyaight of the Living Cat",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31435652.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.1",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Horror",
         "Post-Apocalyptic"
       ]
     },

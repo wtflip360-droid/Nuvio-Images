@@ -992,6 +992,23 @@
       ]
     },
     {
+      "id": "tt43613803",
+      "type": "series",
+      "name": "Fool Night",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43613803.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller",
+        "Post-Apocalyptic",
+        "Cyberpunk"
+      ]
+    },
+    {
       "id": "tt3981902",
       "type": "series",
       "name": "Yuki Yuna is a Hero",
@@ -1010,23 +1027,6 @@
         "School",
         "Superhero",
         "Isekai"
-      ]
-    },
-    {
-      "id": "tt43613803",
-      "type": "series",
-      "name": "Fool Night",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43613803.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "genres": [
-        "Drama",
-        "Psychological",
-        "Sci-Fi",
-        "Thriller",
-        "Post-Apocalyptic",
-        "Cyberpunk"
       ]
     },
     {
@@ -1361,21 +1361,6 @@
       ]
     },
     {
-      "id": "tt3104246",
-      "type": "series",
-      "name": "Arpeggio of Blue Steel",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3104246.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "6.9",
-      "genres": [
-        "Action",
-        "Sci-Fi",
-        "Post-Apocalyptic",
-        "Military"
-      ]
-    },
-    {
       "id": "tt30326044",
       "type": "series",
       "name": "ATRI -My Dear Moments-",
@@ -1388,6 +1373,21 @@
         "Romance",
         "Sci-Fi",
         "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt3104246",
+      "type": "series",
+      "name": "Arpeggio of Blue Steel",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3104246.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Military"
       ]
     },
     {

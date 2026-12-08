@@ -108,7 +108,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32639706.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2024",
-      "imdbRating": "8.1",
+      "imdbRating": "8.2",
       "genres": [
         "Romance",
         "Slice of Life",
@@ -1224,21 +1224,6 @@
       ]
     },
     {
-      "id": "tt2074166",
-      "type": "series",
-      "name": "Ro-Kyu-Bu ~ Fast Break!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2074166.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2011",
-      "imdbRating": "6.8",
-      "genres": [
-        "Comedy",
-        "Ecchi",
-        "Sports",
-        "School"
-      ]
-    },
-    {
       "id": "tt37431541",
       "type": "series",
       "name": "Hands off: Sawaranaide Kotesashi-kun!",
@@ -1250,6 +1235,21 @@
         "Comedy",
         "Ecchi",
         "Romance",
+        "Sports",
+        "School"
+      ]
+    },
+    {
+      "id": "tt2074166",
+      "type": "series",
+      "name": "Ro-Kyu-Bu ~ Fast Break!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2074166.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "6.8",
+      "genres": [
+        "Comedy",
+        "Ecchi",
         "Sports",
         "School"
       ]

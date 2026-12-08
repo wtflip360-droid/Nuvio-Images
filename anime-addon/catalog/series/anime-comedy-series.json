@@ -790,20 +790,6 @@
       ]
     },
     {
-      "id": "tt2348803",
-      "type": "series",
-      "name": "Kuroko's Basketball",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2348803.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "8.1",
-      "genres": [
-        "Comedy",
-        "Sports",
-        "School"
-      ]
-    },
-    {
       "id": "tt15975122",
       "type": "series",
       "name": "Call of the Night",
@@ -818,6 +804,20 @@
         "Slice of Life",
         "Supernatural",
         "Detective"
+      ]
+    },
+    {
+      "id": "tt2348803",
+      "type": "series",
+      "name": "Kuroko's Basketball",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2348803.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy",
+        "Sports",
+        "School"
       ]
     },
     {
@@ -1474,22 +1474,6 @@
       ]
     },
     {
-      "id": "tt7155052",
-      "type": "series",
-      "name": "Tsuredure Children",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7155052.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "7.3",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
       "id": "tt28776190",
       "type": "series",
       "name": "Shangri-La Frontier",
@@ -1503,6 +1487,22 @@
         "Comedy",
         "Fantasy",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt7155052",
+      "type": "series",
+      "name": "Tsuredure Children",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7155052.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.3",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life",
+        "School"
       ]
     },
     {

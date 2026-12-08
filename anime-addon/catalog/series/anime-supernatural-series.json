@@ -1064,6 +1064,22 @@
       ]
     },
     {
+      "id": "tt4623042",
+      "type": "series",
+      "name": "Yamada and the Seven Witches",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4623042.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.3",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Romance",
+        "Supernatural",
+        "School"
+      ]
+    },
+    {
       "id": "tt2250034",
       "type": "series",
       "name": "Kokoro Connect",
@@ -1080,16 +1096,16 @@
       ]
     },
     {
-      "id": "tt4623042",
+      "id": "tt0774809",
       "type": "series",
-      "name": "Yamada and the Seven Witches",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4623042.jpg?tag=none",
+      "name": "Fate/stay night",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0774809.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "7.3",
+      "releaseInfo": "2006",
+      "imdbRating": "7.0",
       "genres": [
-        "Comedy",
-        "Mystery",
+        "Action",
+        "Fantasy",
         "Romance",
         "Supernatural",
         "School"
@@ -1108,22 +1124,6 @@
         "Mystery",
         "Supernatural",
         "Historical"
-      ]
-    },
-    {
-      "id": "tt0774809",
-      "type": "series",
-      "name": "Fate/stay night",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0774809.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "7.0",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Romance",
-        "Supernatural",
-        "School"
       ]
     },
     {

@@ -1346,22 +1346,6 @@
       ]
     },
     {
-      "id": "tt2250034",
-      "type": "series",
-      "name": "Kokoro Connect",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2250034.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "7.5",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Slice of Life",
-        "Supernatural",
-        "School"
-      ]
-    },
-    {
       "id": "tt4623042",
       "type": "series",
       "name": "Yamada and the Seven Witches",
@@ -1373,6 +1357,22 @@
         "Comedy",
         "Mystery",
         "Romance",
+        "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt2250034",
+      "type": "series",
+      "name": "Kokoro Connect",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2250034.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.5",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life",
         "Supernatural",
         "School"
       ]
