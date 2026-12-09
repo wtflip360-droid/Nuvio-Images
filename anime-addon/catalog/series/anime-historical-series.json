@@ -984,6 +984,21 @@
       ]
     },
     {
+      "id": "tt41293157",
+      "type": "series",
+      "name": "Though I Am an Inept Villainess",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41293157.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Historical"
+      ]
+    },
+    {
       "id": "tt13677314",
       "type": "series",
       "name": "Taisho Otome Fairy Tale",
@@ -998,21 +1013,6 @@
         "Slice of Life",
         "Historical",
         "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt41293157",
-      "type": "series",
-      "name": "Though I Am an Inept Villainess",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41293157.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Romance",
-        "Historical"
       ]
     },
     {
@@ -1542,6 +1542,20 @@
       ]
     },
     {
+      "id": "tt17501150",
+      "type": "series",
+      "name": "Bibliophile Princess",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt17501150.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "6.7",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Historical"
+      ]
+    },
+    {
       "id": "tt3957550",
       "type": "series",
       "name": "Garo: The Animation",
@@ -1553,20 +1567,6 @@
         "Action",
         "Fantasy",
         "Supernatural",
-        "Historical"
-      ]
-    },
-    {
-      "id": "tt17501150",
-      "type": "series",
-      "name": "Bibliophile Princess",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt17501150.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "6.7",
-      "genres": [
-        "Drama",
-        "Romance",
         "Historical"
       ]
     },

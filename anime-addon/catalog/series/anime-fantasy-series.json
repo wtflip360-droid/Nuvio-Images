@@ -514,22 +514,6 @@
       ]
     },
     {
-      "id": "tt6185782",
-      "type": "series",
-      "name": "Miss Kobayashi's Dragon Maid",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6185782.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "7.9",
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Slice of Life",
-        "Isekai",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt1773185",
       "type": "series",
       "name": "Puella Magi Madoka Magica",
@@ -544,6 +528,22 @@
         "Mahou Shoujo",
         "Psychological",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt6185782",
+      "type": "series",
+      "name": "Miss Kobayashi's Dragon Maid",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6185782.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.9",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life",
+        "Isekai",
+        "Iyashikei"
       ]
     },
     {

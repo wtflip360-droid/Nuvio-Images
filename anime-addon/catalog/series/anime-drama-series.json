@@ -519,22 +519,6 @@
       ]
     },
     {
-      "id": "tt4279012",
-      "type": "series",
-      "name": "Death Parade",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4279012.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "7.9",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Psychological",
-        "Supernatural",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt13293588",
       "type": "series",
       "name": "Mushoku Tensei: Jobless Reincarnation",
@@ -550,6 +534,22 @@
         "Isekai",
         "Post-Apocalyptic",
         "School"
+      ]
+    },
+    {
+      "id": "tt4279012",
+      "type": "series",
+      "name": "Death Parade",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4279012.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.9",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller"
       ]
     },
     {
@@ -784,21 +784,6 @@
       ]
     },
     {
-      "id": "tt2051178",
-      "type": "series",
-      "name": "Fate/Zero",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2051178.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2011",
-      "imdbRating": "8.3",
-      "genres": [
-        "Action",
-        "Drama",
-        "Fantasy",
-        "Supernatural"
-      ]
-    },
-    {
       "id": "tt0434706",
       "type": "series",
       "name": "Monster",
@@ -814,6 +799,21 @@
         "Thriller",
         "Detective",
         "Historical"
+      ]
+    },
+    {
+      "id": "tt2051178",
+      "type": "series",
+      "name": "Fate/Zero",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2051178.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.3",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Supernatural"
       ]
     },
     {

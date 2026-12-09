@@ -1080,23 +1080,6 @@
       ]
     },
     {
-      "id": "tt8225204",
-      "type": "series",
-      "name": "Golden Kamuy",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8225204.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "8.1",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Historical",
-        "Military",
-        "Detective"
-      ]
-    },
-    {
       "id": "tt16969708",
       "type": "series",
       "name": "Scott Pilgrim Takes Off",
@@ -1111,6 +1094,23 @@
         "Mystery",
         "Romance",
         "Supernatural",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt8225204",
+      "type": "series",
+      "name": "Golden Kamuy",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8225204.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Historical",
+        "Military",
         "Detective"
       ]
     },
