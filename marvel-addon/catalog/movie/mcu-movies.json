@@ -202,69 +202,6 @@
       "name": "Thor: Love and Thunder",
       "poster": "https://image.tmdb.org/t/p/w500/pIkRyD18kl4FhoCNQuWxWu5cBLM.jpg",
       "posterShape": "poster"
-    },
-    {
-      "id": "tt9114286",
-      "type": "movie",
-      "name": "Black Panther: Wakanda Forever",
-      "poster": "https://image.tmdb.org/t/p/w500/sv1xJUazXeYqALzczSZ3O6nkH75.jpg",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt10954600",
-      "type": "movie",
-      "name": "Ant-Man and the Wasp: Quantumania",
-      "poster": "https://image.tmdb.org/t/p/w500/14SLpyaZRyld83ERrxbjvD73D6Q.jpg",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt6791350",
-      "type": "movie",
-      "name": "Guardians of the Galaxy Vol. 3",
-      "poster": "https://image.tmdb.org/t/p/w500/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt10676048",
-      "type": "movie",
-      "name": "The Marvels",
-      "poster": "https://image.tmdb.org/t/p/w500/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt6263850",
-      "type": "movie",
-      "name": "Deadpool & Wolverine",
-      "poster": "https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt14513804",
-      "type": "movie",
-      "name": "Captain America: Brave New World",
-      "poster": "https://image.tmdb.org/t/p/w500/pzIddUEMWhWzfvLI3TwxUG2wGoi.jpg",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt20969586",
-      "type": "movie",
-      "name": "Thunderbolts*",
-      "poster": "https://image.tmdb.org/t/p/w500/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt10676052",
-      "type": "movie",
-      "name": "The Fantastic 4: First Steps",
-      "poster": "https://image.tmdb.org/t/p/w500/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt22084616",
-      "type": "movie",
-      "name": "Spider-Man: Brand New Day",
-      "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "posterShape": "poster"
     }
   ]
 }
