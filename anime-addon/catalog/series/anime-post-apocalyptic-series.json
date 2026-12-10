@@ -423,24 +423,6 @@
       ]
     },
     {
-      "id": "tt1480925",
-      "type": "series",
-      "name": "Bakemonogatari",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1480925.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "8.4",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Mystery",
-        "Psychological",
-        "Romance",
-        "Supernatural",
-        "Post-Apocalyptic"
-      ]
-    },
-    {
       "id": "tt0251439",
       "type": "series",
       "name": "Trigun",
@@ -456,6 +438,24 @@
         "Sci-Fi",
         "Post-Apocalyptic",
         "Space"
+      ]
+    },
+    {
+      "id": "tt1480925",
+      "type": "series",
+      "name": "Bakemonogatari",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1480925.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "8.4",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "Supernatural",
+        "Post-Apocalyptic"
       ]
     },
     {
@@ -894,6 +894,22 @@
       ]
     },
     {
+      "id": "tt31146105",
+      "type": "series",
+      "name": "THE NEW GATE",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31146105.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
       "id": "tt0367439",
       "type": "series",
       "name": "Wolf's Rain",
@@ -908,22 +924,6 @@
         "Fantasy",
         "Mystery",
         "Sci-Fi",
-        "Post-Apocalyptic"
-      ]
-    },
-    {
-      "id": "tt31146105",
-      "type": "series",
-      "name": "THE NEW GATE",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31146105.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "6.4",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Isekai",
         "Post-Apocalyptic"
       ]
     },

@@ -1330,22 +1330,6 @@
       ]
     },
     {
-      "id": "tt0962826",
-      "type": "series",
-      "name": "Black Lagoon",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0962826.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "7.8",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Thriller",
-        "Military"
-      ]
-    },
-    {
       "id": "tt1745240",
       "type": "series",
       "name": "Kimi ni Todoke: From Me to You",
@@ -1359,6 +1343,22 @@
         "Romance",
         "Slice of Life",
         "School"
+      ]
+    },
+    {
+      "id": "tt0962826",
+      "type": "series",
+      "name": "Black Lagoon",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0962826.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Thriller",
+        "Military"
       ]
     },
     {

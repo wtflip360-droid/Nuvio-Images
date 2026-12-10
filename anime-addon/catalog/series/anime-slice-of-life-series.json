@@ -228,6 +228,20 @@
       ]
     },
     {
+      "id": "tt8254880",
+      "type": "series",
+      "name": "Wotakoi: Love is Hard for Otaku",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8254880.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.6",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ]
+    },
+    {
       "id": "tt6185782",
       "type": "series",
       "name": "Miss Kobayashi's Dragon Maid",
@@ -241,20 +255,6 @@
         "Slice of Life",
         "Isekai",
         "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt8254880",
-      "type": "series",
-      "name": "Wotakoi: Love is Hard for Otaku",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8254880.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "7.6",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life"
       ]
     },
     {

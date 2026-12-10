@@ -1299,6 +1299,20 @@
       ]
     },
     {
+      "id": "tt2013293",
+      "type": "movie",
+      "name": "The Wind Rises",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2013293.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.9",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Historical"
+      ]
+    },
+    {
       "id": "tt0990372",
       "type": "movie",
       "name": "Detective Conan: The Phantom of Baker Street",
@@ -1311,20 +1325,6 @@
         "Mystery",
         "Detective",
         "Isekai"
-      ]
-    },
-    {
-      "id": "tt2013293",
-      "type": "movie",
-      "name": "The Wind Rises",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2013293.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "7.9",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Historical"
       ]
     },
     {

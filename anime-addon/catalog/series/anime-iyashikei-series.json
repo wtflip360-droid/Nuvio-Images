@@ -818,20 +818,6 @@
       ]
     },
     {
-      "id": "tt15533674",
-      "type": "series",
-      "name": "Akebi’s Sailor Uniform",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15533674.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.5",
-      "genres": [
-        "Slice of Life",
-        "School",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt39443176",
       "type": "series",
       "name": "Gals Can't Be Kind to Otaku!?",
@@ -842,6 +828,20 @@
       "genres": [
         "Comedy",
         "Romance",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt15533674",
+      "type": "series",
+      "name": "Akebi’s Sailor Uniform",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15533674.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5",
+      "genres": [
+        "Slice of Life",
         "School",
         "Iyashikei"
       ]
@@ -1400,6 +1400,20 @@
       ]
     },
     {
+      "id": "tt37421046",
+      "type": "series",
+      "name": "The Guy She Was Interested In Wasn't a Guy At All",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2027",
+      "genres": [
+        "Music",
+        "Romance",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt8693220",
       "type": "series",
       "name": "How to Keep a Mummy",
@@ -1413,20 +1427,6 @@
         "Supernatural",
         "Iyashikei",
         "School"
-      ]
-    },
-    {
-      "id": "tt37421046",
-      "type": "series",
-      "name": "The Guy She Was Interested In Wasn't a Guy At All",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2027",
-      "genres": [
-        "Music",
-        "Romance",
-        "School",
-        "Iyashikei"
       ]
     },
     {

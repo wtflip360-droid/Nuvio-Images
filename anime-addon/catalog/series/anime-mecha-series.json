@@ -101,7 +101,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2575684.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2013",
-      "imdbRating": "7.2",
+      "imdbRating": "7.3",
       "genres": [
         "Action",
         "Comedy",
@@ -610,6 +610,25 @@
       ]
     },
     {
+      "id": "tt41298100",
+      "type": "series",
+      "name": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41298100.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Mecha",
+        "Romance",
+        "Sci-Fi",
+        "Space",
+        "Isekai"
+      ]
+    },
+    {
       "id": "tt13580730",
       "type": "series",
       "name": "SAKUGAN",
@@ -622,25 +641,6 @@
         "Mecha",
         "Sci-Fi",
         "Post-Apocalyptic"
-      ]
-    },
-    {
-      "id": "tt41298100",
-      "type": "series",
-      "name": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41298100.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.9",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Drama",
-        "Mecha",
-        "Romance",
-        "Sci-Fi",
-        "Space",
-        "Isekai"
       ]
     },
     {

@@ -1088,20 +1088,6 @@
       ]
     },
     {
-      "id": "tt22889156",
-      "type": "series",
-      "name": "The Magical Revolution of the Reincarnated Princess and the Genius Young Lady",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt22889156.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "7.6",
-      "genres": [
-        "Fantasy",
-        "Romance",
-        "Isekai"
-      ]
-    },
-    {
       "id": "tt18574004",
       "type": "series",
       "name": "Parallel World Pharmacy",
@@ -1114,6 +1100,20 @@
         "Isekai",
         "Iyashikei",
         "Historical"
+      ]
+    },
+    {
+      "id": "tt22889156",
+      "type": "series",
+      "name": "The Magical Revolution of the Reincarnated Princess and the Genius Young Lady",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt22889156.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Isekai"
       ]
     },
     {
@@ -1317,7 +1317,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31975847.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2024",
-      "imdbRating": "7.3",
+      "imdbRating": "7.2",
       "genres": [
         "Adventure",
         "Fantasy",

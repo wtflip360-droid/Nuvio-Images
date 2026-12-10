@@ -1418,6 +1418,21 @@
       ]
     },
     {
+      "id": "tt32639706",
+      "type": "series",
+      "name": "Blue Box",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32639706.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.0",
+      "genres": [
+        "Romance",
+        "Slice of Life",
+        "Sports",
+        "School"
+      ]
+    },
+    {
       "id": "tt7088332",
       "type": "series",
       "name": "In Another World With My Smartphone",
@@ -1431,21 +1446,6 @@
         "Fantasy",
         "Romance",
         "Isekai"
-      ]
-    },
-    {
-      "id": "tt32639706",
-      "type": "series",
-      "name": "Blue Box",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32639706.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "8.0",
-      "genres": [
-        "Romance",
-        "Slice of Life",
-        "Sports",
-        "School"
       ]
     },
     {
