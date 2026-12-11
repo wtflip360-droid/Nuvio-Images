@@ -1,0 +1,55 @@
+name: Weekly Nuvio keep-alive
+on:
+  schedule:
+    - cron: '17 9 * * 1'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/nuvio-keepalive.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: nuvio-weekly-keepalive
+  cancel-in-progress: false
+jobs:
+  keepalive:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Commit only the keep-alive timestamp
+        shell: bash
+        run: |
+          set -euo pipefail
+          file=.nuvio-keepalive.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            # Refresh our disposable runner checkout; never force-push.
+            git fetch --no-tags origin main
+            git reset --hard origin/main
+            old="$(cat "$file" 2>/dev/null || true)"
+            stamp="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            if [[ "$stamp" == "$old" ]]; then
+              sleep 2
+              stamp="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            fi
+            printf '%s\n' "$stamp" > "$file"
+            git add -- "$file"
+            test "$(git diff --cached --name-only)" = "$file"
+            git commit -m "chore: weekly Nuvio keep-alive [skip ci]"
+            commit="$(git rev-parse HEAD)"
+            test "$(git diff-tree --no-commit-id --name-only -r "$commit")" = "$file"
+            if git push origin HEAD:refs/heads/main; then
+              git fetch --no-tags origin main
+              git merge-base --is-ancestor "$commit" origin/main
+              echo "VERIFIED: $commit updates only $file ($stamp)"
+              exit 0
+            fi
+            if [[ "$attempt" != 3 ]]; then sleep 5; fi
+          done
+          echo "::error::Keep-alive push failed after three attempts"
+          exit 1
