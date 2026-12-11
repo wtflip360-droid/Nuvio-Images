@@ -1263,22 +1263,6 @@
       ]
     },
     {
-      "id": "tt2320220",
-      "type": "series",
-      "name": "Kamisama Kiss",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2320220.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "8.1",
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Romance",
-        "Supernatural",
-        "School"
-      ]
-    },
-    {
       "id": "tt16231800",
       "type": "series",
       "name": "More than a Married Couple, but Not Lovers.",
@@ -1291,6 +1275,22 @@
         "Drama",
         "Ecchi",
         "Romance",
+        "School"
+      ]
+    },
+    {
+      "id": "tt2320220",
+      "type": "series",
+      "name": "Kamisama Kiss",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2320220.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "Supernatural",
         "School"
       ]
     },

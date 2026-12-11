@@ -871,21 +871,6 @@
       ]
     },
     {
-      "id": "tt33054366",
-      "type": "series",
-      "name": "Negative Positive Angler",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt33054366.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.3",
-      "genres": [
-        "Drama",
-        "Slice of Life",
-        "Sports",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt3104096",
       "type": "series",
       "name": "Walkure Romanze",
@@ -898,6 +883,21 @@
         "Romance",
         "Sports",
         "School"
+      ]
+    },
+    {
+      "id": "tt33054366",
+      "type": "series",
+      "name": "Negative Positive Angler",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt33054366.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "genres": [
+        "Drama",
+        "Slice of Life",
+        "Sports",
+        "Iyashikei"
       ]
     },
     {

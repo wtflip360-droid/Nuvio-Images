@@ -823,24 +823,6 @@
       ]
     },
     {
-      "id": "tt0275277",
-      "type": "movie",
-      "name": "Cowboy Bebop: The Movie - Knockin' on Heaven's Door",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0275277.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2001",
-      "imdbRating": "8.0",
-      "genres": [
-        "Action",
-        "Drama",
-        "Mystery",
-        "Sci-Fi",
-        "Space",
-        "Cyberpunk",
-        "Military"
-      ]
-    },
-    {
       "id": "tt2967286",
       "type": "movie",
       "name": "Steins;Gate The Movie – Load Region of Déjà Vu",
@@ -871,6 +853,24 @@
         "Fantasy",
         "Supernatural",
         "Isekai"
+      ]
+    },
+    {
+      "id": "tt0275277",
+      "type": "movie",
+      "name": "Cowboy Bebop: The Movie - Knockin' on Heaven's Door",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0275277.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Space",
+        "Cyberpunk",
+        "Military"
       ]
     },
     {
@@ -1363,6 +1363,21 @@
       ]
     },
     {
+      "id": "tt38650422",
+      "type": "movie",
+      "name": "The Dangers in My Heart: The Movie",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38650422.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "School"
+      ]
+    },
+    {
       "id": "tt38491451",
       "type": "movie",
       "name": "Tatsuki Fujimoto 17-26",
@@ -1378,21 +1393,6 @@
         "Sci-Fi",
         "Slice of Life",
         "Supernatural",
-        "School"
-      ]
-    },
-    {
-      "id": "tt38650422",
-      "type": "movie",
-      "name": "The Dangers in My Heart: The Movie",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38650422.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life",
         "School"
       ]
     },

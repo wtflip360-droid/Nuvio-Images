@@ -183,6 +183,21 @@
       ]
     },
     {
+      "id": "tt2967286",
+      "type": "movie",
+      "name": "Steins;Gate The Movie – Load Region of Déjà Vu",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2967286.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt0275277",
       "type": "movie",
       "name": "Cowboy Bebop: The Movie - Knockin' on Heaven's Door",
@@ -198,21 +213,6 @@
         "Space",
         "Cyberpunk",
         "Military"
-      ]
-    },
-    {
-      "id": "tt2967286",
-      "type": "movie",
-      "name": "Steins;Gate The Movie – Load Region of Déjà Vu",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2967286.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "8.0",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Sci-Fi",
-        "Thriller"
       ]
     },
     {

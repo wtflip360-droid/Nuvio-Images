@@ -1388,20 +1388,6 @@
       ]
     },
     {
-      "id": "tt7224994",
-      "type": "series",
-      "name": "Restaurant to Another World",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7224994.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "7.5",
-      "genres": [
-        "Fantasy",
-        "Slice of Life",
-        "Isekai"
-      ]
-    },
-    {
       "id": "tt30146725",
       "type": "series",
       "name": "My Instant Death Ability is Overpowered",
@@ -1414,6 +1400,20 @@
         "Adventure",
         "Comedy",
         "Fantasy",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt7224994",
+      "type": "series",
+      "name": "Restaurant to Another World",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7224994.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.5",
+      "genres": [
+        "Fantasy",
+        "Slice of Life",
         "Isekai"
       ]
     },

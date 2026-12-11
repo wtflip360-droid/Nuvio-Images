@@ -1169,6 +1169,20 @@
       ]
     },
     {
+      "id": "tt21621494",
+      "type": "series",
+      "name": "Delicious in Dungeon",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21621494.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ]
+    },
+    {
       "id": "tt11680468",
       "type": "series",
       "name": "Great Pretender",
@@ -1181,20 +1195,6 @@
         "Comedy",
         "Drama",
         "Thriller"
-      ]
-    },
-    {
-      "id": "tt21621494",
-      "type": "series",
-      "name": "Delicious in Dungeon",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21621494.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "8.3",
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Fantasy"
       ]
     },
     {

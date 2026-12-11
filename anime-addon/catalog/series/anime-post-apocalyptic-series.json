@@ -959,20 +959,6 @@
       ]
     },
     {
-      "id": "tt12031040",
-      "type": "series",
-      "name": "Japan Sinks: 2020",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12031040.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "6.3",
-      "genres": [
-        "Drama",
-        "Sci-Fi",
-        "Post-Apocalyptic"
-      ]
-    },
-    {
       "id": "tt43613803",
       "type": "series",
       "name": "Fool Night",
@@ -987,6 +973,20 @@
         "Thriller",
         "Post-Apocalyptic",
         "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt12031040",
+      "type": "series",
+      "name": "Japan Sinks: 2020",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12031040.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "6.3",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Post-Apocalyptic"
       ]
     },
     {
@@ -1391,6 +1391,21 @@
       ]
     },
     {
+      "id": "tt0091211",
+      "type": "series",
+      "name": "Fist of the North Star 2",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0091211.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1987",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Drama",
+        "Post-Apocalyptic",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt2127216",
       "type": "series",
       "name": "UN-GO",
@@ -1407,21 +1422,6 @@
         "Detective",
         "Military",
         "Post-Apocalyptic"
-      ]
-    },
-    {
-      "id": "tt0091211",
-      "type": "series",
-      "name": "Fist of the North Star 2",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0091211.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "1987",
-      "imdbRating": "7.8",
-      "genres": [
-        "Action",
-        "Drama",
-        "Post-Apocalyptic",
-        "Sci-Fi"
       ]
     },
     {

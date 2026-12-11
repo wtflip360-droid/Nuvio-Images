@@ -1112,20 +1112,6 @@
       ]
     },
     {
-      "id": "tt29233201",
-      "type": "series",
-      "name": "BARTENDER Glass of God",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt29233201.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.3",
-      "genres": [
-        "Drama",
-        "Slice of Life",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt28634577",
       "type": "series",
       "name": "Grandpa and Grandma Turn Young Again",
@@ -1137,6 +1123,20 @@
         "Comedy",
         "Fantasy",
         "Romance",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt29233201",
+      "type": "series",
+      "name": "BARTENDER Glass of God",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt29233201.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "genres": [
+        "Drama",
         "Slice of Life",
         "Iyashikei"
       ]
@@ -1386,20 +1386,6 @@
       ]
     },
     {
-      "id": "tt21345982",
-      "type": "series",
-      "name": "Play It Cool, Guys",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21345982.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.8",
-      "genres": [
-        "Comedy",
-        "Slice of Life",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt37421046",
       "type": "series",
       "name": "The Guy She Was Interested In Wasn't a Guy At All",
@@ -1410,6 +1396,20 @@
         "Music",
         "Romance",
         "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt21345982",
+      "type": "series",
+      "name": "Play It Cool, Guys",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21345982.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
         "Iyashikei"
       ]
     },
