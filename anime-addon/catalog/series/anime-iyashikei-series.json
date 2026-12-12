@@ -1339,6 +1339,22 @@
       ]
     },
     {
+      "id": "tt39443960",
+      "type": "series",
+      "name": "The Klutzy Class Monitor and the Girl with the Short Skirt",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39443960.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt28100780",
       "type": "series",
       "name": "The Masterful Cat is Depressed Again Today",
@@ -1354,17 +1370,15 @@
       ]
     },
     {
-      "id": "tt39443960",
+      "id": "tt37421046",
       "type": "series",
-      "name": "The Klutzy Class Monitor and the Girl with the Short Skirt",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39443960.jpg?tag=none",
+      "name": "The Guy She Was Interested In Wasn't a Guy At All",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
+      "releaseInfo": "2027",
       "genres": [
-        "Comedy",
+        "Music",
         "Romance",
-        "Slice of Life",
         "School",
         "Iyashikei"
       ]
@@ -1382,20 +1396,6 @@
         "Fantasy",
         "Slice of Life",
         "Isekai",
-        "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt37421046",
-      "type": "series",
-      "name": "The Guy She Was Interested In Wasn't a Guy At All",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2027",
-      "genres": [
-        "Music",
-        "Romance",
-        "School",
         "Iyashikei"
       ]
     },
@@ -1536,18 +1536,20 @@
       ]
     },
     {
-      "id": "tt30643998",
+      "id": "tt31975268",
       "type": "series",
-      "name": "'Tis Time for \"Torture,\" Princess",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt30643998.jpg?tag=none",
+      "name": "Studio Apartment, Good Lighting, Angel Included",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31975268.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2024",
-      "imdbRating": "7.5",
+      "imdbRating": "6.9",
       "genres": [
         "Comedy",
-        "Fantasy",
+        "Romance",
         "Slice of Life",
-        "Iyashikei"
+        "Supernatural",
+        "Iyashikei",
+        "School"
       ]
     }
   ]

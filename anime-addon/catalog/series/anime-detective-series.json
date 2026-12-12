@@ -1348,22 +1348,6 @@
       ]
     },
     {
-      "id": "tt1715081",
-      "type": "series",
-      "name": "Psychic Detective Yakumo",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1715081.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2010",
-      "imdbRating": "6.8",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Romance",
-        "Supernatural",
-        "Detective"
-      ]
-    },
-    {
       "id": "tt14377292",
       "type": "series",
       "name": "Fuuto PI",
@@ -1375,6 +1359,22 @@
         "Action",
         "Drama",
         "Mystery",
+        "Supernatural",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt1715081",
+      "type": "series",
+      "name": "Psychic Detective Yakumo",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1715081.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "6.8",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Romance",
         "Supernatural",
         "Detective"
       ]

@@ -316,24 +316,6 @@
       ]
     },
     {
-      "id": "tt9239552",
-      "type": "movie",
-      "name": "KONOSUBA -God's blessing on this wonderful world!- Legend of Crimson",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9239552.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.0",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Ecchi",
-        "Fantasy",
-        "Supernatural",
-        "Isekai"
-      ]
-    },
-    {
       "id": "tt0275277",
       "type": "movie",
       "name": "Cowboy Bebop: The Movie - Knockin' on Heaven's Door",
@@ -349,6 +331,24 @@
         "Space",
         "Cyberpunk",
         "Military"
+      ]
+    },
+    {
+      "id": "tt9239552",
+      "type": "movie",
+      "name": "KONOSUBA -God's blessing on this wonderful world!- Legend of Crimson",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9239552.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Supernatural",
+        "Isekai"
       ]
     },
     {
