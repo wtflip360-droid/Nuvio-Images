@@ -57,19 +57,19 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt0142233",
-      "type": "movie",
-      "name": "Dragon Ball Z: The Tree of Might",
-      "releaseInfo": "1990",
-      "poster": "https://images.metahub.space/poster/small/tt0142233/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt1125254",
       "type": "movie",
       "name": "Dragon Ball Z: Cooler's Revenge",
       "releaseInfo": "1991",
       "poster": "https://images.metahub.space/poster/small/tt1125254/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0142233",
+      "type": "movie",
+      "name": "Dragon Ball Z: The Tree of Might",
+      "releaseInfo": "1990",
+      "poster": "https://images.metahub.space/poster/small/tt0142233/img",
       "posterShape": "poster"
     },
     {
