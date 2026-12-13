@@ -56,6 +56,22 @@
       ]
     },
     {
+      "id": "tt0434665",
+      "type": "series",
+      "name": "Bleach",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0434665.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural",
+        "School",
+        "Isekai"
+      ]
+    },
+    {
       "id": "tt5370118",
       "type": "series",
       "name": "KONOSUBA -God's blessing on this wonderful world!",
@@ -1609,21 +1625,6 @@
       "genres": [
         "Action",
         "Adventure",
-        "Fantasy",
-        "Isekai"
-      ]
-    },
-    {
-      "id": "tt28100731",
-      "type": "series",
-      "name": "Reborn as a Vending Machine, I Now Wander the Dungeon",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt28100731.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "6.2",
-      "genres": [
-        "Adventure",
-        "Comedy",
         "Fantasy",
         "Isekai"
       ]

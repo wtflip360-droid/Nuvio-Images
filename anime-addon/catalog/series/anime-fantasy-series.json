@@ -1397,21 +1397,6 @@
       ]
     },
     {
-      "id": "tt14935960",
-      "type": "series",
-      "name": "takt op.Destiny",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14935960.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "6.8",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Music",
-        "Post-Apocalyptic"
-      ]
-    },
-    {
       "id": "tt32536168",
       "type": "series",
       "name": "Sentenced to Be a Hero",
@@ -1424,6 +1409,21 @@
         "Drama",
         "Fantasy",
         "Military"
+      ]
+    },
+    {
+      "id": "tt14935960",
+      "type": "series",
+      "name": "takt op.Destiny",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14935960.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Music",
+        "Post-Apocalyptic"
       ]
     },
     {

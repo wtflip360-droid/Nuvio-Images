@@ -583,6 +583,22 @@
       ]
     },
     {
+      "id": "tt1015980",
+      "type": "movie",
+      "name": "The Ideon: Be Invoked",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1015980.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1982",
+      "imdbRating": "8.2",
+      "genres": [
+        "Drama",
+        "Mecha",
+        "Sci-Fi",
+        "Military",
+        "Space"
+      ]
+    },
+    {
       "id": "tt1909796",
       "type": "movie",
       "name": "K-ON!: The Movie",
@@ -685,22 +701,6 @@
         "Fantasy",
         "Slice of Life",
         "Isekai"
-      ]
-    },
-    {
-      "id": "tt1015980",
-      "type": "movie",
-      "name": "The Ideon: Be Invoked",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1015980.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "1982",
-      "imdbRating": "8.1",
-      "genres": [
-        "Drama",
-        "Mecha",
-        "Sci-Fi",
-        "Military",
-        "Space"
       ]
     },
     {
@@ -1363,21 +1363,6 @@
       ]
     },
     {
-      "id": "tt38650422",
-      "type": "movie",
-      "name": "The Dangers in My Heart: The Movie",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38650422.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
       "id": "tt38491451",
       "type": "movie",
       "name": "Tatsuki Fujimoto 17-26",
@@ -1393,6 +1378,21 @@
         "Sci-Fi",
         "Slice of Life",
         "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt38650422",
+      "type": "movie",
+      "name": "The Dangers in My Heart: The Movie",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38650422.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
         "School"
       ]
     },

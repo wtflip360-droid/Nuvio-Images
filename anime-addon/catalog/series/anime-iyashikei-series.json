@@ -1017,22 +1017,6 @@
       ]
     },
     {
-      "id": "tt0977907",
-      "type": "series",
-      "name": "ARIA The ANIMATION",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0977907.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2005",
-      "imdbRating": "8.5",
-      "genres": [
-        "Fantasy",
-        "Sci-Fi",
-        "Slice of Life",
-        "Iyashikei",
-        "Space"
-      ]
-    },
-    {
       "id": "tt32639706",
       "type": "series",
       "name": "Blue Box",
@@ -1046,6 +1030,22 @@
         "Sports",
         "School",
         "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt0977907",
+      "type": "series",
+      "name": "ARIA The ANIMATION",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0977907.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "8.5",
+      "genres": [
+        "Fantasy",
+        "Sci-Fi",
+        "Slice of Life",
+        "Iyashikei",
+        "Space"
       ]
     },
     {
@@ -1339,6 +1339,20 @@
       ]
     },
     {
+      "id": "tt37421046",
+      "type": "series",
+      "name": "The Guy She Was Interested In Wasn't a Guy At All",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2027",
+      "genres": [
+        "Music",
+        "Romance",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt39443960",
       "type": "series",
       "name": "The Klutzy Class Monitor and the Girl with the Short Skirt",
@@ -1366,20 +1380,6 @@
         "Comedy",
         "Fantasy",
         "Slice of Life",
-        "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt37421046",
-      "type": "series",
-      "name": "The Guy She Was Interested In Wasn't a Guy At All",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2027",
-      "genres": [
-        "Music",
-        "Romance",
-        "School",
         "Iyashikei"
       ]
     },
@@ -1478,20 +1478,6 @@
       ]
     },
     {
-      "id": "tt5321682",
-      "type": "series",
-      "name": "She and Her Cat -Everything Flows-",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5321682.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "7.4",
-      "genres": [
-        "Drama",
-        "Slice of Life",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt43650300",
       "type": "series",
       "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
@@ -1502,6 +1488,20 @@
       "genres": [
         "Fantasy",
         "Romance",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt5321682",
+      "type": "series",
+      "name": "She and Her Cat -Everything Flows-",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5321682.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.4",
+      "genres": [
+        "Drama",
+        "Slice of Life",
         "Iyashikei"
       ]
     },

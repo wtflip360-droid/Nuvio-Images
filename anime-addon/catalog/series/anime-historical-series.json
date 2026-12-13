@@ -869,6 +869,20 @@
       ]
     },
     {
+      "id": "tt39394153",
+      "type": "series",
+      "name": "Firefly Wedding",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39394153.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Historical"
+      ]
+    },
+    {
       "id": "tt27206542",
       "type": "series",
       "name": "Undead Murder Farce",
@@ -881,20 +895,6 @@
         "Mystery",
         "Supernatural",
         "Detective",
-        "Historical"
-      ]
-    },
-    {
-      "id": "tt39394153",
-      "type": "series",
-      "name": "Firefly Wedding",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39394153.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "genres": [
-        "Drama",
-        "Romance",
         "Historical"
       ]
     },
@@ -1366,7 +1366,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4219154.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2015",
-      "imdbRating": "6.8",
+      "imdbRating": "6.9",
       "genres": [
         "Comedy",
         "Fantasy",
@@ -1479,21 +1479,6 @@
       ]
     },
     {
-      "id": "tt1081667",
-      "type": "series",
-      "name": "Romeo x Juliet",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1081667.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "7.1",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Romance",
-        "Historical"
-      ]
-    },
-    {
       "id": "tt0910592",
       "type": "series",
       "name": "Akagi",
@@ -1505,6 +1490,21 @@
         "Psychological",
         "Sports",
         "Thriller",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt1081667",
+      "type": "series",
+      "name": "Romeo x Juliet",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1081667.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "7.1",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
         "Historical"
       ]
     },
