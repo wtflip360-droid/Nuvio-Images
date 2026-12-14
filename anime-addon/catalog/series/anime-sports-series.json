@@ -297,23 +297,6 @@
       ]
     },
     {
-      "id": "tt2294076",
-      "type": "series",
-      "name": "Girls und Panzer",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2294076.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "7.4",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Sports",
-        "Military",
-        "Historical",
-        "School"
-      ]
-    },
-    {
       "id": "tt2359704",
       "type": "series",
       "name": "JoJo's Bizarre Adventure (TV)",
@@ -329,6 +312,23 @@
         "Drama",
         "Mystery",
         "Sports"
+      ]
+    },
+    {
+      "id": "tt2294076",
+      "type": "series",
+      "name": "Girls und Panzer",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2294076.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sports",
+        "Military",
+        "Historical",
+        "School"
       ]
     },
     {
@@ -1211,19 +1211,6 @@
       ]
     },
     {
-      "id": "tt31976125",
-      "type": "series",
-      "name": "Oblivion Battery",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31976125.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.4",
-      "genres": [
-        "Comedy",
-        "Sports"
-      ]
-    },
-    {
       "id": "tt37431541",
       "type": "series",
       "name": "Hands off: Sawaranaide Kotesashi-kun!",
@@ -1237,6 +1224,19 @@
         "Romance",
         "Sports",
         "School"
+      ]
+    },
+    {
+      "id": "tt31976125",
+      "type": "series",
+      "name": "Oblivion Battery",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31976125.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
+      "genres": [
+        "Comedy",
+        "Sports"
       ]
     },
     {

@@ -1461,6 +1461,20 @@
       ]
     },
     {
+      "id": "tt43650300",
+      "type": "series",
+      "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650300.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt7164706",
       "type": "series",
       "name": "You and Me.",
@@ -1474,20 +1488,6 @@
         "Romance",
         "Slice of Life",
         "School",
-        "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt43650300",
-      "type": "series",
-      "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650300.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "genres": [
-        "Fantasy",
-        "Romance",
         "Iyashikei"
       ]
     },

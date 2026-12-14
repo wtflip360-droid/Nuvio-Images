@@ -244,22 +244,6 @@
       ]
     },
     {
-      "id": "tt12117218",
-      "type": "series",
-      "name": "The Millionaire Detective - Balance: UNLIMITED",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12117218.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "7.3",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Mystery",
-        "Sci-Fi",
-        "Detective"
-      ]
-    },
-    {
       "id": "tt11328872",
       "type": "series",
       "name": "In/Spectre",
@@ -276,20 +260,18 @@
       ]
     },
     {
-      "id": "tt0791205",
+      "id": "tt12117218",
       "type": "series",
-      "name": "Ergo Proxy",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0791205.jpg?tag=none",
+      "name": "The Millionaire Detective - Balance: UNLIMITED",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12117218.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "7.7",
+      "releaseInfo": "2020",
+      "imdbRating": "7.3",
       "genres": [
-        "Adventure",
+        "Action",
+        "Comedy",
         "Mystery",
-        "Psychological",
         "Sci-Fi",
-        "Post-Apocalyptic",
-        "Cyberpunk",
         "Detective"
       ]
     },
@@ -310,6 +292,24 @@
         "Romance",
         "Thriller",
         "Isekai",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt0791205",
+      "type": "series",
+      "name": "Ergo Proxy",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0791205.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "7.7",
+      "genres": [
+        "Adventure",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Cyberpunk",
         "Detective"
       ]
     },

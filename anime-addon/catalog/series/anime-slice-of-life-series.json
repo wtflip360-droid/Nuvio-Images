@@ -1503,21 +1503,6 @@
       ]
     },
     {
-      "id": "tt7662364",
-      "type": "series",
-      "name": "Recovery of an MMO Junkie",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7662364.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "7.3",
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Romance",
-        "Slice of Life"
-      ]
-    },
-    {
       "id": "tt36034547",
       "type": "series",
       "name": "You and I Are Polar Opposites",
@@ -1531,6 +1516,21 @@
         "Slice of Life",
         "School",
         "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt7662364",
+      "type": "series",
+      "name": "Recovery of an MMO Junkie",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7662364.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.3",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "Slice of Life"
       ]
     },
     {

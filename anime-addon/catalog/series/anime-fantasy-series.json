@@ -1558,22 +1558,6 @@
       ]
     },
     {
-      "id": "tt1515996",
-      "type": "series",
-      "name": "A Certain Scientific Railgun",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1515996.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "7.5",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Sci-Fi",
-        "School",
-        "Superhero"
-      ]
-    },
-    {
       "id": "tt27417996",
       "type": "series",
       "name": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too",
@@ -1588,6 +1572,22 @@
         "Romance",
         "Isekai",
         "School"
+      ]
+    },
+    {
+      "id": "tt1515996",
+      "type": "series",
+      "name": "A Certain Scientific Railgun",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1515996.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "7.5",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi",
+        "School",
+        "Superhero"
       ]
     },
     {

@@ -635,23 +635,6 @@
       ]
     },
     {
-      "id": "tt5225764",
-      "type": "series",
-      "name": "DRIFTERS",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5225764.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "7.6",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Fantasy",
-        "Isekai",
-        "Historical"
-      ]
-    },
-    {
       "id": "tt16255458",
       "type": "series",
       "name": "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs",
@@ -666,6 +649,23 @@
         "Romance",
         "Isekai",
         "School"
+      ]
+    },
+    {
+      "id": "tt5225764",
+      "type": "series",
+      "name": "DRIFTERS",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5225764.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Historical"
       ]
     },
     {

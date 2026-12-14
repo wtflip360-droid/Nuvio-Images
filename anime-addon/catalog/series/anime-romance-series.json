@@ -177,7 +177,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4574736.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2015",
-      "imdbRating": "7.5",
+      "imdbRating": "7.6",
       "genres": [
         "Comedy",
         "Drama",
@@ -1500,20 +1500,6 @@
       ]
     },
     {
-      "id": "tt2309312",
-      "type": "series",
-      "name": "Say \"I love you\".",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2309312.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "7.2",
-      "genres": [
-        "Drama",
-        "Romance",
-        "School"
-      ]
-    },
-    {
       "id": "tt27417996",
       "type": "series",
       "name": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too",
@@ -1527,6 +1513,20 @@
         "Fantasy",
         "Romance",
         "Isekai",
+        "School"
+      ]
+    },
+    {
+      "id": "tt2309312",
+      "type": "series",
+      "name": "Say \"I love you\".",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2309312.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.2",
+      "genres": [
+        "Drama",
+        "Romance",
         "School"
       ]
     },
