@@ -527,21 +527,6 @@
       ]
     },
     {
-      "id": "tt14626352",
-      "type": "series",
-      "name": "Komi Can’t Communicate",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14626352.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "7.7",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
       "id": "tt14115938",
       "type": "series",
       "name": "The Eminence in Shadow",
@@ -554,6 +539,21 @@
         "Comedy",
         "Fantasy",
         "Isekai",
+        "School"
+      ]
+    },
+    {
+      "id": "tt14626352",
+      "type": "series",
+      "name": "Komi Can’t Communicate",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14626352.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.7",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
         "School"
       ]
     },

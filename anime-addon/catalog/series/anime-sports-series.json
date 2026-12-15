@@ -609,21 +609,6 @@
       ]
     },
     {
-      "id": "tt13412606",
-      "type": "series",
-      "name": "Backflip!!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13412606.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "7.4",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Sports",
-        "School"
-      ]
-    },
-    {
       "id": "tt1690397",
       "type": "series",
       "name": "Tomorrow's Joe",
@@ -637,6 +622,21 @@
         "Slice of Life",
         "Sports",
         "Historical"
+      ]
+    },
+    {
+      "id": "tt13412606",
+      "type": "series",
+      "name": "Backflip!!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13412606.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sports",
+        "School"
       ]
     },
     {

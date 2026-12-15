@@ -734,6 +734,21 @@
       ]
     },
     {
+      "id": "tt15483602",
+      "type": "series",
+      "name": "Reincarnated as a Sword",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15483602.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai"
+      ]
+    },
+    {
       "id": "tt24229160",
       "type": "series",
       "name": "Campfire Cooking in Another World with my Absurd Skill",
@@ -747,21 +762,6 @@
         "Fantasy",
         "Isekai",
         "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt15483602",
-      "type": "series",
-      "name": "Reincarnated as a Sword",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15483602.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.4",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Isekai"
       ]
     },
     {
@@ -1232,21 +1232,6 @@
       ]
     },
     {
-      "id": "tt3196310",
-      "type": "series",
-      "name": "Outbreak Company",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3196310.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "6.9",
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Isekai",
-        "School"
-      ]
-    },
-    {
       "id": "tt28254867",
       "type": "series",
       "name": "Am I Actually the Strongest?",
@@ -1260,6 +1245,21 @@
         "Romance",
         "Isekai",
         "Superhero"
+      ]
+    },
+    {
+      "id": "tt3196310",
+      "type": "series",
+      "name": "Outbreak Company",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3196310.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "6.9",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "School"
       ]
     },
     {

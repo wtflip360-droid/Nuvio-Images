@@ -593,23 +593,6 @@
       ]
     },
     {
-      "id": "tt13592980",
-      "type": "series",
-      "name": "Code Geass: Rozé of the Recapture",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13592980.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "6.4",
-      "genres": [
-        "Action",
-        "Drama",
-        "Mecha",
-        "Sci-Fi",
-        "Thriller",
-        "Military"
-      ]
-    },
-    {
       "id": "tt41298100",
       "type": "series",
       "name": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
@@ -626,6 +609,23 @@
         "Sci-Fi",
         "Space",
         "Isekai"
+      ]
+    },
+    {
+      "id": "tt13592980",
+      "type": "series",
+      "name": "Code Geass: Rozé of the Recapture",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13592980.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.4",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Sci-Fi",
+        "Thriller",
+        "Military"
       ]
     },
     {
@@ -1026,7 +1026,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0112057.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "1994",
-      "imdbRating": "7.2",
+      "imdbRating": "7.3",
       "genres": [
         "Action",
         "Adventure",
@@ -1439,6 +1439,20 @@
       ]
     },
     {
+      "id": "tt3451870",
+      "type": "series",
+      "name": "Captain Earth",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3451870.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "6.0",
+      "genres": [
+        "Mecha",
+        "Sci-Fi",
+        "Space"
+      ]
+    },
+    {
       "id": "tt3451740",
       "type": "series",
       "name": "Daimidaler: Prince vs. Penguin Empire",
@@ -1451,20 +1465,6 @@
         "Ecchi",
         "Mecha",
         "Isekai"
-      ]
-    },
-    {
-      "id": "tt3451870",
-      "type": "series",
-      "name": "Captain Earth",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3451870.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "6.0",
-      "genres": [
-        "Mecha",
-        "Sci-Fi",
-        "Space"
       ]
     },
     {
