@@ -1439,20 +1439,6 @@
       ]
     },
     {
-      "id": "tt3451870",
-      "type": "series",
-      "name": "Captain Earth",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3451870.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "6.0",
-      "genres": [
-        "Mecha",
-        "Sci-Fi",
-        "Space"
-      ]
-    },
-    {
       "id": "tt3451740",
       "type": "series",
       "name": "Daimidaler: Prince vs. Penguin Empire",
@@ -1465,6 +1451,20 @@
         "Ecchi",
         "Mecha",
         "Isekai"
+      ]
+    },
+    {
+      "id": "tt3451870",
+      "type": "series",
+      "name": "Captain Earth",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3451870.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "6.0",
+      "genres": [
+        "Mecha",
+        "Sci-Fi",
+        "Space"
       ]
     },
     {
@@ -1501,6 +1501,22 @@
       ]
     },
     {
+      "id": "tt39229727",
+      "type": "series",
+      "name": "SNOWBALL EARTH",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39229727.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Action",
+        "Mecha",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Space"
+      ]
+    },
+    {
       "id": "tt12682080",
       "type": "series",
       "name": "Japan Anima(tor)’s Exhibition",
@@ -1518,22 +1534,6 @@
         "Military",
         "Space",
         "Cyberpunk"
-      ]
-    },
-    {
-      "id": "tt39229727",
-      "type": "series",
-      "name": "SNOWBALL EARTH",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39229727.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "genres": [
-        "Action",
-        "Mecha",
-        "Sci-Fi",
-        "Post-Apocalyptic",
-        "Space"
       ]
     },
     {

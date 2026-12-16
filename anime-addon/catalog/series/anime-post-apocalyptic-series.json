@@ -944,21 +944,6 @@
       ]
     },
     {
-      "id": "tt2250092",
-      "type": "series",
-      "name": "Humanity Has Declined",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2250092.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "7.5",
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Sci-Fi",
-        "Post-Apocalyptic"
-      ]
-    },
-    {
       "id": "tt43613803",
       "type": "series",
       "name": "Fool Night",
@@ -973,6 +958,21 @@
         "Thriller",
         "Post-Apocalyptic",
         "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt2250092",
+      "type": "series",
+      "name": "Humanity Has Declined",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2250092.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Sci-Fi",
+        "Post-Apocalyptic"
       ]
     },
     {

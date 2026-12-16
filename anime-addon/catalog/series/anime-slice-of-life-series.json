@@ -930,19 +930,6 @@
       ]
     },
     {
-      "id": "tt7657580",
-      "type": "series",
-      "name": "BLEND-S",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7657580.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "6.9",
-      "genres": [
-        "Comedy",
-        "Slice of Life"
-      ]
-    },
-    {
       "id": "tt19064770",
       "type": "series",
       "name": "The Angel Next Door Spoils Me Rotten",
@@ -955,6 +942,19 @@
         "Slice of Life",
         "Iyashikei",
         "School"
+      ]
+    },
+    {
+      "id": "tt7657580",
+      "type": "series",
+      "name": "BLEND-S",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7657580.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "6.9",
+      "genres": [
+        "Comedy",
+        "Slice of Life"
       ]
     },
     {

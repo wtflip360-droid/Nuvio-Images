@@ -1288,21 +1288,6 @@
       ]
     },
     {
-      "id": "tt8253044",
-      "type": "series",
-      "name": "HINAMATSURI",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8253044.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "7.9",
-      "genres": [
-        "Comedy",
-        "Sci-Fi",
-        "Slice of Life",
-        "Supernatural"
-      ]
-    },
-    {
       "id": "tt33028568",
       "type": "series",
       "name": "The Summer Hikaru Died",
@@ -1318,6 +1303,21 @@
         "Thriller",
         "School",
         "Detective"
+      ]
+    },
+    {
+      "id": "tt8253044",
+      "type": "series",
+      "name": "HINAMATSURI",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8253044.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.9",
+      "genres": [
+        "Comedy",
+        "Sci-Fi",
+        "Slice of Life",
+        "Supernatural"
       ]
     },
     {

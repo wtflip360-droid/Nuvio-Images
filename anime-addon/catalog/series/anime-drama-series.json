@@ -155,24 +155,6 @@
       ]
     },
     {
-      "id": "tt5897304",
-      "type": "series",
-      "name": "Mob Psycho 100",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5897304.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "8.6",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Drama",
-        "Psychological",
-        "Slice of Life",
-        "Supernatural",
-        "School"
-      ]
-    },
-    {
       "id": "tt5607616",
       "type": "series",
       "name": "Re:ZERO -Starting Life in Another World-",
@@ -190,6 +172,24 @@
         "Thriller",
         "Isekai",
         "Detective"
+      ]
+    },
+    {
+      "id": "tt5897304",
+      "type": "series",
+      "name": "Mob Psycho 100",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5897304.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.6",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Psychological",
+        "Slice of Life",
+        "Supernatural",
+        "School"
       ]
     },
     {

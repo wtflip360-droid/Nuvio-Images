@@ -896,21 +896,6 @@
       ]
     },
     {
-      "id": "tt10431262",
-      "type": "series",
-      "name": "Isekai Cheat Magician",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10431262.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "5.3",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Isekai"
-      ]
-    },
-    {
       "id": "tt25809288",
       "type": "series",
       "name": "The Reincarnation of the Strongest Exorcist in Another World",
@@ -926,6 +911,21 @@
         "Supernatural",
         "Isekai",
         "School"
+      ]
+    },
+    {
+      "id": "tt10431262",
+      "type": "series",
+      "name": "Isekai Cheat Magician",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10431262.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "5.3",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai"
       ]
     },
     {
@@ -1374,6 +1374,20 @@
       ]
     },
     {
+      "id": "tt33334216",
+      "type": "series",
+      "name": "The Exiled Heavy Knight Knows How to Game the System",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt33334216.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Isekai"
+      ]
+    },
+    {
       "id": "tt13049906",
       "type": "series",
       "name": "The Saint's Magic Power is Omnipotent",
@@ -1387,20 +1401,6 @@
         "Slice of Life",
         "Isekai",
         "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt33334216",
-      "type": "series",
-      "name": "The Exiled Heavy Knight Knows How to Game the System",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt33334216.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Isekai"
       ]
     },
     {
