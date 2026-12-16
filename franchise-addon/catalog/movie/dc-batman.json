@@ -95,6 +95,70 @@
       "releaseInfo": "1966",
       "poster": "https://images.metahub.space/poster/small/tt0060153/img",
       "posterShape": "poster"
+    },
+    {
+      "id": "tt0143127",
+      "type": "movie",
+      "name": "Batman & Mr. Freeze: SubZero",
+      "releaseInfo": "1998",
+      "poster": "https://images.metahub.space/poster/small/tt0143127/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0346578",
+      "type": "movie",
+      "name": "Batman: Mystery of the Batwoman",
+      "releaseInfo": "2003",
+      "poster": "https://images.metahub.space/poster/small/tt0346578/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5973626",
+      "type": "movie",
+      "name": "Batman: Return of the Caped Crusaders",
+      "releaseInfo": "2016",
+      "poster": "https://images.metahub.space/poster/small/tt5973626/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6142314",
+      "type": "movie",
+      "name": "Batman vs. Two-Face",
+      "releaseInfo": "2017",
+      "poster": "https://images.metahub.space/poster/small/tt6142314/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4437640",
+      "type": "movie",
+      "name": "Batman Unlimited: Animal Instincts",
+      "releaseInfo": "2015",
+      "poster": "https://images.metahub.space/poster/small/tt4437640/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4729754",
+      "type": "movie",
+      "name": "Batman Unlimited: Monster Mayhem",
+      "releaseInfo": "2015",
+      "poster": "https://images.metahub.space/poster/small/tt4729754/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt21110654",
+      "type": "movie",
+      "name": "Aztec Batman: Clash of Empires",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/small/tt21110654/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5896146",
+      "type": "movie",
+      "name": "Batman Unlimited: Mechs vs. Mutants",
+      "releaseInfo": "2016",
+      "poster": "https://images.metahub.space/poster/small/tt5896146/img",
+      "posterShape": "poster"
     }
   ]
 }
