@@ -837,21 +837,6 @@
       ]
     },
     {
-      "id": "tt3615002",
-      "type": "series",
-      "name": "Monthly Girls' Nozaki-kun",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3615002.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "7.6",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
       "id": "tt36592690",
       "type": "series",
       "name": "The Fragrant Flower Blooms With Dignity",
@@ -865,6 +850,21 @@
         "Romance",
         "School",
         "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt3615002",
+      "type": "series",
+      "name": "Monthly Girls' Nozaki-kun",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3615002.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "7.6",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "School"
       ]
     },
     {

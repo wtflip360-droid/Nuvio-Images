@@ -456,21 +456,6 @@
       ]
     },
     {
-      "id": "tt1945730",
-      "type": "series",
-      "name": "Katanagatari",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1945730.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2010",
-      "imdbRating": "8.0",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Romance",
-        "Historical"
-      ]
-    },
-    {
       "id": "tt13676344",
       "type": "series",
       "name": "Record of Ragnarok",
@@ -483,6 +468,21 @@
         "Drama",
         "Fantasy",
         "Supernatural",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt1945730",
+      "type": "series",
+      "name": "Katanagatari",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1945730.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Romance",
         "Historical"
       ]
     },

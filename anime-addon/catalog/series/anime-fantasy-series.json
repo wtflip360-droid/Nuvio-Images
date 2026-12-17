@@ -1235,22 +1235,6 @@
       ]
     },
     {
-      "id": "tt5341430",
-      "type": "series",
-      "name": "Grimgar of Fantasy and Ash",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5341430.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "7.4",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Fantasy",
-        "Isekai"
-      ]
-    },
-    {
       "id": "tt11428630",
       "type": "series",
       "name": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
@@ -1264,6 +1248,22 @@
         "Comedy",
         "Fantasy",
         "Slice of Life",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt5341430",
+      "type": "series",
+      "name": "Grimgar of Fantasy and Ash",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5341430.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
         "Isekai"
       ]
     },

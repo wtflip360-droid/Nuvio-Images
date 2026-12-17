@@ -508,21 +508,6 @@
       ]
     },
     {
-      "id": "tt10204658",
-      "type": "series",
-      "name": "SING \"YESTERDAY\" FOR ME",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10204658.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "6.7",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Slice of Life",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt32552529",
       "type": "series",
       "name": "Pseudo Harem",
@@ -535,6 +520,21 @@
         "Romance",
         "Slice of Life",
         "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt10204658",
+      "type": "series",
+      "name": "SING \"YESTERDAY\" FOR ME",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10204658.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "6.7",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life",
         "Iyashikei"
       ]
     },
@@ -804,20 +804,6 @@
       ]
     },
     {
-      "id": "tt5621006",
-      "type": "series",
-      "name": "Flying Witch",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5621006.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "7.3",
-      "genres": [
-        "Slice of Life",
-        "Supernatural",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt39443176",
       "type": "series",
       "name": "Gals Can't Be Kind to Otaku!?",
@@ -829,6 +815,20 @@
         "Comedy",
         "Romance",
         "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt5621006",
+      "type": "series",
+      "name": "Flying Witch",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5621006.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.3",
+      "genres": [
+        "Slice of Life",
+        "Supernatural",
         "Iyashikei"
       ]
     },
@@ -1430,6 +1430,20 @@
       ]
     },
     {
+      "id": "tt43650300",
+      "type": "series",
+      "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650300.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt35636155",
       "type": "series",
       "name": "Apocalypse Hotel",
@@ -1457,20 +1471,6 @@
       "genres": [
         "Romance",
         "Slice of Life",
-        "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt43650300",
-      "type": "series",
-      "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650300.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "genres": [
-        "Fantasy",
-        "Romance",
         "Iyashikei"
       ]
     },

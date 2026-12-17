@@ -69,6 +69,21 @@
       ]
     },
     {
+      "id": "tt13103134",
+      "type": "series",
+      "name": "Horimiya",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13103134.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "School"
+      ]
+    },
+    {
       "id": "tt7078180",
       "type": "series",
       "name": "Violet Evergarden",
@@ -82,21 +97,6 @@
         "Slice of Life",
         "Military",
         "Historical"
-      ]
-    },
-    {
-      "id": "tt13103134",
-      "type": "series",
-      "name": "Horimiya",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13103134.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "8.0",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life",
-        "School"
       ]
     },
     {
@@ -650,21 +650,6 @@
       ]
     },
     {
-      "id": "tt6074794",
-      "type": "series",
-      "name": "March comes in like a lion",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6074794.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "8.6",
-      "genres": [
-        "Drama",
-        "Slice of Life",
-        "Iyashikei",
-        "School"
-      ]
-    },
-    {
       "id": "tt31131295",
       "type": "series",
       "name": "Alya Sometimes Hides Her Feelings in Russian",
@@ -676,6 +661,21 @@
         "Comedy",
         "Romance",
         "Slice of Life",
+        "School"
+      ]
+    },
+    {
+      "id": "tt6074794",
+      "type": "series",
+      "name": "March comes in like a lion",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6074794.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.6",
+      "genres": [
+        "Drama",
+        "Slice of Life",
+        "Iyashikei",
         "School"
       ]
     },
