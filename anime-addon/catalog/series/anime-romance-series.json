@@ -650,7 +650,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0816397.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2006",
-      "imdbRating": "8.0",
+      "imdbRating": "8.1",
       "genres": [
         "Comedy",
         "Drama",
@@ -1001,7 +1001,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5225712.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2016",
-      "imdbRating": "7.0",
+      "imdbRating": "7.1",
       "genres": [
         "Drama",
         "Romance",
@@ -1336,7 +1336,8 @@
         "Comedy",
         "Romance",
         "Slice of Life",
-        "School"
+        "School",
+        "Iyashikei"
       ]
     },
     {

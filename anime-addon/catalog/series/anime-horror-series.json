@@ -256,7 +256,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8670784.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2018",
-      "imdbRating": "6.6",
+      "imdbRating": "6.7",
       "genres": [
         "Action",
         "Adventure",
@@ -1257,7 +1257,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38631545.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "imdbRating": "7.2",
       "genres": [
         "Comedy",
         "Horror",
@@ -1471,6 +1471,23 @@
       ]
     },
     {
+      "id": "tt43691424",
+      "type": "series",
+      "name": "#I'm Looking For a Zombie",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43691424.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.8",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Horror",
+        "Mystery",
+        "Supernatural",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
       "id": "tt0288355",
       "type": "series",
       "name": "Devilman",
@@ -1501,23 +1518,6 @@
         "Horror",
         "Supernatural",
         "School"
-      ]
-    },
-    {
-      "id": "tt43691424",
-      "type": "series",
-      "name": "#I'm Looking For a Zombie",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43691424.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.8",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Horror",
-        "Mystery",
-        "Supernatural",
-        "Post-Apocalyptic"
       ]
     },
     {
@@ -1585,7 +1585,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0158415.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "1997",
-      "imdbRating": "6.7",
+      "imdbRating": "6.8",
       "genres": [
         "Action",
         "Drama",

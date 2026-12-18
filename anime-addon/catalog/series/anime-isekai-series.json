@@ -977,13 +977,13 @@
       ]
     },
     {
-      "id": "tt21249100",
+      "id": "tt36592736",
       "type": "series",
-      "name": "Black Summoner",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21249100.jpg?tag=none",
+      "name": "The Water Magician",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt36592736.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "6.9",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
       "genres": [
         "Action",
         "Adventure",
@@ -992,13 +992,13 @@
       ]
     },
     {
-      "id": "tt36592736",
+      "id": "tt21249100",
       "type": "series",
-      "name": "The Water Magician",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt36592736.jpg?tag=none",
+      "name": "Black Summoner",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21249100.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.0",
+      "releaseInfo": "2022",
+      "imdbRating": "6.9",
       "genres": [
         "Action",
         "Adventure",
@@ -1215,6 +1215,22 @@
       ]
     },
     {
+      "id": "tt28254867",
+      "type": "series",
+      "name": "Am I Actually the Strongest?",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt28254867.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.3",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "Isekai",
+        "Superhero"
+      ]
+    },
+    {
       "id": "tt10443344",
       "type": "series",
       "name": "Do You Love Your Mom and Her Two-Hit Multi-Target Attacks?",
@@ -1229,22 +1245,6 @@
         "Ecchi",
         "Fantasy",
         "Isekai"
-      ]
-    },
-    {
-      "id": "tt28254867",
-      "type": "series",
-      "name": "Am I Actually the Strongest?",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt28254867.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "6.3",
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Romance",
-        "Isekai",
-        "Superhero"
       ]
     },
     {
@@ -1499,6 +1499,22 @@
       ]
     },
     {
+      "id": "tt13956452",
+      "type": "series",
+      "name": "The Executioner and Her Way of Life",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13956452.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Isekai"
+      ]
+    },
+    {
       "id": "tt2632044",
       "type": "series",
       "name": "Gargantia on the Verdurous Planet",
@@ -1515,22 +1531,6 @@
         "Isekai",
         "Military",
         "Space"
-      ]
-    },
-    {
-      "id": "tt13956452",
-      "type": "series",
-      "name": "The Executioner and Her Way of Life",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13956452.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.0",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Fantasy",
-        "Isekai"
       ]
     },
     {

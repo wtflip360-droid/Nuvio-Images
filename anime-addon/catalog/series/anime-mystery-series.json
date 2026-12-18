@@ -955,21 +955,6 @@
       ]
     },
     {
-      "id": "tt1847445",
-      "type": "series",
-      "name": "The Tatami Galaxy",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1847445.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2010",
-      "imdbRating": "8.4",
-      "genres": [
-        "Comedy",
-        "Mystery",
-        "Psychological",
-        "Romance"
-      ]
-    },
-    {
       "id": "tt33028568",
       "type": "series",
       "name": "The Summer Hikaru Died",
@@ -985,6 +970,21 @@
         "Thriller",
         "School",
         "Detective"
+      ]
+    },
+    {
+      "id": "tt1847445",
+      "type": "series",
+      "name": "The Tatami Galaxy",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1847445.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.4",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Psychological",
+        "Romance"
       ]
     },
     {

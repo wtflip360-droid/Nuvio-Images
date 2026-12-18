@@ -567,6 +567,20 @@
       ]
     },
     {
+      "id": "tt21209876",
+      "type": "series",
+      "name": "Solo Leveling",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21209876.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ]
+    },
+    {
       "id": "tt1799631",
       "type": "series",
       "name": "Blue Exorcist",
@@ -579,20 +593,6 @@
         "Fantasy",
         "Supernatural",
         "School"
-      ]
-    },
-    {
-      "id": "tt21209876",
-      "type": "series",
-      "name": "Solo Leveling",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21209876.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "8.4",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
       ]
     },
     {
@@ -1439,7 +1439,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10777610.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2020",
-      "imdbRating": "7.6",
+      "imdbRating": "7.7",
       "genres": [
         "Action",
         "Comedy",

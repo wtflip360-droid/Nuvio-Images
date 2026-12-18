@@ -153,22 +153,6 @@
       ]
     },
     {
-      "id": "tt1015980",
-      "type": "movie",
-      "name": "The Ideon: Be Invoked",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1015980.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "1982",
-      "imdbRating": "8.2",
-      "genres": [
-        "Drama",
-        "Mecha",
-        "Sci-Fi",
-        "Military",
-        "Space"
-      ]
-    },
-    {
       "id": "tt1636780",
       "type": "movie",
       "name": "Gintama - The Movie",
@@ -180,6 +164,22 @@
         "Action",
         "Comedy",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt1015980",
+      "type": "movie",
+      "name": "The Ideon: Be Invoked",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1015980.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1982",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama",
+        "Mecha",
+        "Sci-Fi",
+        "Military",
+        "Space"
       ]
     },
     {

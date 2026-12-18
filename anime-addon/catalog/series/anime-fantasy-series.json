@@ -340,6 +340,20 @@
       ]
     },
     {
+      "id": "tt21209876",
+      "type": "series",
+      "name": "Solo Leveling",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21209876.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ]
+    },
+    {
       "id": "tt1799631",
       "type": "series",
       "name": "Blue Exorcist",
@@ -352,20 +366,6 @@
         "Fantasy",
         "Supernatural",
         "School"
-      ]
-    },
-    {
-      "id": "tt21209876",
-      "type": "series",
-      "name": "Solo Leveling",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21209876.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "8.4",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
       ]
     },
     {
@@ -1366,21 +1366,6 @@
       ]
     },
     {
-      "id": "tt4831392",
-      "type": "series",
-      "name": "Monster Musume: Everyday Life With Monster Girls",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4831392.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "6.5",
-      "genres": [
-        "Comedy",
-        "Ecchi",
-        "Fantasy",
-        "Romance"
-      ]
-    },
-    {
       "id": "tt11034066",
       "type": "series",
       "name": "Welcome to Demon School! Iruma-kun",
@@ -1394,6 +1379,21 @@
         "School",
         "Isekai",
         "Supernatural"
+      ]
+    },
+    {
+      "id": "tt4831392",
+      "type": "series",
+      "name": "Monster Musume: Everyday Life With Monster Girls",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4831392.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "6.5",
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Romance"
       ]
     },
     {

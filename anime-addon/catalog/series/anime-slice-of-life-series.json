@@ -186,7 +186,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6354518.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2016",
-      "imdbRating": "8.3",
+      "imdbRating": "8.4",
       "genres": [
         "Comedy",
         "Slice of Life",
@@ -488,7 +488,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0816397.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2006",
-      "imdbRating": "8.0",
+      "imdbRating": "8.1",
       "genres": [
         "Comedy",
         "Drama",
@@ -1010,7 +1010,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5059866.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2015",
-      "imdbRating": "6.8",
+      "imdbRating": "6.9",
       "genres": [
         "Comedy",
         "Slice of Life",
@@ -1044,7 +1044,8 @@
         "Comedy",
         "Romance",
         "Slice of Life",
-        "School"
+        "School",
+        "Iyashikei"
       ]
     },
     {
@@ -1391,6 +1392,21 @@
       ]
     },
     {
+      "id": "tt37614297",
+      "type": "series",
+      "name": "Smoking Behind the Supermarket with You",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37614297.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt10883006",
       "type": "series",
       "name": "ORESUKI: Are you the only one who loves me?",
@@ -1406,21 +1422,6 @@
         "Slice of Life",
         "School",
         "Detective"
-      ]
-    },
-    {
-      "id": "tt37614297",
-      "type": "series",
-      "name": "Smoking Behind the Supermarket with You",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37614297.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life",
-        "Iyashikei"
       ]
     },
     {
