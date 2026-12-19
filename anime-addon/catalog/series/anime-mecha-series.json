@@ -1468,21 +1468,6 @@
       ]
     },
     {
-      "id": "tt1409053",
-      "type": "series",
-      "name": "Asura Cryin'",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1409053.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "6.8",
-      "genres": [
-        "Action",
-        "Mecha",
-        "Supernatural",
-        "School"
-      ]
-    },
-    {
       "id": "tt0309226",
       "type": "series",
       "name": "Vandread",
@@ -1498,6 +1483,21 @@
         "Sci-Fi",
         "Space",
         "Military"
+      ]
+    },
+    {
+      "id": "tt1409053",
+      "type": "series",
+      "name": "Asura Cryin'",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1409053.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Mecha",
+        "Supernatural",
+        "School"
       ]
     },
     {

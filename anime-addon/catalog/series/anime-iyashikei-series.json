@@ -430,21 +430,6 @@
       ]
     },
     {
-      "id": "tt7964088",
-      "type": "series",
-      "name": "School Babysitters",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7964088.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "7.9",
-      "genres": [
-        "Comedy",
-        "Slice of Life",
-        "Iyashikei",
-        "School"
-      ]
-    },
-    {
       "id": "tt33165027",
       "type": "series",
       "name": "WITCH WATCH",
@@ -460,6 +445,21 @@
         "Slice of Life",
         "Supernatural",
         "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt7964088",
+      "type": "series",
+      "name": "School Babysitters",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7964088.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.9",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Iyashikei",
+        "School"
       ]
     },
     {
@@ -1278,6 +1278,20 @@
       ]
     },
     {
+      "id": "tt37421046",
+      "type": "series",
+      "name": "The Guy She Was Interested In Wasn't a Guy At All",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2027",
+      "genres": [
+        "Music",
+        "Romance",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt37246098",
       "type": "series",
       "name": "In the Clear Moonlit Dusk",
@@ -1288,20 +1302,6 @@
       "genres": [
         "Romance",
         "Slice of Life",
-        "School",
-        "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt37421046",
-      "type": "series",
-      "name": "The Guy She Was Interested In Wasn't a Guy At All",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2027",
-      "genres": [
-        "Music",
-        "Romance",
         "School",
         "Iyashikei"
       ]
@@ -1414,6 +1414,20 @@
       ]
     },
     {
+      "id": "tt43650300",
+      "type": "series",
+      "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650300.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt8693220",
       "type": "series",
       "name": "How to Keep a Mummy",
@@ -1430,16 +1444,16 @@
       ]
     },
     {
-      "id": "tt43650300",
+      "id": "tt38273912",
       "type": "series",
-      "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650300.jpg?tag=none",
+      "name": "Botan Kamiina Fully Blossoms When Drunk",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38273912.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.7",
+      "imdbRating": "8.1",
       "genres": [
-        "Fantasy",
         "Romance",
+        "Slice of Life",
         "Iyashikei"
       ]
     },
@@ -1458,20 +1472,6 @@
         "Post-Apocalyptic",
         "Iyashikei",
         "Space"
-      ]
-    },
-    {
-      "id": "tt38273912",
-      "type": "series",
-      "name": "Botan Kamiina Fully Blossoms When Drunk",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38273912.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "genres": [
-        "Romance",
-        "Slice of Life",
-        "Iyashikei"
       ]
     },
     {

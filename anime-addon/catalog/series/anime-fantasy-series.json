@@ -692,21 +692,6 @@
       ]
     },
     {
-      "id": "tt12432936",
-      "type": "series",
-      "name": "The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12432936.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "7.1",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Fantasy",
-        "School"
-      ]
-    },
-    {
       "id": "tt32612521",
       "type": "series",
       "name": "Gachiakuta",
@@ -719,6 +704,21 @@
         "Drama",
         "Fantasy",
         "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt12432936",
+      "type": "series",
+      "name": "The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12432936.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.1",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "School"
       ]
     },
     {
@@ -1112,6 +1112,23 @@
       ]
     },
     {
+      "id": "tt28776190",
+      "type": "series",
+      "name": "Shangri-La Frontier",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt28776190.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.9",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Sci-Fi",
+        "Superhero"
+      ]
+    },
+    {
       "id": "tt5556656",
       "type": "series",
       "name": "Kabaneri of the Iron Fortress",
@@ -1127,23 +1144,6 @@
         "Supernatural",
         "Post-Apocalyptic",
         "Historical"
-      ]
-    },
-    {
-      "id": "tt28776190",
-      "type": "series",
-      "name": "Shangri-La Frontier",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt28776190.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "7.9",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Fantasy",
-        "Sci-Fi",
-        "Superhero"
       ]
     },
     {

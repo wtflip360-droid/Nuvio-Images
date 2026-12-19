@@ -1537,20 +1537,6 @@
       ]
     },
     {
-      "id": "tt5059866",
-      "type": "series",
-      "name": "Himouto! Umaru-chan",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5059866.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "6.9",
-      "genres": [
-        "Comedy",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
       "id": "tt16231800",
       "type": "series",
       "name": "More than a Married Couple, but Not Lovers.",
@@ -1563,6 +1549,20 @@
         "Drama",
         "Ecchi",
         "Romance",
+        "School"
+      ]
+    },
+    {
+      "id": "tt5059866",
+      "type": "series",
+      "name": "Himouto! Umaru-chan",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5059866.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "6.9",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
         "School"
       ]
     },

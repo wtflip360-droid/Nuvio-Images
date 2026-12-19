@@ -1673,6 +1673,23 @@
       ]
     },
     {
+      "id": "tt43613803",
+      "type": "series",
+      "name": "Fool Night",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43613803.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller",
+        "Post-Apocalyptic",
+        "Cyberpunk"
+      ]
+    },
+    {
       "id": "tt2636546",
       "type": "series",
       "name": "Flowers of Evil",
@@ -1685,22 +1702,6 @@
         "Psychological",
         "Romance",
         "School"
-      ]
-    },
-    {
-      "id": "tt32501772",
-      "type": "series",
-      "name": "The Most Notorious \"Talker\" Runs the World's Greatest Clan",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32501772.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.4",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Fantasy",
-        "Psychological"
       ]
     }
   ]

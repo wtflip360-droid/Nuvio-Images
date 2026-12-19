@@ -945,19 +945,6 @@
       ]
     },
     {
-      "id": "tt15744206",
-      "type": "series",
-      "name": "Salaryman's Club",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15744206.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.2",
-      "genres": [
-        "Drama",
-        "Sports"
-      ]
-    },
-    {
       "id": "tt27679458",
       "type": "series",
       "name": "OVERTAKE!",
@@ -965,6 +952,19 @@
       "posterShape": "poster",
       "releaseInfo": "2023",
       "imdbRating": "7.4",
+      "genres": [
+        "Drama",
+        "Sports"
+      ]
+    },
+    {
+      "id": "tt15744206",
+      "type": "series",
+      "name": "Salaryman's Club",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15744206.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.2",
       "genres": [
         "Drama",
         "Sports"
