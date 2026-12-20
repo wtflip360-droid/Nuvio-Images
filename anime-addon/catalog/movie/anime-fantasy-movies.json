@@ -319,21 +319,6 @@
       ]
     },
     {
-      "id": "tt2576852",
-      "type": "movie",
-      "name": "The Tale of The Princess Kaguya",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2576852.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "8.0",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Romance",
-        "Historical"
-      ]
-    },
-    {
       "id": "tt7961060",
       "type": "movie",
       "name": "Dragon Ball Super: Broly",
@@ -346,6 +331,21 @@
         "Adventure",
         "Fantasy",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt2576852",
+      "type": "movie",
+      "name": "The Tale of The Princess Kaguya",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2576852.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Historical"
       ]
     },
     {

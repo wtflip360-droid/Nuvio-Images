@@ -583,6 +583,22 @@
       ]
     },
     {
+      "id": "tt1015980",
+      "type": "movie",
+      "name": "The Ideon: Be Invoked",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1015980.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1982",
+      "imdbRating": "8.2",
+      "genres": [
+        "Drama",
+        "Mecha",
+        "Sci-Fi",
+        "Military",
+        "Space"
+      ]
+    },
+    {
       "id": "tt1909796",
       "type": "movie",
       "name": "K-ON!: The Movie",
@@ -685,22 +701,6 @@
         "Fantasy",
         "Slice of Life",
         "Isekai"
-      ]
-    },
-    {
-      "id": "tt1015980",
-      "type": "movie",
-      "name": "The Ideon: Be Invoked",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1015980.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "1982",
-      "imdbRating": "8.1",
-      "genres": [
-        "Drama",
-        "Mecha",
-        "Sci-Fi",
-        "Military",
-        "Space"
       ]
     },
     {
@@ -953,6 +953,21 @@
       ]
     },
     {
+      "id": "tt7961060",
+      "type": "movie",
+      "name": "Dragon Ball Super: Broly",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7961060.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt0860906",
       "type": "movie",
       "name": "Evangelion: 2.0 You Can (Not) Advance",
@@ -1001,18 +1016,20 @@
       ]
     },
     {
-      "id": "tt7961060",
+      "id": "tt5476944",
       "type": "movie",
-      "name": "Dragon Ball Super: Broly",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7961060.jpg?tag=none",
+      "name": "Black Butler: Book of the Atlantic",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5476944.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2018",
+      "releaseInfo": "2017",
       "imdbRating": "8.0",
       "genres": [
         "Action",
-        "Adventure",
+        "Comedy",
         "Fantasy",
-        "Sci-Fi"
+        "Mystery",
+        "Supernatural",
+        "Historical"
       ]
     },
     {
@@ -1028,23 +1045,6 @@
         "Slice of Life",
         "Historical",
         "Military"
-      ]
-    },
-    {
-      "id": "tt5476944",
-      "type": "movie",
-      "name": "Black Butler: Book of the Atlantic",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5476944.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "8.0",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Fantasy",
-        "Mystery",
-        "Supernatural",
-        "Historical"
       ]
     },
     {

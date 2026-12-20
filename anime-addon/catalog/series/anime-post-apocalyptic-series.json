@@ -928,22 +928,6 @@
       ]
     },
     {
-      "id": "tt31844529",
-      "type": "series",
-      "name": "Why Does Nobody Remember Me in This World?",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31844529.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "6.2",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Sci-Fi",
-        "Post-Apocalyptic"
-      ]
-    },
-    {
       "id": "tt43613803",
       "type": "series",
       "name": "Fool Night",
@@ -958,6 +942,22 @@
         "Thriller",
         "Post-Apocalyptic",
         "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt31844529",
+      "type": "series",
+      "name": "Why Does Nobody Remember Me in This World?",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31844529.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi",
+        "Post-Apocalyptic"
       ]
     },
     {
@@ -1667,7 +1667,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0189318.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "1999",
-      "imdbRating": "8.0",
+      "imdbRating": "7.9",
       "genres": [
         "Action",
         "Adventure",

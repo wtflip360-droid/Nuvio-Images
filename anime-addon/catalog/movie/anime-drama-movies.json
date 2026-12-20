@@ -463,6 +463,22 @@
       ]
     },
     {
+      "id": "tt1015980",
+      "type": "movie",
+      "name": "The Ideon: Be Invoked",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1015980.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1982",
+      "imdbRating": "8.2",
+      "genres": [
+        "Drama",
+        "Mecha",
+        "Sci-Fi",
+        "Military",
+        "Space"
+      ]
+    },
+    {
       "id": "tt15737898",
       "type": "movie",
       "name": "Blue Giant",
@@ -535,22 +551,6 @@
         "Fantasy",
         "Slice of Life",
         "Isekai"
-      ]
-    },
-    {
-      "id": "tt1015980",
-      "type": "movie",
-      "name": "The Ideon: Be Invoked",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1015980.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "1982",
-      "imdbRating": "8.1",
-      "genres": [
-        "Drama",
-        "Mecha",
-        "Sci-Fi",
-        "Military",
-        "Space"
       ]
     },
     {

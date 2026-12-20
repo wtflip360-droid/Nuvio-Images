@@ -502,22 +502,6 @@
       ]
     },
     {
-      "id": "tt2296348",
-      "type": "series",
-      "name": "The Pet Girl of Sakurasou",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2296348.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "7.7",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
       "id": "tt0480489",
       "type": "series",
       "name": "Elfen Lied",
@@ -534,6 +518,22 @@
         "Romance",
         "Supernatural",
         "Military"
+      ]
+    },
+    {
+      "id": "tt2296348",
+      "type": "series",
+      "name": "The Pet Girl of Sakurasou",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2296348.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.7",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life",
+        "School"
       ]
     },
     {

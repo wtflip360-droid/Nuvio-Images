@@ -370,6 +370,21 @@
       ]
     },
     {
+      "id": "tt7961060",
+      "type": "movie",
+      "name": "Dragon Ball Super: Broly",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7961060.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt0860906",
       "type": "movie",
       "name": "Evangelion: 2.0 You Can (Not) Advance",
@@ -400,21 +415,6 @@
         "Sports",
         "Military",
         "School"
-      ]
-    },
-    {
-      "id": "tt7961060",
-      "type": "movie",
-      "name": "Dragon Ball Super: Broly",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7961060.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "8.0",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Sci-Fi"
       ]
     },
     {
@@ -756,6 +756,21 @@
       ]
     },
     {
+      "id": "tt11107074",
+      "type": "movie",
+      "name": "My Hero Academia: Heroes Rising",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11107074.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Superhero",
+        "School"
+      ]
+    },
+    {
       "id": "tt0388130",
       "type": "movie",
       "name": "Initial D 3rd Stage",
@@ -789,6 +804,21 @@
       ]
     },
     {
+      "id": "tt31970593",
+      "type": "movie",
+      "name": "Witch on the Holy Night",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31970593.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "School"
+      ]
+    },
+    {
       "id": "tt1566528",
       "type": "movie",
       "name": "Macross Frontier: The Wings of Farewell",
@@ -804,36 +834,6 @@
         "Sci-Fi",
         "Military",
         "Space"
-      ]
-    },
-    {
-      "id": "tt11107074",
-      "type": "movie",
-      "name": "My Hero Academia: Heroes Rising",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11107074.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "7.8",
-      "genres": [
-        "Action",
-        "Sci-Fi",
-        "Superhero",
-        "School"
-      ]
-    },
-    {
-      "id": "tt31970593",
-      "type": "movie",
-      "name": "Witch on the Holy Night",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31970593.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "genres": [
-        "Action",
-        "Drama",
-        "Fantasy",
-        "School"
       ]
     },
     {
