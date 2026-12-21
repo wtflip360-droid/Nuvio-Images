@@ -1384,22 +1384,6 @@
       ]
     },
     {
-      "id": "tt5321046",
-      "type": "series",
-      "name": "Myriad Colors Phantom World",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5321046.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "6.4",
-      "genres": [
-        "Action",
-        "Ecchi",
-        "Slice of Life",
-        "Supernatural",
-        "School"
-      ]
-    },
-    {
       "id": "tt14642342",
       "type": "series",
       "name": "Sonny Boy",
@@ -1414,6 +1398,22 @@
         "Sci-Fi",
         "Supernatural",
         "Isekai",
+        "School"
+      ]
+    },
+    {
+      "id": "tt5321046",
+      "type": "series",
+      "name": "Myriad Colors Phantom World",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5321046.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "6.4",
+      "genres": [
+        "Action",
+        "Ecchi",
+        "Slice of Life",
+        "Supernatural",
         "School"
       ]
     },

@@ -92,7 +92,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2904418.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2013",
-      "imdbRating": "7.5",
+      "imdbRating": "7.4",
       "genres": [
         "Comedy",
         "Drama",
@@ -871,21 +871,6 @@
       ]
     },
     {
-      "id": "tt33054366",
-      "type": "series",
-      "name": "Negative Positive Angler",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt33054366.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.3",
-      "genres": [
-        "Drama",
-        "Slice of Life",
-        "Sports",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt3104096",
       "type": "series",
       "name": "Walkure Romanze",
@@ -898,6 +883,21 @@
         "Romance",
         "Sports",
         "School"
+      ]
+    },
+    {
+      "id": "tt33054366",
+      "type": "series",
+      "name": "Negative Positive Angler",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt33054366.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "genres": [
+        "Drama",
+        "Slice of Life",
+        "Sports",
+        "Iyashikei"
       ]
     },
     {
@@ -1195,22 +1195,6 @@
       ]
     },
     {
-      "id": "tt35994065",
-      "type": "series",
-      "name": "Catch Me at the Ballpark!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt35994065.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.9",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life",
-        "Sports",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt37431541",
       "type": "series",
       "name": "Hands off: Sawaranaide Kotesashi-kun!",
@@ -1224,6 +1208,22 @@
         "Romance",
         "Sports",
         "School"
+      ]
+    },
+    {
+      "id": "tt35994065",
+      "type": "series",
+      "name": "Catch Me at the Ballpark!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt35994065.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.9",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Sports",
+        "Iyashikei"
       ]
     },
     {
@@ -1369,19 +1369,6 @@
       ]
     },
     {
-      "id": "tt6350614",
-      "type": "series",
-      "name": "Scorching Ping Pong Girls",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6350614.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "6.9",
-      "genres": [
-        "Sports",
-        "School"
-      ]
-    },
-    {
       "id": "tt15529750",
       "type": "series",
       "name": "Tribe Nine",
@@ -1394,6 +1381,19 @@
         "Sci-Fi",
         "Sports",
         "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt6350614",
+      "type": "series",
+      "name": "Scorching Ping Pong Girls",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6350614.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "6.9",
+      "genres": [
+        "Sports",
+        "School"
       ]
     },
     {

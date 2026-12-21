@@ -1066,6 +1066,21 @@
       ]
     },
     {
+      "id": "tt3950102",
+      "type": "series",
+      "name": "World Trigger",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3950102.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Military",
+        "Isekai"
+      ]
+    },
+    {
       "id": "tt18311412",
       "type": "series",
       "name": "NieR:Automata Ver1.1a",
@@ -1081,21 +1096,6 @@
         "Psychological",
         "Sci-Fi",
         "Post-Apocalyptic"
-      ]
-    },
-    {
-      "id": "tt3950102",
-      "type": "series",
-      "name": "World Trigger",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3950102.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "7.8",
-      "genres": [
-        "Action",
-        "Sci-Fi",
-        "Military",
-        "Isekai"
       ]
     },
     {

@@ -1257,7 +1257,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38631545.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "imdbRating": "7.3",
       "genres": [
         "Comedy",
         "Horror",
@@ -1488,6 +1488,22 @@
       ]
     },
     {
+      "id": "tt34754751",
+      "type": "series",
+      "name": "Hell Teacher: Jigoku Sensei Nube (2025)",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt34754751.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Horror",
+        "Supernatural",
+        "School"
+      ]
+    },
+    {
       "id": "tt0288355",
       "type": "series",
       "name": "Devilman",
@@ -1502,22 +1518,6 @@
         "Supernatural",
         "School",
         "Superhero"
-      ]
-    },
-    {
-      "id": "tt34754751",
-      "type": "series",
-      "name": "Hell Teacher: Jigoku Sensei Nube (2025)",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt34754751.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.9",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Horror",
-        "Supernatural",
-        "School"
       ]
     },
     {

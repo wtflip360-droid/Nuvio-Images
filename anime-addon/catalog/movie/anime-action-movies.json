@@ -756,21 +756,6 @@
       ]
     },
     {
-      "id": "tt11107074",
-      "type": "movie",
-      "name": "My Hero Academia: Heroes Rising",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11107074.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "7.8",
-      "genres": [
-        "Action",
-        "Sci-Fi",
-        "Superhero",
-        "School"
-      ]
-    },
-    {
       "id": "tt0388130",
       "type": "movie",
       "name": "Initial D 3rd Stage",
@@ -783,6 +768,21 @@
         "Drama",
         "Romance",
         "Sports"
+      ]
+    },
+    {
+      "id": "tt11107074",
+      "type": "movie",
+      "name": "My Hero Academia: Heroes Rising",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11107074.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Superhero",
+        "School"
       ]
     },
     {
