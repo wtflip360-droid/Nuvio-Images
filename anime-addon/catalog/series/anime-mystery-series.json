@@ -1382,22 +1382,6 @@
       ]
     },
     {
-      "id": "tt8696458",
-      "type": "series",
-      "name": "Happy Sugar Life",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8696458.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "6.5",
-      "genres": [
-        "Drama",
-        "Horror",
-        "Mystery",
-        "Psychological",
-        "Romance"
-      ]
-    },
-    {
       "id": "tt13362302",
       "type": "series",
       "name": "SHADOWS HOUSE",
@@ -1411,6 +1395,22 @@
         "Mystery",
         "Slice of Life",
         "Supernatural"
+      ]
+    },
+    {
+      "id": "tt8696458",
+      "type": "series",
+      "name": "Happy Sugar Life",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8696458.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "6.5",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Romance"
       ]
     },
     {

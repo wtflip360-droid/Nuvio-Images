@@ -1427,22 +1427,6 @@
       ]
     },
     {
-      "id": "tt2904418",
-      "type": "series",
-      "name": "Free! -Iwatobi Swim Club-",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2904418.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "7.2",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Slice of Life",
-        "Sports",
-        "School"
-      ]
-    },
-    {
       "id": "tt6197170",
       "type": "series",
       "name": "Scum's Wish",
@@ -1455,6 +1439,22 @@
         "Ecchi",
         "Psychological",
         "Romance",
+        "School"
+      ]
+    },
+    {
+      "id": "tt2904418",
+      "type": "series",
+      "name": "Free! -Iwatobi Swim Club-",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2904418.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.2",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Slice of Life",
+        "Sports",
         "School"
       ]
     },
