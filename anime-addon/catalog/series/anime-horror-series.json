@@ -973,21 +973,6 @@
       ]
     },
     {
-      "id": "tt3185682",
-      "type": "series",
-      "name": "Pupa",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3185682.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "2.7",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Horror",
-        "Psychological"
-      ]
-    },
-    {
       "id": "tt9348718",
       "type": "series",
       "name": "7SEEDS",
@@ -1005,6 +990,21 @@
         "Romance",
         "Sci-Fi",
         "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt3185682",
+      "type": "series",
+      "name": "Pupa",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3185682.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "2.7",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Psychological"
       ]
     },
     {

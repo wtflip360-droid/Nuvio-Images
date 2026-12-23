@@ -1123,21 +1123,6 @@
       ]
     },
     {
-      "id": "tt6472710",
-      "type": "series",
-      "name": "Tsukigakirei",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6472710.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "7.8",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
       "id": "tt32639706",
       "type": "series",
       "name": "Blue Box",
@@ -1149,6 +1134,21 @@
         "Romance",
         "Slice of Life",
         "Sports",
+        "School"
+      ]
+    },
+    {
+      "id": "tt6472710",
+      "type": "series",
+      "name": "Tsukigakirei",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6472710.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life",
         "School"
       ]
     },

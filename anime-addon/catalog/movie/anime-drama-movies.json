@@ -33,22 +33,6 @@
       ]
     },
     {
-      "id": "tt13593042",
-      "type": "movie",
-      "name": "Revue Starlight: The Movie",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13593042.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "8.7",
-      "genres": [
-        "Action",
-        "Drama",
-        "Music",
-        "Psychological",
-        "School"
-      ]
-    },
-    {
       "id": "tt39927807",
       "type": "movie",
       "name": "Rascal Does Not Dream of a Dear Friend",
@@ -77,6 +61,22 @@
         "Horror",
         "Romance",
         "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt13593042",
+      "type": "movie",
+      "name": "Revue Starlight: The Movie",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13593042.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.6",
+      "genres": [
+        "Action",
+        "Drama",
+        "Music",
+        "Psychological",
         "School"
       ]
     },
@@ -1168,21 +1168,6 @@
       ]
     },
     {
-      "id": "tt31970593",
-      "type": "movie",
-      "name": "Witch on the Holy Night",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31970593.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "genres": [
-        "Action",
-        "Drama",
-        "Fantasy",
-        "School"
-      ]
-    },
-    {
       "id": "tt0107382",
       "type": "movie",
       "name": "Legend of the Galactic Heroes: Overture to a New War",
@@ -1196,6 +1181,21 @@
         "Sci-Fi",
         "Military",
         "Space"
+      ]
+    },
+    {
+      "id": "tt31970593",
+      "type": "movie",
+      "name": "Witch on the Holy Night",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31970593.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "School"
       ]
     },
     {

@@ -182,7 +182,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10362632.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2019",
-      "imdbRating": "7.1",
+      "imdbRating": "7.0",
       "genres": [
         "Comedy",
         "Ecchi",
@@ -1369,19 +1369,6 @@
       ]
     },
     {
-      "id": "tt6350614",
-      "type": "series",
-      "name": "Scorching Ping Pong Girls",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6350614.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "6.9",
-      "genres": [
-        "Sports",
-        "School"
-      ]
-    },
-    {
       "id": "tt15529750",
       "type": "series",
       "name": "Tribe Nine",
@@ -1394,6 +1381,19 @@
         "Sci-Fi",
         "Sports",
         "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt6350614",
+      "type": "series",
+      "name": "Scorching Ping Pong Girls",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6350614.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "6.9",
+      "genres": [
+        "Sports",
+        "School"
       ]
     },
     {

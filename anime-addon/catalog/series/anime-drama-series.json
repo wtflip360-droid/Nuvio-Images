@@ -968,22 +968,6 @@
       ]
     },
     {
-      "id": "tt12063450",
-      "type": "series",
-      "name": "To Your Eternity",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12063450.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "8.1",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Fantasy",
-        "Psychological",
-        "Supernatural"
-      ]
-    },
-    {
       "id": "tt2359704",
       "type": "series",
       "name": "JoJo's Bizarre Adventure (TV)",
@@ -999,6 +983,22 @@
         "Drama",
         "Mystery",
         "Detective"
+      ]
+    },
+    {
+      "id": "tt12063450",
+      "type": "series",
+      "name": "To Your Eternity",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12063450.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Psychological",
+        "Supernatural"
       ]
     },
     {

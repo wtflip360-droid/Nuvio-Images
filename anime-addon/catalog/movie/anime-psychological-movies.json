@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt13593042",
-      "type": "movie",
-      "name": "Revue Starlight: The Movie",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13593042.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "8.7",
-      "genres": [
-        "Action",
-        "Drama",
-        "Music",
-        "Psychological",
-        "School"
-      ]
-    },
-    {
       "id": "tt39927807",
       "type": "movie",
       "name": "Rascal Does Not Dream of a Dear Friend",
@@ -29,6 +13,22 @@
         "Psychological",
         "Romance",
         "Supernatural"
+      ]
+    },
+    {
+      "id": "tt13593042",
+      "type": "movie",
+      "name": "Revue Starlight: The Movie",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13593042.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.6",
+      "genres": [
+        "Action",
+        "Drama",
+        "Music",
+        "Psychological",
+        "School"
       ]
     },
     {

@@ -452,21 +452,6 @@
       ]
     },
     {
-      "id": "tt1634208",
-      "type": "series",
-      "name": "Maid-Sama!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1634208.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2010",
-      "imdbRating": "7.8",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance",
-        "School"
-      ]
-    },
-    {
       "id": "tt15975122",
       "type": "series",
       "name": "Call of the Night",
@@ -481,6 +466,21 @@
         "Slice of Life",
         "Supernatural",
         "Detective"
+      ]
+    },
+    {
+      "id": "tt1634208",
+      "type": "series",
+      "name": "Maid-Sama!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1634208.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "7.8",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "School"
       ]
     },
     {
@@ -1404,21 +1404,6 @@
       ]
     },
     {
-      "id": "tt6472710",
-      "type": "series",
-      "name": "Tsukigakirei",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6472710.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "7.8",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
       "id": "tt32639706",
       "type": "series",
       "name": "Blue Box",
@@ -1430,6 +1415,21 @@
         "Romance",
         "Slice of Life",
         "Sports",
+        "School"
+      ]
+    },
+    {
+      "id": "tt6472710",
+      "type": "series",
+      "name": "Tsukigakirei",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6472710.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life",
         "School"
       ]
     },
