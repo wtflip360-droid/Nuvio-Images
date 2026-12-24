@@ -167,6 +167,14 @@
       "releaseInfo": "1988",
       "poster": "https://images.metahub.space/poster/small/tt0142248/img",
       "posterShape": "poster"
+    },
+    {
+      "id": "tt32752865",
+      "type": "movie",
+      "name": "Dragon Ball Z Kai",
+      "releaseInfo": "2024",
+      "poster": "https://live.metahub.space/poster/small/tt32752865/img",
+      "posterShape": "poster"
     }
   ]
 }

@@ -463,7 +463,7 @@
       "id": "db-all",
       "name": "All Dragon Ball Movies",
       "type": "movie",
-      "count": 21,
+      "count": 22,
       "state": "published",
       "unresolved_seeds": [],
       "sources": [
