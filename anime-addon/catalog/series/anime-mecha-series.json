@@ -1439,18 +1439,21 @@
       ]
     },
     {
-      "id": "tt3451740",
+      "id": "tt0309226",
       "type": "series",
-      "name": "Daimidaler: Prince vs. Penguin Empire",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3451740.jpg?tag=none",
+      "name": "Vandread",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0309226.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "5.7",
+      "releaseInfo": "2000",
+      "imdbRating": "7.0",
       "genres": [
+        "Action",
         "Comedy",
-        "Ecchi",
         "Mecha",
-        "Isekai"
+        "Romance",
+        "Sci-Fi",
+        "Space",
+        "Military"
       ]
     },
     {
@@ -1468,21 +1471,18 @@
       ]
     },
     {
-      "id": "tt0309226",
+      "id": "tt3451740",
       "type": "series",
-      "name": "Vandread",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0309226.jpg?tag=none",
+      "name": "Daimidaler: Prince vs. Penguin Empire",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3451740.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2000",
-      "imdbRating": "7.0",
+      "releaseInfo": "2014",
+      "imdbRating": "5.7",
       "genres": [
-        "Action",
         "Comedy",
+        "Ecchi",
         "Mecha",
-        "Romance",
-        "Sci-Fi",
-        "Space",
-        "Military"
+        "Isekai"
       ]
     },
     {

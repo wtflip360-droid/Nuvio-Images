@@ -1264,21 +1264,6 @@
       ]
     },
     {
-      "id": "tt3475064",
-      "type": "series",
-      "name": "Mekakucity Actors",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3475064.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "6.7",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Sci-Fi",
-        "Supernatural"
-      ]
-    },
-    {
       "id": "tt0328739",
       "type": "series",
       "name": "Full Metal Panic!",
@@ -1293,6 +1278,21 @@
         "Sci-Fi",
         "Military",
         "School"
+      ]
+    },
+    {
+      "id": "tt3475064",
+      "type": "series",
+      "name": "Mekakucity Actors",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3475064.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "6.7",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Sci-Fi",
+        "Supernatural"
       ]
     },
     {

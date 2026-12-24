@@ -1064,6 +1064,20 @@
       ]
     },
     {
+      "id": "tt39281887",
+      "type": "series",
+      "name": "Jaadugar: A Witch in Mongolia",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39281887.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Historical"
+      ]
+    },
+    {
       "id": "tt9826402",
       "type": "series",
       "name": "YU-NO: A Girl Who Chants Love at the Bound of This World",
@@ -1077,20 +1091,6 @@
         "Drama",
         "Sci-Fi",
         "Isekai",
-        "Historical"
-      ]
-    },
-    {
-      "id": "tt39281887",
-      "type": "series",
-      "name": "Jaadugar: A Witch in Mongolia",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39281887.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "genres": [
-        "Adventure",
-        "Drama",
         "Historical"
       ]
     },

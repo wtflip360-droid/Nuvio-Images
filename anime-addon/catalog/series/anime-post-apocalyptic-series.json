@@ -879,21 +879,6 @@
       ]
     },
     {
-      "id": "tt7940468",
-      "type": "series",
-      "name": "Fate/EXTRA Last Encore",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7940468.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "6.0",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Psychological",
-        "Post-Apocalyptic"
-      ]
-    },
-    {
       "id": "tt43613803",
       "type": "series",
       "name": "Fool Night",
@@ -908,6 +893,21 @@
         "Thriller",
         "Post-Apocalyptic",
         "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt7940468",
+      "type": "series",
+      "name": "Fate/EXTRA Last Encore",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7940468.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "6.0",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Psychological",
+        "Post-Apocalyptic"
       ]
     },
     {

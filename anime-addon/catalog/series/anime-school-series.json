@@ -1236,23 +1236,6 @@
       ]
     },
     {
-      "id": "tt0816407",
-      "type": "series",
-      "name": "The Melancholy of Haruhi Suzumiya",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0816407.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "7.6",
-      "genres": [
-        "Comedy",
-        "Mystery",
-        "Sci-Fi",
-        "Slice of Life",
-        "Supernatural",
-        "School"
-      ]
-    },
-    {
       "id": "tt15765670",
       "type": "series",
       "name": "My Dress-Up Darling",
@@ -1266,6 +1249,23 @@
         "Romance",
         "Slice of Life",
         "Iyashikei",
+        "School"
+      ]
+    },
+    {
+      "id": "tt0816407",
+      "type": "series",
+      "name": "The Melancholy of Haruhi Suzumiya",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0816407.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "7.6",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Sci-Fi",
+        "Slice of Life",
+        "Supernatural",
         "School"
       ]
     },

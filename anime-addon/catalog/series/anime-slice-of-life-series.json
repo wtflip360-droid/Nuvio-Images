@@ -1488,22 +1488,6 @@
       ]
     },
     {
-      "id": "tt3104236",
-      "type": "series",
-      "name": "A Lull in the Sea",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3104236.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "7.5",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Romance",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
       "id": "tt36034547",
       "type": "series",
       "name": "You and I Are Polar Opposites",
@@ -1517,6 +1501,22 @@
         "Slice of Life",
         "School",
         "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt3104236",
+      "type": "series",
+      "name": "A Lull in the Sea",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3104236.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.5",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Slice of Life",
+        "School"
       ]
     },
     {

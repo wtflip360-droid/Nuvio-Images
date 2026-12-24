@@ -1014,22 +1014,6 @@
       ]
     },
     {
-      "id": "tt10347516",
-      "type": "series",
-      "name": "Cop Craft",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10347516.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "6.4",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Sci-Fi",
-        "Detective",
-        "Isekai"
-      ]
-    },
-    {
       "id": "tt7537488",
       "type": "series",
       "name": "Sagrada Reset",
@@ -1045,6 +1029,22 @@
         "Supernatural",
         "Detective",
         "School"
+      ]
+    },
+    {
+      "id": "tt10347516",
+      "type": "series",
+      "name": "Cop Craft",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10347516.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "6.4",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi",
+        "Detective",
+        "Isekai"
       ]
     },
     {
