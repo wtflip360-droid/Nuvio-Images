@@ -1315,6 +1315,20 @@
       ]
     },
     {
+      "id": "tt1086236",
+      "type": "series",
+      "name": "Lucky☆Star",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1086236.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "School"
+      ]
+    },
+    {
       "id": "tt1751305",
       "type": "series",
       "name": "Oreimo",
@@ -1327,20 +1341,6 @@
         "Slice of Life",
         "School",
         "Romance"
-      ]
-    },
-    {
-      "id": "tt1086236",
-      "type": "series",
-      "name": "Lucky☆Star",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1086236.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "7.5",
-      "genres": [
-        "Comedy",
-        "Slice of Life",
-        "School"
       ]
     },
     {

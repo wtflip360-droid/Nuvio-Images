@@ -1168,6 +1168,21 @@
       ]
     },
     {
+      "id": "tt31970593",
+      "type": "movie",
+      "name": "Witch on the Holy Night",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31970593.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "School"
+      ]
+    },
+    {
       "id": "tt0107382",
       "type": "movie",
       "name": "Legend of the Galactic Heroes: Overture to a New War",
@@ -1181,21 +1196,6 @@
         "Sci-Fi",
         "Military",
         "Space"
-      ]
-    },
-    {
-      "id": "tt31970593",
-      "type": "movie",
-      "name": "Witch on the Holy Night",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31970593.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "genres": [
-        "Action",
-        "Drama",
-        "Fantasy",
-        "School"
       ]
     },
     {

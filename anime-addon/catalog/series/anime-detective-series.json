@@ -887,22 +887,6 @@
       ]
     },
     {
-      "id": "tt6135350",
-      "type": "series",
-      "name": "Occultic;Nine",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6135350.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "6.5",
-      "genres": [
-        "Mystery",
-        "Sci-Fi",
-        "Supernatural",
-        "Thriller",
-        "Detective"
-      ]
-    },
-    {
       "id": "tt21197084",
       "type": "series",
       "name": "Raven of the Inner Palace",
@@ -916,6 +900,22 @@
         "Mystery",
         "Supernatural",
         "Historical",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt6135350",
+      "type": "series",
+      "name": "Occultic;Nine",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6135350.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "6.5",
+      "genres": [
+        "Mystery",
+        "Sci-Fi",
+        "Supernatural",
+        "Thriller",
         "Detective"
       ]
     },
@@ -1014,6 +1014,22 @@
       ]
     },
     {
+      "id": "tt10347516",
+      "type": "series",
+      "name": "Cop Craft",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10347516.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "6.4",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi",
+        "Detective",
+        "Isekai"
+      ]
+    },
+    {
       "id": "tt7537488",
       "type": "series",
       "name": "Sagrada Reset",
@@ -1029,22 +1045,6 @@
         "Supernatural",
         "Detective",
         "School"
-      ]
-    },
-    {
-      "id": "tt10347516",
-      "type": "series",
-      "name": "Cop Craft",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10347516.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "6.4",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Sci-Fi",
-        "Detective",
-        "Isekai"
       ]
     },
     {

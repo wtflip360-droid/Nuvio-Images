@@ -577,22 +577,6 @@
       ]
     },
     {
-      "id": "tt5236260",
-      "type": "series",
-      "name": "Heavy Object",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5236260.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "6.8",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Mecha",
-        "Sci-Fi",
-        "Military"
-      ]
-    },
-    {
       "id": "tt41298100",
       "type": "series",
       "name": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
@@ -609,6 +593,22 @@
         "Sci-Fi",
         "Space",
         "Isekai"
+      ]
+    },
+    {
+      "id": "tt5236260",
+      "type": "series",
+      "name": "Heavy Object",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5236260.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Mecha",
+        "Sci-Fi",
+        "Military"
       ]
     },
     {
@@ -1114,7 +1114,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2176885.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2012",
-      "imdbRating": "6.8",
+      "imdbRating": "6.9",
       "genres": [
         "Action",
         "Comedy",
@@ -1457,20 +1457,6 @@
       ]
     },
     {
-      "id": "tt3451870",
-      "type": "series",
-      "name": "Captain Earth",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3451870.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "6.0",
-      "genres": [
-        "Mecha",
-        "Sci-Fi",
-        "Space"
-      ]
-    },
-    {
       "id": "tt3451740",
       "type": "series",
       "name": "Daimidaler: Prince vs. Penguin Empire",
@@ -1483,6 +1469,20 @@
         "Ecchi",
         "Mecha",
         "Isekai"
+      ]
+    },
+    {
+      "id": "tt3451870",
+      "type": "series",
+      "name": "Captain Earth",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3451870.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "6.0",
+      "genres": [
+        "Mecha",
+        "Sci-Fi",
+        "Space"
       ]
     },
     {

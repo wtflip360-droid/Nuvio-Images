@@ -1053,6 +1053,21 @@
       ]
     },
     {
+      "id": "tt21209804",
+      "type": "series",
+      "name": "MASHLE: MAGIC AND MUSCLES",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21209804.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "School"
+      ]
+    },
+    {
       "id": "tt0988818",
       "type": "series",
       "name": "Gintama Season 2",
@@ -1067,21 +1082,6 @@
         "Sci-Fi",
         "Historical",
         "Space"
-      ]
-    },
-    {
-      "id": "tt21209804",
-      "type": "series",
-      "name": "MASHLE: MAGIC AND MUSCLES",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21209804.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "7.6",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Fantasy",
-        "School"
       ]
     },
     {

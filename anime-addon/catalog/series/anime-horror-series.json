@@ -520,22 +520,6 @@
       ]
     },
     {
-      "id": "tt13362302",
-      "type": "series",
-      "name": "SHADOWS HOUSE",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13362302.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "7.8",
-      "genres": [
-        "Fantasy",
-        "Horror",
-        "Mystery",
-        "Slice of Life",
-        "Supernatural"
-      ]
-    },
-    {
       "id": "tt8696458",
       "type": "series",
       "name": "Happy Sugar Life",
@@ -549,6 +533,22 @@
         "Mystery",
         "Psychological",
         "Romance"
+      ]
+    },
+    {
+      "id": "tt13362302",
+      "type": "series",
+      "name": "SHADOWS HOUSE",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13362302.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Slice of Life",
+        "Supernatural"
       ]
     },
     {
@@ -1536,6 +1536,19 @@
       ]
     },
     {
+      "id": "tt21826010",
+      "type": "series",
+      "name": "Housing Complex C",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21826010.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "5.1",
+      "genres": [
+        "Horror",
+        "Supernatural"
+      ]
+    },
+    {
       "id": "tt1584002",
       "type": "series",
       "name": "Okamikakushi ~ Masque of the Wolf",
@@ -1547,19 +1560,6 @@
         "Action",
         "Horror",
         "Mystery",
-        "Supernatural"
-      ]
-    },
-    {
-      "id": "tt21826010",
-      "type": "series",
-      "name": "Housing Complex C",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21826010.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "5.1",
-      "genres": [
-        "Horror",
         "Supernatural"
       ]
     },

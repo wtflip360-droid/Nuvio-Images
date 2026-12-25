@@ -1095,23 +1095,6 @@
       ]
     },
     {
-      "id": "tt3532752",
-      "type": "series",
-      "name": "TRINITY SEVEN",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3532752.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "6.7",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Ecchi",
-        "Fantasy",
-        "Romance",
-        "School"
-      ]
-    },
-    {
       "id": "tt28776190",
       "type": "series",
       "name": "Shangri-La Frontier",
@@ -1126,6 +1109,23 @@
         "Fantasy",
         "Sci-Fi",
         "Superhero"
+      ]
+    },
+    {
+      "id": "tt3532752",
+      "type": "series",
+      "name": "TRINITY SEVEN",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3532752.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "6.7",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Romance",
+        "School"
       ]
     },
     {

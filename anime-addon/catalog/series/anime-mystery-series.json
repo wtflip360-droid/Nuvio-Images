@@ -1382,22 +1382,6 @@
       ]
     },
     {
-      "id": "tt13362302",
-      "type": "series",
-      "name": "SHADOWS HOUSE",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13362302.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "7.8",
-      "genres": [
-        "Fantasy",
-        "Horror",
-        "Mystery",
-        "Slice of Life",
-        "Supernatural"
-      ]
-    },
-    {
       "id": "tt8696458",
       "type": "series",
       "name": "Happy Sugar Life",
@@ -1411,6 +1395,22 @@
         "Mystery",
         "Psychological",
         "Romance"
+      ]
+    },
+    {
+      "id": "tt13362302",
+      "type": "series",
+      "name": "SHADOWS HOUSE",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13362302.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Slice of Life",
+        "Supernatural"
       ]
     },
     {
@@ -1580,6 +1580,20 @@
       ]
     },
     {
+      "id": "tt32344704",
+      "type": "series",
+      "name": "TOUGEN ANKI",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32344704.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Supernatural"
+      ]
+    },
+    {
       "id": "tt2017925",
       "type": "series",
       "name": "Penguindrum",
@@ -1591,20 +1605,6 @@
         "Drama",
         "Mystery",
         "Psychological",
-        "Supernatural"
-      ]
-    },
-    {
-      "id": "tt32344704",
-      "type": "series",
-      "name": "TOUGEN ANKI",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32344704.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "genres": [
-        "Action",
-        "Mystery",
         "Supernatural"
       ]
     },

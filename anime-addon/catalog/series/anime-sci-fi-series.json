@@ -1264,6 +1264,22 @@
       ]
     },
     {
+      "id": "tt1409055",
+      "type": "series",
+      "name": "Dragon Ball Z Kai",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1409055.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Sci-Fi",
+        "Space"
+      ]
+    },
+    {
       "id": "tt0328739",
       "type": "series",
       "name": "Full Metal Panic!",
@@ -1662,19 +1678,6 @@
         "School",
         "Cyberpunk",
         "Military"
-      ]
-    },
-    {
-      "id": "tt10256918",
-      "type": "series",
-      "name": "A Certain Scientific Accelerator",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10256918.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "7.0",
-      "genres": [
-        "Action",
-        "Sci-Fi"
       ]
     }
   ]
