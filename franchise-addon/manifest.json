@@ -96,6 +96,12 @@
       "extra": []
     },
     {
+      "id": "ww-harry-series",
+      "type": "series",
+      "name": "Harry Potter Series",
+      "extra": []
+    },
+    {
       "id": "ww-specials",
       "type": "movie",
       "name": "Documentary & Special Movies & Series",

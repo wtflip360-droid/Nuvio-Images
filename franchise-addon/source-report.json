@@ -178,8 +178,8 @@
       "id": "ww-harry-series",
       "name": "Harry Potter Series",
       "type": "series",
-      "count": 0,
-      "state": "empty (not registered)",
+      "count": 1,
+      "state": "published",
       "unresolved_seeds": [],
       "sources": []
     },
