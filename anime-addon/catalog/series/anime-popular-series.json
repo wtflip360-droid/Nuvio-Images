@@ -31,20 +31,6 @@
       ]
     },
     {
-      "id": "tt33334216",
-      "type": "series",
-      "name": "The Exiled Heavy Knight Knows How to Game the System",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt33334216.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Isekai"
-      ]
-    },
-    {
       "id": "tt13196080",
       "type": "series",
       "name": "Tokyo Revengers",
@@ -61,18 +47,17 @@
       ]
     },
     {
-      "id": "tt26743760",
+      "id": "tt33334216",
       "type": "series",
-      "name": "The Apothecary Diaries",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt26743760.jpg?tag=none",
+      "name": "The Exiled Heavy Knight Knows How to Game the System",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt33334216.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "8.7",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
       "genres": [
-        "Drama",
-        "Mystery",
-        "Historical",
-        "Detective"
+        "Action",
+        "Fantasy",
+        "Isekai"
       ]
     },
     {
@@ -108,33 +93,18 @@
       ]
     },
     {
-      "id": "tt41295083",
+      "id": "tt26743760",
       "type": "series",
-      "name": "A Certain Dark Item",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41295083.jpg?tag=none",
+      "name": "The Apothecary Diaries",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt26743760.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "genres": [
-        "Action",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt43613803",
-      "type": "series",
-      "name": "Fool Night",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43613803.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
+      "releaseInfo": "2023",
+      "imdbRating": "8.7",
       "genres": [
         "Drama",
-        "Psychological",
-        "Sci-Fi",
-        "Thriller",
-        "Post-Apocalyptic",
-        "Cyberpunk"
+        "Mystery",
+        "Historical",
+        "Detective"
       ]
     },
     {
@@ -183,6 +153,144 @@
       ]
     },
     {
+      "id": "tt43613803",
+      "type": "series",
+      "name": "Fool Night",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43613803.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller",
+        "Post-Apocalyptic",
+        "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt41295083",
+      "type": "series",
+      "name": "A Certain Dark Item",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41295083.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt43650242",
+      "type": "series",
+      "name": "Even the Student Council Has Its Holes!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650242.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Slice of Life",
+        "School"
+      ]
+    },
+    {
+      "id": "tt43650300",
+      "type": "series",
+      "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650300.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt0988824",
+      "type": "series",
+      "name": "Naruto: Shippuden",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0988824.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.5",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Supernatural",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt41054228",
+      "type": "series",
+      "name": "Devils' Crest",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41054228.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt41298100",
+      "type": "series",
+      "name": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41298100.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Mecha",
+        "Romance",
+        "Sci-Fi",
+        "Space",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt43691408",
+      "type": "series",
+      "name": "The World's Strongest Witch",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43691408.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt43650265",
+      "type": "series",
+      "name": "Full Clearing Another World under a Goddess with Zero Believers",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650265.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Isekai"
+      ]
+    },
+    {
       "id": "tt25531288",
       "type": "series",
       "name": "The Iceblade Sorcerer Shall Rule the World",
@@ -214,63 +322,6 @@
       ]
     },
     {
-      "id": "tt43650300",
-      "type": "series",
-      "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650300.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "genres": [
-        "Fantasy",
-        "Romance",
-        "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt41054228",
-      "type": "series",
-      "name": "Devils' Crest",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41054228.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.2",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt43691408",
-      "type": "series",
-      "name": "The World's Strongest Witch",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43691408.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt43650242",
-      "type": "series",
-      "name": "Even the Student Council Has Its Holes!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650242.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "genres": [
-        "Comedy",
-        "Ecchi",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
       "id": "tt32639706",
       "type": "series",
       "name": "Blue Box",
@@ -287,53 +338,35 @@
       ]
     },
     {
-      "id": "tt0988824",
+      "id": "tt2560140",
       "type": "series",
-      "name": "Naruto: Shippuden",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0988824.jpg?tag=none",
+      "name": "Attack on Titan",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2560140.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "8.5",
+      "releaseInfo": "2013",
+      "imdbRating": "9.0",
       "genres": [
         "Action",
-        "Adventure",
-        "Comedy",
         "Drama",
         "Fantasy",
-        "Supernatural",
-        "Military"
+        "Mystery",
+        "Military",
+        "Post-Apocalyptic",
+        "Psychological"
       ]
     },
     {
-      "id": "tt41296544",
+      "id": "tt43650419",
       "type": "series",
-      "name": "Nia Liston: The Merciless Maiden",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41296544.jpg?tag=none",
+      "name": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650419.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "School"
-      ]
-    },
-    {
-      "id": "tt41296506",
-      "type": "series",
-      "name": "Magical Explorer",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41296506.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
+      "imdbRating": "6.3",
       "genres": [
         "Action",
         "Adventure",
-        "Ecchi",
-        "Fantasy",
-        "Romance",
-        "Isekai",
-        "School"
+        "Fantasy"
       ]
     },
     {
@@ -351,65 +384,31 @@
       ]
     },
     {
-      "id": "tt15483602",
+      "id": "tt41296544",
       "type": "series",
-      "name": "Reincarnated as a Sword",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15483602.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.4",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Isekai"
-      ]
-    },
-    {
-      "id": "tt43650265",
-      "type": "series",
-      "name": "Full Clearing Another World under a Goddess with Zero Believers",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650265.jpg?tag=none",
+      "name": "Nia Liston: The Merciless Maiden",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41296544.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.5",
+      "imdbRating": "7.3",
       "genres": [
-        "Adventure",
+        "Action",
         "Fantasy",
-        "Isekai"
-      ]
-    },
-    {
-      "id": "tt15792808",
-      "type": "series",
-      "name": "Aoashi",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15792808.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "8.2",
-      "genres": [
-        "Drama",
-        "Sports",
         "School"
       ]
     },
     {
-      "id": "tt41298100",
+      "id": "tt43691365",
       "type": "series",
-      "name": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41298100.jpg?tag=none",
+      "name": "The Cold Sato-san is Only Sweet to Me",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43691365.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.8",
+      "imdbRating": "6.5",
       "genres": [
-        "Action",
         "Comedy",
-        "Drama",
-        "Mecha",
         "Romance",
-        "Sci-Fi",
-        "Space",
-        "Isekai"
+        "School"
       ]
     },
     {
@@ -431,52 +430,148 @@
       ]
     },
     {
-      "id": "tt0409591",
+      "id": "tt15792808",
       "type": "series",
-      "name": "Naruto",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0409591.jpg?tag=none",
+      "name": "Aoashi",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15792808.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2002",
+      "releaseInfo": "2022",
       "imdbRating": "8.2",
       "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
         "Drama",
-        "Fantasy",
-        "Supernatural"
+        "Sports",
+        "School"
       ]
     },
     {
-      "id": "tt43650419",
+      "id": "tt1355642",
       "type": "series",
-      "name": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650419.jpg?tag=none",
+      "name": "Fullmetal Alchemist: Brotherhood",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1355642.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt2560140",
-      "type": "series",
-      "name": "Attack on Titan",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2560140.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
+      "releaseInfo": "2009",
       "imdbRating": "9.0",
       "genres": [
         "Action",
+        "Adventure",
         "Drama",
         "Fantasy",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt2250192",
+      "type": "series",
+      "name": "Sword Art Online",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2250192.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.5",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Romance",
+        "Isekai",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt12590266",
+      "type": "series",
+      "name": "Cyberpunk: Edgerunners",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12590266.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt15483602",
+      "type": "series",
+      "name": "Reincarnated as a Sword",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15483602.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt41296506",
+      "type": "series",
+      "name": "Magical Explorer",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41296506.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Ecchi",
+        "Fantasy",
+        "Romance",
+        "Isekai",
+        "School"
+      ]
+    },
+    {
+      "id": "tt0877057",
+      "type": "series",
+      "name": "Death Note",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0877057.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.6",
+      "genres": [
         "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt39395275",
+      "type": "series",
+      "name": "Dragon Ball Super: Beerus",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39395275.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt0994314",
+      "type": "series",
+      "name": "Code Geass: Lelouch of the Rebellion",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0994314.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.7",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Sci-Fi",
+        "Thriller",
         "Military",
-        "Post-Apocalyptic",
-        "Psychological"
+        "School"
       ]
     },
     {
@@ -500,81 +595,70 @@
       ]
     },
     {
-      "id": "anilist:210482",
+      "id": "tt27524116",
       "type": "series",
-      "name": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210482-P1VNKbqdJ6Zj.jpg",
+      "name": "Sasaki and Peeps",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt27524116.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.6",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
       "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Mystery",
-        "Sports",
-        "Supernatural"
-      ]
-    },
-    {
-      "id": "tt12590266",
-      "type": "series",
-      "name": "Cyberpunk: Edgerunners",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12590266.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "8.4",
-      "genres": [
-        "Action",
-        "Drama",
-        "Psychological",
-        "Sci-Fi",
-        "Cyberpunk"
-      ]
-    },
-    {
-      "id": "tt1355642",
-      "type": "series",
-      "name": "Fullmetal Alchemist: Brotherhood",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1355642.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "9.0",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
+        "Comedy",
         "Fantasy",
+        "Mahou Shoujo",
+        "Isekai",
+        "School",
         "Military"
       ]
     },
     {
-      "id": "tt32612521",
+      "id": "tt0112159",
       "type": "series",
-      "name": "Gachiakuta",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32612521.jpg?tag=none",
+      "name": "Neon Genesis Evangelion",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0112159.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "8.1",
+      "releaseInfo": "1995",
+      "imdbRating": "8.4",
       "genres": [
         "Action",
         "Drama",
-        "Fantasy",
-        "Post-Apocalyptic"
+        "Mecha",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Military"
       ]
     },
     {
-      "id": "tt43691365",
+      "id": "tt1910272",
       "type": "series",
-      "name": "The Cold Sato-san is Only Sweet to Me",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43691365.jpg?tag=none",
+      "name": "Steins;Gate",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1910272.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
+      "releaseInfo": "2011",
+      "imdbRating": "8.9",
       "genres": [
-        "Comedy",
-        "Romance",
-        "School"
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt22248376",
+      "type": "series",
+      "name": "Frieren: Beyond Journey’s End",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt22248376.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "9.0",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Iyashikei"
       ]
     },
     {
@@ -590,6 +674,90 @@
         "Drama",
         "Supernatural",
         "School"
+      ]
+    },
+    {
+      "id": "tt0409591",
+      "type": "series",
+      "name": "Naruto",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0409591.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tt8993398",
+      "type": "series",
+      "name": "Rascal Does Not Dream of Bunny Girl Senpai",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8993398.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt35769369",
+      "type": "series",
+      "name": "Chitose Is in the Ramune Bottle",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt35769369.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "School"
+      ]
+    },
+    {
+      "id": "tt0988818",
+      "type": "series",
+      "name": "Gintama Season 2",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0988818.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.6",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi",
+        "Historical",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt2359704",
+      "type": "series",
+      "name": "JoJo's Bizarre Adventure (TV)",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2359704.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.6",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural",
+        "Historical",
+        "Drama",
+        "Mystery",
+        "Detective"
       ]
     },
     {
@@ -625,103 +793,6 @@
       ]
     },
     {
-      "id": "tt43650323",
-      "type": "series",
-      "name": "I'm Dating a Dark Summoner",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650323.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "genres": [
-        "Comedy",
-        "Ecchi",
-        "Fantasy",
-        "Romance"
-      ]
-    },
-    {
-      "id": "tt2250192",
-      "type": "series",
-      "name": "Sword Art Online",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2250192.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "7.2",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Romance",
-        "Isekai"
-      ]
-    },
-    {
-      "id": "tt0994314",
-      "type": "series",
-      "name": "Code Geass: Lelouch of the Rebellion",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0994314.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "8.7",
-      "genres": [
-        "Action",
-        "Drama",
-        "Mecha",
-        "Sci-Fi",
-        "Thriller",
-        "Military",
-        "School"
-      ]
-    },
-    {
-      "id": "tt32550889",
-      "type": "series",
-      "name": "Witch Hat Atelier",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32550889.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Fantasy",
-        "School"
-      ]
-    },
-    {
-      "id": "tt22248376",
-      "type": "series",
-      "name": "Frieren: Beyond Journey’s End",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt22248376.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "9.0",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Fantasy",
-        "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt0434706",
-      "type": "series",
-      "name": "Monster",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0434706.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "8.8",
-      "genres": [
-        "Drama",
-        "Horror",
-        "Mystery",
-        "Psychological",
-        "Thriller",
-        "Detective",
-        "Historical"
-      ]
-    },
-    {
       "id": "tt42727894",
       "type": "series",
       "name": "Romelia War Chronicle",
@@ -753,280 +824,81 @@
       ]
     },
     {
-      "id": "tt36034547",
+      "id": "tt31975847",
       "type": "series",
-      "name": "You and I Are Polar Opposites",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt36034547.jpg?tag=none",
+      "name": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31975847.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
       "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life",
-        "School",
-        "Iyashikei",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt39395275",
-      "type": "series",
-      "name": "Dragon Ball Super: Beerus",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39395275.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Sci-Fi",
-        "Space"
-      ]
-    },
-    {
-      "id": "tt14115938",
-      "type": "series",
-      "name": "The Eminence in Shadow",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14115938.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "8.0",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Fantasy",
-        "Isekai",
-        "School",
-        "Post-Apocalyptic"
-      ]
-    },
-    {
-      "id": "tt13293588",
-      "type": "series",
-      "name": "Mushoku Tensei: Jobless Reincarnation",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13293588.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "8.4",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Ecchi",
-        "Fantasy",
-        "Isekai",
-        "Post-Apocalyptic",
-        "School"
-      ]
-    },
-    {
-      "id": "tt37421046",
-      "type": "series",
-      "name": "The Guy She Was Interested In Wasn't a Guy At All",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2027",
-      "genres": [
-        "Music",
-        "Romance",
-        "School",
-        "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt33258199",
-      "type": "series",
-      "name": "A Wild Last Boss Appeared!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt33258199.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5",
-      "genres": [
-        "Action",
         "Adventure",
         "Fantasy",
         "Isekai"
       ]
     },
     {
-      "id": "tt0877057",
+      "id": "tt43650323",
       "type": "series",
-      "name": "Death Note",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0877057.jpg?tag=none",
+      "name": "I'm Dating a Dark Summoner",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650323.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "8.6",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
       "genres": [
-        "Mystery",
-        "Psychological",
-        "Supernatural",
-        "Thriller",
-        "Detective"
-      ]
-    },
-    {
-      "id": "tt2359704",
-      "type": "series",
-      "name": "JoJo's Bizarre Adventure (TV)",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2359704.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "8.6",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Supernatural",
-        "Historical",
-        "Drama",
-        "Mystery",
-        "Detective",
-        "Sports"
-      ]
-    },
-    {
-      "id": "tt9335498",
-      "type": "series",
-      "name": "Demon Slayer: Kimetsu no Yaiba",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9335498.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.6",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
+        "Comedy",
+        "Ecchi",
         "Fantasy",
-        "Supernatural",
-        "Historical",
-        "Mystery"
+        "Romance"
       ]
     },
     {
-      "id": "tt21209876",
+      "id": "tt32766897",
       "type": "series",
-      "name": "Solo Leveling",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21209876.jpg?tag=none",
+      "name": "Ranma1/2 (2024)",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32766897.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2024",
-      "imdbRating": "8.4",
+      "imdbRating": "7.9",
       "genres": [
         "Action",
-        "Adventure",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt41153966",
-      "type": "series",
-      "name": "The Vermilion Mask",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41153966.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Action",
-        "Drama",
-        "Supernatural"
-      ]
-    },
-    {
-      "id": "tt37532356",
-      "type": "series",
-      "name": "Daemons of the Shadow Realm",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37532356.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7",
-      "genres": [
-        "Action",
-        "Adventure",
         "Comedy",
-        "Fantasy",
-        "Supernatural"
-      ]
-    },
-    {
-      "id": "tt10233448",
-      "type": "series",
-      "name": "Vinland Saga",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10233448.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.9",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Historical",
-        "Military"
-      ]
-    },
-    {
-      "id": "tt0131179",
-      "type": "series",
-      "name": "Detective Conan",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0131179.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "1996",
-      "imdbRating": "8.4",
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Mystery",
-        "Psychological",
-        "Detective",
-        "School"
-      ]
-    },
-    {
-      "id": "tt1279024",
-      "type": "series",
-      "name": "Toradora!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1279024.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2008",
-      "imdbRating": "7.8",
-      "genres": [
-        "Comedy",
-        "Drama",
+        "Ecchi",
         "Romance",
         "Slice of Life",
         "School"
       ]
     },
     {
-      "id": "tt37968925",
+      "id": "tt15765670",
       "type": "series",
-      "name": "Sekiro: No Defeat",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37968925.jpg?tag=none",
+      "name": "My Dress-Up Darling",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15765670.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2027",
-      "imdbRating": "8.2",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Supernatural",
-        "Historical"
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "Slice of Life",
+        "Iyashikei",
+        "School"
       ]
     },
     {
-      "id": "tt0112159",
+      "id": "tt37614297",
       "type": "series",
-      "name": "Neon Genesis Evangelion",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0112159.jpg?tag=none",
+      "name": "Smoking Behind the Supermarket with You",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37614297.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "1995",
-      "imdbRating": "8.4",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
       "genres": [
-        "Action",
-        "Drama",
-        "Mecha",
-        "Mystery",
-        "Psychological",
-        "Sci-Fi",
-        "Post-Apocalyptic",
-        "Military"
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Iyashikei"
       ]
     },
     {
@@ -1050,52 +922,209 @@
       ]
     },
     {
-      "id": "tt27524116",
+      "id": "tt21209876",
       "type": "series",
-      "name": "Sasaki and Peeps",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt27524116.jpg?tag=none",
+      "name": "Solo Leveling",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21209876.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2024",
-      "imdbRating": "7.0",
+      "imdbRating": "8.4",
       "genres": [
-        "Comedy",
-        "Fantasy",
-        "Mahou Shoujo",
-        "Isekai",
-        "School",
-        "Military"
+        "Action",
+        "Adventure",
+        "Fantasy"
       ]
     },
     {
-      "id": "tt37614297",
+      "id": "tt13293588",
       "type": "series",
-      "name": "Smoking Behind the Supermarket with You",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37614297.jpg?tag=none",
+      "name": "Mushoku Tensei: Jobless Reincarnation",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13293588.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.4",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Ecchi",
+        "Fantasy",
+        "Isekai",
+        "Post-Apocalyptic",
+        "School"
+      ]
+    },
+    {
+      "id": "tt33258199",
+      "type": "series",
+      "name": "A Wild Last Boss Appeared!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt33258199.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "anilist:210482",
+      "type": "series",
+      "name": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210482-P1VNKbqdJ6Zj.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "8.1",
+      "imdbRating": "8.6",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Mystery",
+        "Sports",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tt13103134",
+      "type": "series",
+      "name": "Horimiya",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13103134.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
       "genres": [
         "Comedy",
         "Romance",
         "Slice of Life",
-        "Iyashikei"
+        "School"
       ]
     },
     {
-      "id": "tt0988818",
+      "id": "tt32536168",
       "type": "series",
-      "name": "Gintama Season 2",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0988818.jpg?tag=none",
+      "name": "Sentenced to Be a Hero",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32536168.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2011",
-      "imdbRating": "8.6",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt30217403",
+      "type": "series",
+      "name": "DAN DA DAN",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt30217403.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3",
       "genres": [
         "Action",
         "Comedy",
         "Drama",
+        "Romance",
         "Sci-Fi",
-        "Historical",
-        "Space"
+        "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt0434706",
+      "type": "series",
+      "name": "Monster",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0434706.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.8",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Thriller",
+        "Detective",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt2703720",
+      "type": "series",
+      "name": "My Teen Romantic Comedy SNAFU",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2703720.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life",
+        "School"
+      ]
+    },
+    {
+      "id": "tt21209804",
+      "type": "series",
+      "name": "MASHLE: MAGIC AND MUSCLES",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21209804.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "School"
+      ]
+    },
+    {
+      "id": "tt17069148",
+      "type": "series",
+      "name": "SAKAMOTO DAYS",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt17069148.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Comedy"
+      ]
+    },
+    {
+      "id": "tt37968925",
+      "type": "series",
+      "name": "Sekiro: No Defeat",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37968925.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2027",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt0816397",
+      "type": "series",
+      "name": "Ouran High School Host Club",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0816397.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life",
+        "School"
       ]
     },
     {
@@ -1119,227 +1148,84 @@
       ]
     },
     {
-      "id": "tt36592690",
+      "id": "tt1279024",
       "type": "series",
-      "name": "The Fragrant Flower Blooms With Dignity",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt36592690.jpg?tag=none",
+      "name": "Toradora!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1279024.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "8.3",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance",
-        "School",
-        "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt7865090",
-      "type": "series",
-      "name": "DARLING in the FRANXX",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7865090.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "7.2",
-      "genres": [
-        "Action",
-        "Drama",
-        "Mecha",
-        "Psychological",
-        "Romance",
-        "Sci-Fi",
-        "Post-Apocalyptic",
-        "Military",
-        "Space"
-      ]
-    },
-    {
-      "id": "tt13103134",
-      "type": "series",
-      "name": "Horimiya",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13103134.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "8.0",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
-      "id": "tt5370118",
-      "type": "series",
-      "name": "KONOSUBA -God's blessing on this wonderful world!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5370118.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
+      "releaseInfo": "2008",
       "imdbRating": "7.8",
       "genres": [
-        "Adventure",
         "Comedy",
-        "Ecchi",
-        "Fantasy",
-        "Isekai"
-      ]
-    },
-    {
-      "id": "tt38939446",
-      "type": "series",
-      "name": "Sparks of Tomorrow",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38939446.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Romance"
-      ]
-    },
-    {
-      "id": "tt15765670",
-      "type": "series",
-      "name": "My Dress-Up Darling",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15765670.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "8.0",
-      "genres": [
-        "Comedy",
-        "Ecchi",
+        "Drama",
         "Romance",
         "Slice of Life",
-        "Iyashikei",
         "School"
       ]
     },
     {
-      "id": "tt15975122",
+      "id": "tt7263328",
       "type": "series",
-      "name": "Call of the Night",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15975122.jpg?tag=none",
+      "name": "Classroom of the Elite",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7263328.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "School",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt14115938",
+      "type": "series",
+      "name": "The Eminence in Shadow",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14115938.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2022",
-      "imdbRating": "8.0",
-      "genres": [
-        "Comedy",
-        "Psychological",
-        "Romance",
-        "Slice of Life",
-        "Supernatural",
-        "Detective"
-      ]
-    },
-    {
-      "id": "tt39122769",
-      "type": "series",
-      "name": "MARRIAGETOXIN",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39122769.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Drama",
-        "Romance"
-      ]
-    },
-    {
-      "id": "tt32344704",
-      "type": "series",
-      "name": "TOUGEN ANKI",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32344704.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.9",
-      "genres": [
-        "Action",
-        "Mystery",
-        "Supernatural"
-      ]
-    },
-    {
-      "id": "tt32766897",
-      "type": "series",
-      "name": "Ranma1/2 (2024)",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32766897.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
       "imdbRating": "7.9",
       "genres": [
         "Action",
         "Comedy",
-        "Ecchi",
-        "Romance",
-        "Slice of Life",
+        "Fantasy",
+        "Isekai",
         "School"
       ]
     },
     {
-      "id": "anilist:214703",
+      "id": "tt9335498",
       "type": "series",
-      "name": "Ghost Meets Gal!",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214703-iXoaVH6UkiZd.png",
+      "name": "Demon Slayer: Kimetsu no Yaiba",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9335498.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.6",
-      "genres": [
-        "Comedy",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt1910272",
-      "type": "series",
-      "name": "Steins;Gate",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1910272.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2011",
-      "imdbRating": "8.9",
-      "genres": [
-        "Drama",
-        "Psychological",
-        "Sci-Fi",
-        "Thriller",
-        "Detective"
-      ]
-    },
-    {
-      "id": "tt3742982",
-      "type": "series",
-      "name": "Akame ga Kill!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3742982.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "7.5",
+      "releaseInfo": "2019",
+      "imdbRating": "8.6",
       "genres": [
         "Action",
         "Adventure",
         "Drama",
         "Fantasy",
-        "Horror",
-        "Psychological",
-        "Thriller"
+        "Supernatural",
+        "Historical"
       ]
     },
     {
-      "id": "tt7078180",
+      "id": "tt13884052",
       "type": "series",
-      "name": "Violet Evergarden",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7078180.jpg?tag=none",
+      "name": "The Detective Is Already Dead",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13884052.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "8.4",
+      "releaseInfo": "2021",
+      "imdbRating": "6.6",
       "genres": [
+        "Comedy",
         "Drama",
-        "Fantasy",
-        "Slice of Life",
-        "Military",
-        "Historical"
+        "Mystery",
+        "Romance",
+        "Supernatural",
+        "Detective"
       ]
     },
     {
@@ -1357,58 +1243,51 @@
       ]
     },
     {
-      "id": "tt17069148",
+      "id": "tt32612521",
       "type": "series",
-      "name": "SAKAMOTO DAYS",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt17069148.jpg?tag=none",
+      "name": "Gachiakuta",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32612521.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2025",
-      "imdbRating": "7.6",
+      "imdbRating": "8.1",
       "genres": [
         "Action",
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tt7263328",
-      "type": "series",
-      "name": "Classroom of the Elite",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7263328.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "7.8",
-      "genres": [
         "Drama",
-        "Psychological",
-        "School"
-      ]
-    },
-    {
-      "id": "tt31975847",
-      "type": "series",
-      "name": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31975847.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.0",
-      "genres": [
-        "Adventure",
         "Fantasy",
-        "Isekai"
+        "Post-Apocalyptic"
       ]
     },
     {
-      "id": "tt35769369",
+      "id": "tt36034547",
       "type": "series",
-      "name": "Chitose Is in the Ramune Bottle",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt35769369.jpg?tag=none",
+      "name": "You and I Are Polar Opposites",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt36034547.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.7",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
       "genres": [
         "Comedy",
         "Romance",
-        "School"
+        "Slice of Life",
+        "School",
+        "Iyashikei",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt37532356",
+      "type": "series",
+      "name": "Daemons of the Shadow Realm",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37532356.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Supernatural"
       ]
     },
     {
@@ -1424,6 +1303,211 @@
         "Fantasy",
         "Romance",
         "Isekai"
+      ]
+    },
+    {
+      "id": "tt32344704",
+      "type": "series",
+      "name": "TOUGEN ANKI",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32344704.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tt0131179",
+      "type": "series",
+      "name": "Detective Conan",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0131179.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1996",
+      "imdbRating": "8.4",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Mystery",
+        "Psychological",
+        "Detective",
+        "School"
+      ]
+    },
+    {
+      "id": "tt5897304",
+      "type": "series",
+      "name": "Mob Psycho 100",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5897304.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.6",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Psychological",
+        "Slice of Life",
+        "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt6455986",
+      "type": "series",
+      "name": "Saga of Tanya the Evil",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6455986.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Military",
+        "Isekai",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt9529546",
+      "type": "series",
+      "name": "The Rising of the Shield Hero",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9529546.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt10233448",
+      "type": "series",
+      "name": "Vinland Saga",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10233448.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.8",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Historical",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt13718450",
+      "type": "series",
+      "name": "86 EIGHTY-SIX",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13718450.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.3",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Sci-Fi",
+        "Military",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt31131295",
+      "type": "series",
+      "name": "Alya Sometimes Hides Her Feelings in Russian",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31131295.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "School"
+      ]
+    },
+    {
+      "id": "tt14061838",
+      "type": "series",
+      "name": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14061838.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Romance",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt36592690",
+      "type": "series",
+      "name": "The Fragrant Flower Blooms With Dignity",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt36592690.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.3",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt41448834",
+      "type": "series",
+      "name": "RILAKKUMA",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41448834.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Fantasy",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt37421046",
+      "type": "series",
+      "name": "The Guy She Was Interested In Wasn't a Guy At All",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2027",
+      "genres": [
+        "Music",
+        "Romance",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt39122769",
+      "type": "series",
+      "name": "MARRIAGETOXIN",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39122769.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Romance"
       ]
     },
     {
@@ -1443,147 +1527,67 @@
       ]
     },
     {
-      "id": "tt42171190",
+      "id": "tt0421357",
       "type": "series",
-      "name": "Kagurabachi",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt42171190.jpg?tag=none",
+      "name": "Fullmetal Alchemist",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0421357.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2027",
-      "genres": [
-        "Action",
-        "Drama",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0213338",
-      "type": "series",
-      "name": "Cowboy Bebop",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0213338.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "1998",
-      "imdbRating": "8.8",
+      "releaseInfo": "2003",
+      "imdbRating": "8.2",
       "genres": [
         "Action",
         "Adventure",
         "Drama",
+        "Fantasy",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt0088509",
+      "type": "series",
+      "name": "Dragon Ball",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0088509.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1986",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
         "Sci-Fi",
-        "Space",
-        "Cyberpunk"
+        "Supernatural",
+        "Military"
       ]
     },
     {
-      "id": "tt0121220",
+      "id": "tt5370118",
       "type": "series",
-      "name": "Dragon Ball Z",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0121220.jpg?tag=none",
+      "name": "KONOSUBA -God's blessing on this wonderful world!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5370118.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "1989",
-      "imdbRating": "8.4",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
       "genres": [
-        "Action",
         "Adventure",
         "Comedy",
+        "Ecchi",
         "Fantasy",
-        "Supernatural",
-        "Space"
+        "Isekai",
+        "Action"
       ]
     },
     {
-      "id": "tt1118804",
+      "id": "tt6354518",
       "type": "series",
-      "name": "Clannad",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1118804.jpg?tag=none",
+      "name": "The Disastrous Life of Saiki K.",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6354518.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "8.5",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance",
-        "Slice of Life",
-        "Supernatural",
-        "School"
-      ]
-    },
-    {
-      "id": "tt8993398",
-      "type": "series",
-      "name": "Rascal Does Not Dream of Bunny Girl Senpai",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8993398.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "8.1",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Mystery",
-        "Psychological",
-        "Romance",
-        "Supernatural",
-        "School"
-      ]
-    },
-    {
-      "id": "tt21209804",
-      "type": "series",
-      "name": "MASHLE: MAGIC AND MUSCLES",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21209804.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "7.6",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Fantasy",
-        "School"
-      ]
-    },
-    {
-      "id": "tt37532971",
-      "type": "series",
-      "name": "I Made Friends with the Second Prettiest Girl in My Class",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37532971.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "School"
-      ]
-    },
-    {
-      "id": "tt30217403",
-      "type": "series",
-      "name": "DAN DA DAN",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt30217403.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
+      "releaseInfo": "2016",
       "imdbRating": "8.3",
       "genres": [
-        "Action",
         "Comedy",
-        "Drama",
-        "Romance",
-        "Sci-Fi",
-        "Supernatural",
-        "School"
-      ]
-    },
-    {
-      "id": "tt1214085",
-      "type": "series",
-      "name": "Soul Eater",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1214085.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2008",
-      "imdbRating": "7.7",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Fantasy",
+        "Slice of Life",
         "Supernatural",
         "School"
       ]

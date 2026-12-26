@@ -603,6 +603,21 @@
       ]
     },
     {
+      "id": "tt15219320",
+      "type": "series",
+      "name": "Uncle from Another World",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15219320.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Isekai"
+      ]
+    },
+    {
       "id": "tt6755926",
       "type": "series",
       "name": "Re:CREATORS",
@@ -616,21 +631,6 @@
         "Fantasy",
         "Mecha",
         "Thriller",
-        "Isekai"
-      ]
-    },
-    {
-      "id": "tt15219320",
-      "type": "series",
-      "name": "Uncle from Another World",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15219320.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.5",
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Fantasy",
         "Isekai"
       ]
     },
@@ -1125,7 +1125,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt22889156.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2023",
-      "imdbRating": "7.6",
+      "imdbRating": "7.5",
       "genres": [
         "Fantasy",
         "Romance",

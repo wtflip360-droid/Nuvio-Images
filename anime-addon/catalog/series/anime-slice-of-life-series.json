@@ -1049,6 +1049,21 @@
       ]
     },
     {
+      "id": "tt21423786",
+      "type": "series",
+      "name": "The Dangers in My Heart",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21423786.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.4",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "School"
+      ]
+    },
+    {
       "id": "tt2645500",
       "type": "series",
       "name": "Haganai",
@@ -1059,21 +1074,6 @@
       "genres": [
         "Comedy",
         "Ecchi",
-        "Romance",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
-      "id": "tt21423786",
-      "type": "series",
-      "name": "The Dangers in My Heart",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21423786.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "8.4",
-      "genres": [
-        "Comedy",
         "Romance",
         "Slice of Life",
         "School"

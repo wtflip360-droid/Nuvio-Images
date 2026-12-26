@@ -1321,21 +1321,6 @@
       ]
     },
     {
-      "id": "tt0325547",
-      "type": "series",
-      "name": "Hellsing",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0325547.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2001",
-      "imdbRating": "7.4",
-      "genres": [
-        "Action",
-        "Horror",
-        "Supernatural",
-        "Military"
-      ]
-    },
-    {
       "id": "tt37532356",
       "type": "series",
       "name": "Daemons of the Shadow Realm",
@@ -1349,6 +1334,21 @@
         "Comedy",
         "Fantasy",
         "Supernatural"
+      ]
+    },
+    {
+      "id": "tt0325547",
+      "type": "series",
+      "name": "Hellsing",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0325547.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Horror",
+        "Supernatural",
+        "Military"
       ]
     },
     {

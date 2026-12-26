@@ -1206,21 +1206,6 @@
       ]
     },
     {
-      "id": "tt5225712",
-      "type": "series",
-      "name": "Kiznaiver",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5225712.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "7.1",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Sci-Fi",
-        "School"
-      ]
-    },
-    {
       "id": "tt6845846",
       "type": "series",
       "name": "Akashic Records of Bastard Magic Instructor",
@@ -1232,6 +1217,21 @@
         "Action",
         "Comedy",
         "Fantasy",
+        "School"
+      ]
+    },
+    {
+      "id": "tt5225712",
+      "type": "series",
+      "name": "Kiznaiver",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5225712.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.1",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi",
         "School"
       ]
     },

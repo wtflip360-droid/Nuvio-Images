@@ -267,7 +267,7 @@
       "id": "anime-action-movies",
       "type": "movie",
       "name": "Action Movies",
-      "count": 62,
+      "count": 63,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Action.json"
     },
     {
@@ -309,7 +309,7 @@
       "id": "anime-drama-movies",
       "type": "movie",
       "name": "Drama Movies",
-      "count": 89,
+      "count": 88,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Drama.json"
     },
     {
@@ -323,7 +323,7 @@
       "id": "anime-fantasy-movies",
       "type": "movie",
       "name": "Fantasy Movies",
-      "count": 47,
+      "count": 48,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Fantasy.json"
     },
     {
@@ -365,7 +365,7 @@
       "id": "anime-isekai-movies",
       "type": "movie",
       "name": "Isekai Movies",
-      "count": 8,
+      "count": 9,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Isekai.json"
     },
     {
@@ -449,7 +449,7 @@
       "id": "anime-romance-movies",
       "type": "movie",
       "name": "Romance Movies",
-      "count": 44,
+      "count": 43,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Romance.json"
     },
     {
@@ -463,7 +463,7 @@
       "id": "anime-school-movies",
       "type": "movie",
       "name": "School Movies",
-      "count": 36,
+      "count": 35,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=School.json"
     },
     {
@@ -477,7 +477,7 @@
       "id": "anime-sci-fi-movies",
       "type": "movie",
       "name": "Sci-Fi Movies",
-      "count": 39,
+      "count": 38,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Sci-Fi.json"
     },
     {

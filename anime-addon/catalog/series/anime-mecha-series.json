@@ -1045,7 +1045,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0189318.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "1999",
-      "imdbRating": "7.9",
+      "imdbRating": "8.0",
       "genres": [
         "Action",
         "Adventure",
@@ -1186,21 +1186,6 @@
       ]
     },
     {
-      "id": "tt3509378",
-      "type": "series",
-      "name": "Broken Blade",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3509378.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "6.9",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Mecha",
-        "Military"
-      ]
-    },
-    {
       "id": "tt13963530",
       "type": "series",
       "name": "Mobile Suit Gundam Thunderbolt",
@@ -1214,6 +1199,21 @@
         "Sci-Fi",
         "Military",
         "Space"
+      ]
+    },
+    {
+      "id": "tt3509378",
+      "type": "series",
+      "name": "Broken Blade",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3509378.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Mecha",
+        "Military"
       ]
     },
     {

@@ -1003,20 +1003,6 @@
       ]
     },
     {
-      "id": "tt9522316",
-      "type": "series",
-      "name": "My Roommate is a Cat",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9522316.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "7.6",
-      "genres": [
-        "Comedy",
-        "Slice of Life",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt32639706",
       "type": "series",
       "name": "Blue Box",
@@ -1029,6 +1015,20 @@
         "Slice of Life",
         "Sports",
         "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt9522316",
+      "type": "series",
+      "name": "My Roommate is a Cat",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9522316.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.6",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
         "Iyashikei"
       ]
     },
