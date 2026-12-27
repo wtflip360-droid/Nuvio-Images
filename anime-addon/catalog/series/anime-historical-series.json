@@ -824,6 +824,20 @@
       ]
     },
     {
+      "id": "tt39394153",
+      "type": "series",
+      "name": "Firefly Wedding",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39394153.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Historical"
+      ]
+    },
+    {
       "id": "tt9054354",
       "type": "series",
       "name": "ZOMBIE LAND SAGA",
@@ -835,20 +849,6 @@
         "Comedy",
         "Music",
         "Supernatural",
-        "Historical"
-      ]
-    },
-    {
-      "id": "tt39394153",
-      "type": "series",
-      "name": "Firefly Wedding",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39394153.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7",
-      "genres": [
-        "Drama",
-        "Romance",
         "Historical"
       ]
     },
@@ -1048,6 +1048,20 @@
       ]
     },
     {
+      "id": "tt39281887",
+      "type": "series",
+      "name": "Jaadugar: A Witch in Mongolia",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39281887.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Historical"
+      ]
+    },
+    {
       "id": "tt1805647",
       "type": "series",
       "name": "Blue Literature Series",
@@ -1060,20 +1074,6 @@
         "Psychological",
         "Romance",
         "Thriller",
-        "Historical"
-      ]
-    },
-    {
-      "id": "tt39281887",
-      "type": "series",
-      "name": "Jaadugar: A Witch in Mongolia",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39281887.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "genres": [
-        "Adventure",
-        "Drama",
         "Historical"
       ]
     },

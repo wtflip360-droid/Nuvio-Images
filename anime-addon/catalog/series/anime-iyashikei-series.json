@@ -341,7 +341,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt24229160.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2023",
-      "imdbRating": "7.7",
+      "imdbRating": "7.6",
       "genres": [
         "Adventure",
         "Comedy",
@@ -539,22 +539,6 @@
       ]
     },
     {
-      "id": "tt11428586",
-      "type": "series",
-      "name": "Somali and the Forest Spirit",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11428586.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "7.6",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Fantasy",
-        "Slice of Life",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt21844614",
       "type": "series",
       "name": "Kubo Won't Let Me Be Invisible",
@@ -567,6 +551,22 @@
         "Romance",
         "Slice of Life",
         "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt11428586",
+      "type": "series",
+      "name": "Somali and the Forest Spirit",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11428586.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.6",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Slice of Life",
         "Iyashikei"
       ]
     },
@@ -1313,7 +1313,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650300.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.8",
+      "imdbRating": "7.9",
       "genres": [
         "Fantasy",
         "Romance",

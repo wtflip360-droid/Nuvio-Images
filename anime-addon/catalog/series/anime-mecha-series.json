@@ -853,20 +853,6 @@
       ]
     },
     {
-      "id": "tt1729627",
-      "type": "series",
-      "name": "Star Driver",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1729627.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2010",
-      "imdbRating": "6.9",
-      "genres": [
-        "Action",
-        "Mecha",
-        "School"
-      ]
-    },
-    {
       "id": "tt36270030",
       "type": "series",
       "name": "Kakushite! Makina-san!",
@@ -880,6 +866,20 @@
         "Mecha",
         "Romance",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt1729627",
+      "type": "series",
+      "name": "Star Driver",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1729627.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Mecha",
+        "School"
       ]
     },
     {

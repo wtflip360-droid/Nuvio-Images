@@ -863,22 +863,6 @@
       ]
     },
     {
-      "id": "tt40548519",
-      "type": "series",
-      "name": "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt40548519.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4",
-      "genres": [
-        "Action",
-        "Drama",
-        "Sci-Fi",
-        "Military",
-        "Post-Apocalyptic"
-      ]
-    },
-    {
       "id": "tt43613803",
       "type": "series",
       "name": "Fool Night",
@@ -893,6 +877,22 @@
         "Thriller",
         "Post-Apocalyptic",
         "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt40548519",
+      "type": "series",
+      "name": "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt40548519.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.4",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi",
+        "Military",
+        "Post-Apocalyptic"
       ]
     },
     {

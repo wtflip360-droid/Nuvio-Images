@@ -1630,22 +1630,6 @@
       ]
     },
     {
-      "id": "tt3563898",
-      "type": "series",
-      "name": "Brynhildr in the Darkness",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3563898.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "6.4",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Mystery",
-        "Sci-Fi",
-        "School"
-      ]
-    },
-    {
       "id": "tt16764368",
       "type": "series",
       "name": "Urusei Yatsura (2022) Seasons 1 & 2",
@@ -1658,6 +1642,22 @@
         "Romance",
         "Sci-Fi",
         "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt3563898",
+      "type": "series",
+      "name": "Brynhildr in the Darkness",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3563898.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "6.4",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Sci-Fi",
         "School"
       ]
     },

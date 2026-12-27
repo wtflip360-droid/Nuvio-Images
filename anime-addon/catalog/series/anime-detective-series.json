@@ -1396,6 +1396,20 @@
       ]
     },
     {
+      "id": "tt36988220",
+      "type": "series",
+      "name": "Detectives These Days Are Crazy!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt36988220.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Detective"
+      ]
+    },
+    {
       "id": "tt2298919",
       "type": "series",
       "name": "Lupin the Third: The Woman Called Fujiko Mine",
@@ -1411,20 +1425,6 @@
         "Ecchi",
         "Psychological",
         "Thriller",
-        "Detective"
-      ]
-    },
-    {
-      "id": "tt36988220",
-      "type": "series",
-      "name": "Detectives These Days Are Crazy!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt36988220.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.1",
-      "genres": [
-        "Comedy",
-        "Mystery",
         "Detective"
       ]
     },

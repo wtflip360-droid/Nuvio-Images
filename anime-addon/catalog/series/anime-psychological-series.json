@@ -1624,6 +1624,23 @@
       ]
     },
     {
+      "id": "tt43613803",
+      "type": "series",
+      "name": "Fool Night",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43613803.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller",
+        "Post-Apocalyptic",
+        "Cyberpunk"
+      ]
+    },
+    {
       "id": "tt0995941",
       "type": "series",
       "name": "Darker than Black",
@@ -1658,23 +1675,6 @@
       ]
     },
     {
-      "id": "tt43613803",
-      "type": "series",
-      "name": "Fool Night",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43613803.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "genres": [
-        "Drama",
-        "Psychological",
-        "Sci-Fi",
-        "Thriller",
-        "Post-Apocalyptic",
-        "Cyberpunk"
-      ]
-    },
-    {
       "id": "tt7940468",
       "type": "series",
       "name": "Fate/EXTRA Last Encore",
@@ -1690,18 +1690,19 @@
       ]
     },
     {
-      "id": "tt2636546",
+      "id": "tt32501772",
       "type": "series",
-      "name": "Flowers of Evil",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2636546.jpg?tag=none",
+      "name": "The Most Notorious \"Talker\" Runs the World's Greatest Clan",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32501772.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "7.0",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
       "genres": [
-        "Drama",
-        "Psychological",
-        "Romance",
-        "School"
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Psychological"
       ]
     }
   ]

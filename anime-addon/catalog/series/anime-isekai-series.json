@@ -56,22 +56,6 @@
       ]
     },
     {
-      "id": "tt0434665",
-      "type": "series",
-      "name": "Bleach",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0434665.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "8.1",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Supernatural",
-        "School",
-        "Isekai"
-      ]
-    },
-    {
       "id": "tt5370118",
       "type": "series",
       "name": "KONOSUBA -God's blessing on this wonderful world!",
@@ -755,7 +739,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt24229160.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2023",
-      "imdbRating": "7.7",
+      "imdbRating": "7.6",
       "genres": [
         "Adventure",
         "Comedy",
@@ -1310,6 +1294,21 @@
       ]
     },
     {
+      "id": "tt31975847",
+      "type": "series",
+      "name": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31975847.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Military"
+      ]
+    },
+    {
       "id": "tt9525238",
       "type": "series",
       "name": "Fate/Grand Order Absolute Demonic Front: Babylonia",
@@ -1327,28 +1326,13 @@
       ]
     },
     {
-      "id": "tt31975847",
-      "type": "series",
-      "name": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31975847.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.3",
-      "genres": [
-        "Adventure",
-        "Fantasy",
-        "Isekai",
-        "Military"
-      ]
-    },
-    {
       "id": "tt33334216",
       "type": "series",
       "name": "The Exiled Heavy Knight Knows How to Game the System",
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt33334216.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.8",
+      "imdbRating": "6.9",
       "genres": [
         "Action",
         "Fantasy",
@@ -1440,7 +1424,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10443362.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2019",
-      "imdbRating": "6.4",
+      "imdbRating": "6.3",
       "genres": [
         "Action",
         "Adventure",
@@ -1625,6 +1609,21 @@
       "genres": [
         "Action",
         "Adventure",
+        "Fantasy",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "tt28100731",
+      "type": "series",
+      "name": "Reborn as a Vending Machine, I Now Wander the Dungeon",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt28100731.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.2",
+      "genres": [
+        "Adventure",
+        "Comedy",
         "Fantasy",
         "Isekai"
       ]
