@@ -38,11 +38,9 @@
       "id": "dc-live-series",
       "name": "DC Live Action Series",
       "type": "series",
-      "count": 39,
+      "count": 40,
       "state": "published",
-      "unresolved_seeds": [
-        "Titans|2018"
-      ],
+      "unresolved_seeds": [],
       "sources": [
         "https://mdblist.com/lists/vcalsado/dc-universe-series"
       ]
