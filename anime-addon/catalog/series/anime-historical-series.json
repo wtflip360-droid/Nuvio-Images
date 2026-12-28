@@ -342,7 +342,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0845738.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2006",
-      "imdbRating": "7.7",
+      "imdbRating": "7.6",
       "genres": [
         "Horror",
         "Mystery",
@@ -1366,7 +1366,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4219154.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2015",
-      "imdbRating": "6.8",
+      "imdbRating": "6.9",
       "genres": [
         "Comedy",
         "Fantasy",
@@ -1419,6 +1419,20 @@
       ]
     },
     {
+      "id": "tt38363695",
+      "type": "series",
+      "name": "Petals of Reincarnation",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38363695.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Action",
+        "Supernatural",
+        "Historical"
+      ]
+    },
+    {
       "id": "tt0856348",
       "type": "series",
       "name": "Basilisk",
@@ -1431,20 +1445,6 @@
         "Adventure",
         "Drama",
         "Romance",
-        "Historical"
-      ]
-    },
-    {
-      "id": "tt38363695",
-      "type": "series",
-      "name": "Petals of Reincarnation",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38363695.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.0",
-      "genres": [
-        "Action",
-        "Supernatural",
         "Historical"
       ]
     },

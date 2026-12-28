@@ -901,6 +901,23 @@
       ]
     },
     {
+      "id": "tt5914996",
+      "type": "movie",
+      "name": "No Game, No Life Zero",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5914996.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Post-Apocalyptic"
+      ]
+    },
+    {
       "id": "tt19770970",
       "type": "movie",
       "name": "Detective Conan: The Bride of Halloween",
@@ -942,23 +959,6 @@
         "Action",
         "Mystery",
         "Detective"
-      ]
-    },
-    {
-      "id": "tt5914996",
-      "type": "movie",
-      "name": "No Game, No Life Zero",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5914996.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "7.6",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Fantasy",
-        "Romance",
-        "Post-Apocalyptic"
       ]
     },
     {

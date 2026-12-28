@@ -930,6 +930,21 @@
       ]
     },
     {
+      "id": "tt0810705",
+      "type": "series",
+      "name": "NANA",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0810705.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.5",
+      "genres": [
+        "Drama",
+        "Music",
+        "Romance",
+        "Slice of Life"
+      ]
+    },
+    {
       "id": "tt10479420",
       "type": "series",
       "name": "given",
@@ -943,21 +958,6 @@
         "Romance",
         "Slice of Life",
         "School"
-      ]
-    },
-    {
-      "id": "tt0810705",
-      "type": "series",
-      "name": "NANA",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0810705.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "8.5",
-      "genres": [
-        "Drama",
-        "Music",
-        "Romance",
-        "Slice of Life"
       ]
     },
     {

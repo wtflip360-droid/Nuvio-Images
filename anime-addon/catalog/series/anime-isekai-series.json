@@ -636,6 +636,21 @@
       ]
     },
     {
+      "id": "tt15237152",
+      "type": "series",
+      "name": "The Wrong Way to Use Healing Magic",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15237152.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Isekai",
+        "Military"
+      ]
+    },
+    {
       "id": "tt5225764",
       "type": "series",
       "name": "DRIFTERS",
@@ -650,21 +665,6 @@
         "Fantasy",
         "Isekai",
         "Historical"
-      ]
-    },
-    {
-      "id": "tt15237152",
-      "type": "series",
-      "name": "The Wrong Way to Use Healing Magic",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15237152.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.4",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Isekai",
-        "Military"
       ]
     },
     {
@@ -724,7 +724,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15483602.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2022",
-      "imdbRating": "7.4",
+      "imdbRating": "7.5",
       "genres": [
         "Action",
         "Adventure",

@@ -471,7 +471,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1316554.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2008",
-      "imdbRating": "7.8",
+      "imdbRating": "7.7",
       "genres": [
         "Action",
         "Comedy",
@@ -1398,22 +1398,6 @@
       ]
     },
     {
-      "id": "tt13362302",
-      "type": "series",
-      "name": "SHADOWS HOUSE",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13362302.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "7.8",
-      "genres": [
-        "Fantasy",
-        "Horror",
-        "Mystery",
-        "Slice of Life",
-        "Supernatural"
-      ]
-    },
-    {
       "id": "tt7944664",
       "type": "series",
       "name": "B: The Beginning",
@@ -1428,6 +1412,22 @@
         "Supernatural",
         "Thriller",
         "Detective"
+      ]
+    },
+    {
+      "id": "tt13362302",
+      "type": "series",
+      "name": "SHADOWS HOUSE",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13362302.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Slice of Life",
+        "Supernatural"
       ]
     },
     {
@@ -1685,7 +1685,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0131179.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "1996",
-      "imdbRating": "8.4",
+      "imdbRating": "8.3",
       "genres": [
         "Adventure",
         "Comedy",

@@ -1019,20 +1019,6 @@
       ]
     },
     {
-      "id": "tt2098308",
-      "type": "series",
-      "name": "Nichijou - My Ordinary Life",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2098308.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2011",
-      "imdbRating": "8.3",
-      "genres": [
-        "Comedy",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
       "id": "tt32550889",
       "type": "series",
       "name": "Witch Hat Atelier",
@@ -1044,6 +1030,20 @@
         "Adventure",
         "Drama",
         "Fantasy",
+        "School"
+      ]
+    },
+    {
+      "id": "tt2098308",
+      "type": "series",
+      "name": "Nichijou - My Ordinary Life",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2098308.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.3",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
         "School"
       ]
     },
@@ -1331,20 +1331,6 @@
       ]
     },
     {
-      "id": "tt5701624",
-      "type": "series",
-      "name": "Haven't You Heard? I'm Sakamoto",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5701624.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "7.2",
-      "genres": [
-        "Comedy",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
       "id": "tt4623042",
       "type": "series",
       "name": "Yamada and the Seven Witches",
@@ -1357,6 +1343,20 @@
         "Mystery",
         "Romance",
         "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt5701624",
+      "type": "series",
+      "name": "Haven't You Heard? I'm Sakamoto",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5701624.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.2",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
         "School"
       ]
     },

@@ -253,19 +253,6 @@
       ]
     },
     {
-      "id": "tt1073223",
-      "type": "movie",
-      "name": "Detective Conan: Countdown to Heaven",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1073223.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2001",
-      "imdbRating": "7.8",
-      "genres": [
-        "Mystery",
-        "Detective"
-      ]
-    },
-    {
       "id": "tt0851578",
       "type": "movie",
       "name": "Paprika",
@@ -284,15 +271,14 @@
       ]
     },
     {
-      "id": "tt1067920",
+      "id": "tt1073223",
       "type": "movie",
-      "name": "Detective Conan: The Last Wizard of the Century",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1067920.jpg?tag=none",
+      "name": "Detective Conan: Countdown to Heaven",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1073223.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "1999",
+      "releaseInfo": "2001",
       "imdbRating": "7.8",
       "genres": [
-        "Adventure",
         "Mystery",
         "Detective"
       ]
@@ -312,6 +298,20 @@
         "Psychological",
         "Romance",
         "School"
+      ]
+    },
+    {
+      "id": "tt1067920",
+      "type": "movie",
+      "name": "Detective Conan: The Last Wizard of the Century",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1067920.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "7.7",
+      "genres": [
+        "Adventure",
+        "Mystery",
+        "Detective"
       ]
     },
     {
@@ -417,19 +417,6 @@
         "Comedy",
         "Mystery",
         "Supernatural",
-        "Detective"
-      ]
-    },
-    {
-      "id": "tt0498536",
-      "type": "movie",
-      "name": "Detective Conan: The Private Eyes' Requiem",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0498536.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "7.6",
-      "genres": [
-        "Mystery",
         "Detective"
       ]
     },

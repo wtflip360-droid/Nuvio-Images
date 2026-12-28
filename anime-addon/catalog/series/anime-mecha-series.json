@@ -1237,7 +1237,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0872309.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2005",
-      "imdbRating": "6.7",
+      "imdbRating": "6.8",
       "genres": [
         "Action",
         "Mecha",
@@ -1486,21 +1486,6 @@
       ]
     },
     {
-      "id": "tt1409053",
-      "type": "series",
-      "name": "Asura Cryin'",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1409053.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "6.8",
-      "genres": [
-        "Action",
-        "Mecha",
-        "Supernatural",
-        "School"
-      ]
-    },
-    {
       "id": "tt39229727",
       "type": "series",
       "name": "SNOWBALL EARTH",
@@ -1514,6 +1499,21 @@
         "Sci-Fi",
         "Post-Apocalyptic",
         "Space"
+      ]
+    },
+    {
+      "id": "tt1409053",
+      "type": "series",
+      "name": "Asura Cryin'",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1409053.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Mecha",
+        "Supernatural",
+        "School"
       ]
     },
     {
@@ -1657,6 +1657,22 @@
       ]
     },
     {
+      "id": "tt32813343",
+      "type": "series",
+      "name": "Magic Knight Rayearth (2026)",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32813343.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Mecha",
+        "Isekai"
+      ]
+    },
+    {
       "id": "tt1132202",
       "type": "series",
       "name": "Dragonaut -THE RESONANCE-",
@@ -1671,23 +1687,6 @@
         "Mecha",
         "Romance",
         "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0272402",
-      "type": "series",
-      "name": "Infinite Ryvius",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0272402.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "1999",
-      "imdbRating": "7.2",
-      "genres": [
-        "Drama",
-        "Mecha",
-        "Psychological",
-        "Sci-Fi",
-        "Space",
-        "Military"
       ]
     }
   ]
