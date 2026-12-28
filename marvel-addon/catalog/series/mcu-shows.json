@@ -148,17 +148,17 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt13966962",
-      "type": "series",
-      "name": "Echo",
-      "poster": "https://image.tmdb.org/t/p/w500/vFyJH630cF68LohVYjQW49074Sy.jpg",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt23112594",
       "type": "series",
       "name": "VisionQuest",
       "poster": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13966962",
+      "type": "series",
+      "name": "Echo",
+      "poster": "https://image.tmdb.org/t/p/w500/vFyJH630cF68LohVYjQW49074Sy.jpg",
       "posterShape": "poster"
     },
     {
