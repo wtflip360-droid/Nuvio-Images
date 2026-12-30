@@ -25,7 +25,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9335498.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2019",
-      "imdbRating": "8.6",
+      "imdbRating": "8.5",
       "genres": [
         "Action",
         "Adventure",
@@ -165,7 +165,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0988824.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2007",
-      "imdbRating": "8.5",
+      "imdbRating": "8.4",
       "genres": [
         "Action",
         "Adventure",
@@ -456,7 +456,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1528406.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2009",
-      "imdbRating": "7.7",
+      "imdbRating": "7.6",
       "genres": [
         "Action",
         "Adventure",
@@ -646,7 +646,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13248076.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2021",
-      "imdbRating": "7.3",
+      "imdbRating": "7.2",
       "genres": [
         "Action",
         "Drama",
@@ -910,7 +910,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2425098.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2012",
-      "imdbRating": "8.0",
+      "imdbRating": "7.9",
       "genres": [
         "Action",
         "Adventure",
@@ -954,7 +954,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6342474.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2017",
-      "imdbRating": "5.9",
+      "imdbRating": "5.8",
       "genres": [
         "Action",
         "Adventure",
@@ -1039,7 +1039,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8438524.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2018",
-      "imdbRating": "6.8",
+      "imdbRating": "6.7",
       "genres": [
         "Comedy",
         "Ecchi",
@@ -1079,22 +1079,6 @@
       ]
     },
     {
-      "id": "tt4958580",
-      "type": "series",
-      "name": "Gate",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4958580.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "7.5",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Military",
-        "Isekai"
-      ]
-    },
-    {
       "id": "tt28776190",
       "type": "series",
       "name": "Shangri-La Frontier",
@@ -1109,6 +1093,22 @@
         "Fantasy",
         "Sci-Fi",
         "Superhero"
+      ]
+    },
+    {
+      "id": "tt4958580",
+      "type": "series",
+      "name": "Gate",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4958580.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.5",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Military",
+        "Isekai"
       ]
     },
     {
@@ -1135,7 +1135,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5556656.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2016",
-      "imdbRating": "7.2",
+      "imdbRating": "7.1",
       "genres": [
         "Action",
         "Drama",
@@ -1252,22 +1252,6 @@
       ]
     },
     {
-      "id": "tt5341430",
-      "type": "series",
-      "name": "Grimgar of Fantasy and Ash",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5341430.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "7.4",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Fantasy",
-        "Isekai"
-      ]
-    },
-    {
       "id": "tt31889371",
       "type": "series",
       "name": "Wistoria: Wand and Sword",
@@ -1282,6 +1266,22 @@
         "Fantasy",
         "School",
         "Adventure"
+      ]
+    },
+    {
+      "id": "tt5341430",
+      "type": "series",
+      "name": "Grimgar of Fantasy and Ash",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5341430.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Isekai"
       ]
     },
     {
@@ -1460,7 +1460,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4219258.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2015",
-      "imdbRating": "6.4",
+      "imdbRating": "6.3",
       "genres": [
         "Action",
         "Ecchi",
@@ -1581,7 +1581,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1515996.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2009",
-      "imdbRating": "7.5",
+      "imdbRating": "7.4",
       "genres": [
         "Action",
         "Fantasy",

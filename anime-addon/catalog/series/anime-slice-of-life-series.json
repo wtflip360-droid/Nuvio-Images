@@ -798,7 +798,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2180883.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2012",
-      "imdbRating": "7.9",
+      "imdbRating": "7.8",
       "genres": [
         "Comedy",
         "Slice of Life",
@@ -1010,7 +1010,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5059866.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2015",
-      "imdbRating": "6.9",
+      "imdbRating": "6.8",
       "genres": [
         "Comedy",
         "Slice of Life",
@@ -1110,19 +1110,6 @@
       ]
     },
     {
-      "id": "tt13357124",
-      "type": "series",
-      "name": "The Way of the Househusband",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13357124.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "7.2",
-      "genres": [
-        "Comedy",
-        "Slice of Life"
-      ]
-    },
-    {
       "id": "tt32639706",
       "type": "series",
       "name": "Blue Box",
@@ -1135,6 +1122,19 @@
         "Slice of Life",
         "Sports",
         "School"
+      ]
+    },
+    {
+      "id": "tt13357124",
+      "type": "series",
+      "name": "The Way of the Househusband",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13357124.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.2",
+      "genres": [
+        "Comedy",
+        "Slice of Life"
       ]
     },
     {
@@ -1520,21 +1520,6 @@
       ]
     },
     {
-      "id": "tt7662364",
-      "type": "series",
-      "name": "Recovery of an MMO Junkie",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7662364.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "7.3",
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Romance",
-        "Slice of Life"
-      ]
-    },
-    {
       "id": "tt32332831",
       "type": "series",
       "name": "Makeine: Too Many Losing Heroines!",
@@ -1547,6 +1532,21 @@
         "Romance",
         "Slice of Life",
         "School"
+      ]
+    },
+    {
+      "id": "tt7662364",
+      "type": "series",
+      "name": "Recovery of an MMO Junkie",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7662364.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.3",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "Slice of Life"
       ]
     }
   ]

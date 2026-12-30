@@ -49,20 +49,6 @@
       ]
     },
     {
-      "id": "tt5311514",
-      "type": "movie",
-      "name": "Your Name.",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5311514.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "8.5",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Supernatural"
-      ]
-    },
-    {
       "id": "tt32820897",
       "type": "movie",
       "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
@@ -79,19 +65,17 @@
       ]
     },
     {
-      "id": "tt10472884",
+      "id": "tt5311514",
       "type": "movie",
-      "name": "Rascal Does Not Dream of a Dreaming Girl",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10472884.jpg?tag=none",
+      "name": "Your Name.",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5311514.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2019",
+      "releaseInfo": "2016",
       "imdbRating": "8.4",
       "genres": [
         "Drama",
-        "Psychological",
         "Romance",
-        "Supernatural",
-        "School"
+        "Supernatural"
       ]
     },
     {
@@ -113,6 +97,22 @@
       ]
     },
     {
+      "id": "tt10472884",
+      "type": "movie",
+      "name": "Rascal Does Not Dream of a Dreaming Girl",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10472884.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Romance",
+        "Supernatural",
+        "School"
+      ]
+    },
+    {
       "id": "tt1572781",
       "type": "movie",
       "name": "The Disappearance of Haruhi Suzumiya",
@@ -129,23 +129,6 @@
       ]
     },
     {
-      "id": "tt11032374",
-      "type": "movie",
-      "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11032374.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "8.3",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Fantasy",
-        "Mystery",
-        "Supernatural"
-      ]
-    },
-    {
       "id": "tt36956670",
       "type": "movie",
       "name": "JUJUTSU KAISEN: Hidden Inventory / Premature Death – The Movie",
@@ -156,6 +139,23 @@
       "genres": [
         "Action",
         "Drama",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tt11032374",
+      "type": "movie",
+      "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11032374.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mystery",
         "Supernatural"
       ]
     },
@@ -207,22 +207,6 @@
       ]
     },
     {
-      "id": "tt0096283",
-      "type": "movie",
-      "name": "My Neighbor Totoro",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0096283.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "1988",
-      "imdbRating": "8.1",
-      "genres": [
-        "Adventure",
-        "Fantasy",
-        "Slice of Life",
-        "Supernatural",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt27187061",
       "type": "movie",
       "name": "Precure All Stars F",
@@ -241,6 +225,22 @@
         "Isekai",
         "Post-Apocalyptic",
         "Superhero"
+      ]
+    },
+    {
+      "id": "tt0096283",
+      "type": "movie",
+      "name": "My Neighbor Totoro",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0096283.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "8.1",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei"
       ]
     },
     {

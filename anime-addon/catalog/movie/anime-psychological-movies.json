@@ -65,22 +65,6 @@
       ]
     },
     {
-      "id": "tt10472884",
-      "type": "movie",
-      "name": "Rascal Does Not Dream of a Dreaming Girl",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10472884.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.4",
-      "genres": [
-        "Drama",
-        "Psychological",
-        "Romance",
-        "Supernatural",
-        "School"
-      ]
-    },
-    {
       "id": "tt5575408",
       "type": "movie",
       "name": "MUSHI-SHI Special: Bell Droplets",
@@ -96,6 +80,22 @@
         "Slice of Life",
         "Supernatural",
         "Historical"
+      ]
+    },
+    {
+      "id": "tt10472884",
+      "type": "movie",
+      "name": "Rascal Does Not Dream of a Dreaming Girl",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt10472884.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Romance",
+        "Supernatural",
+        "School"
       ]
     },
     {

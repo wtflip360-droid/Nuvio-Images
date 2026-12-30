@@ -247,6 +247,21 @@
       ]
     },
     {
+      "id": "tt5284414",
+      "type": "movie",
+      "name": "Girls und Panzer der Film",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5284414.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Sports",
+        "Military",
+        "School"
+      ]
+    },
+    {
       "id": "tt0113824",
       "type": "movie",
       "name": "Whisper of the Heart",
@@ -259,21 +274,6 @@
         "Drama",
         "Romance",
         "Slice of Life",
-        "School"
-      ]
-    },
-    {
-      "id": "tt5284414",
-      "type": "movie",
-      "name": "Girls und Panzer der Film",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5284414.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "8.0",
-      "genres": [
-        "Action",
-        "Sports",
-        "Military",
         "School"
       ]
     },
@@ -308,6 +308,25 @@
         "Sci-Fi",
         "School",
         "Space"
+      ]
+    },
+    {
+      "id": "tt13620226",
+      "type": "movie",
+      "name": "Star☆Twinkle Precure",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13620226.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Sci-Fi",
+        "Space",
+        "School",
+        "Superhero"
       ]
     },
     {
@@ -354,22 +373,18 @@
       ]
     },
     {
-      "id": "tt13620226",
+      "id": "tt38650422",
       "type": "movie",
-      "name": "Star☆Twinkle Precure",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13620226.jpg?tag=none",
+      "name": "The Dangers in My Heart: The Movie",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38650422.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2019",
+      "releaseInfo": "2026",
       "imdbRating": "7.9",
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Mahou Shoujo",
-        "Sci-Fi",
-        "Space",
-        "School",
-        "Superhero"
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "School"
       ]
     },
     {
@@ -388,21 +403,6 @@
         "Sci-Fi",
         "Slice of Life",
         "Supernatural",
-        "School"
-      ]
-    },
-    {
-      "id": "tt38650422",
-      "type": "movie",
-      "name": "The Dangers in My Heart: The Movie",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38650422.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life",
         "School"
       ]
     },
@@ -465,6 +465,21 @@
       ]
     },
     {
+      "id": "tt6973828",
+      "type": "movie",
+      "name": "Sound! Euphonium The Movie — May the melody reach you! —",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6973828.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama",
+        "Music",
+        "Slice of Life",
+        "School"
+      ]
+    },
+    {
       "id": "tt0243558",
       "type": "movie",
       "name": "Revolutionary Girl Utena: The Adolescence of Utena",
@@ -509,21 +524,6 @@
         "Drama",
         "Romance",
         "Slice of Life",
-        "School"
-      ]
-    },
-    {
-      "id": "tt0808506",
-      "type": "movie",
-      "name": "The Girl Who Leapt Through Time",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0808506.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "7.7",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Sci-Fi",
         "School"
       ]
     },

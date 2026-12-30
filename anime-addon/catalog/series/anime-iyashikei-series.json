@@ -412,24 +412,6 @@
       ]
     },
     {
-      "id": "tt0221735",
-      "type": "series",
-      "name": "Cardcaptor Sakura",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0221735.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "1998",
-      "imdbRating": "8.0",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Fantasy",
-        "Mahou Shoujo",
-        "Romance",
-        "School",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt33165027",
       "type": "series",
       "name": "WITCH WATCH",
@@ -444,6 +426,24 @@
         "Romance",
         "Slice of Life",
         "Supernatural",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt0221735",
+      "type": "series",
+      "name": "Cardcaptor Sakura",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0221735.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1998",
+      "imdbRating": "8.0",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Romance",
+        "School",
         "Iyashikei"
       ]
     },
@@ -610,7 +610,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt18574004.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2022",
-      "imdbRating": "7.2",
+      "imdbRating": "7.1",
       "genres": [
         "Fantasy",
         "Isekai",
@@ -683,7 +683,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14980764.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2022",
-      "imdbRating": "8.0",
+      "imdbRating": "7.9",
       "genres": [
         "Comedy",
         "Romance",
@@ -825,7 +825,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5621006.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2016",
-      "imdbRating": "7.3",
+      "imdbRating": "7.4",
       "genres": [
         "Slice of Life",
         "Supernatural",
@@ -1025,7 +1025,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9522316.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2019",
-      "imdbRating": "7.6",
+      "imdbRating": "7.5",
       "genres": [
         "Comedy",
         "Slice of Life",
@@ -1201,6 +1201,20 @@
       ]
     },
     {
+      "id": "tt37421046",
+      "type": "series",
+      "name": "The Guy She Was Interested In Wasn't a Guy At All",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2027",
+      "genres": [
+        "Music",
+        "Romance",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt1568632",
       "type": "series",
       "name": "Sound of the Sky",
@@ -1214,20 +1228,6 @@
         "Slice of Life",
         "Post-Apocalyptic",
         "Military",
-        "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt37421046",
-      "type": "series",
-      "name": "The Guy She Was Interested In Wasn't a Guy At All",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2027",
-      "genres": [
-        "Music",
-        "Romance",
-        "School",
         "Iyashikei"
       ]
     },
@@ -1261,6 +1261,20 @@
       ]
     },
     {
+      "id": "tt37113118",
+      "type": "series",
+      "name": "Ruri Rocks",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37113118.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9",
+      "genres": [
+        "Adventure",
+        "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt30689448",
       "type": "series",
       "name": "Welcome to Japan, Ms. Elf!",
@@ -1278,16 +1292,16 @@
       ]
     },
     {
-      "id": "tt37113118",
+      "id": "tt43650300",
       "type": "series",
-      "name": "Ruri Rocks",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37113118.jpg?tag=none",
+      "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650300.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2025",
+      "releaseInfo": "2026",
       "imdbRating": "7.9",
       "genres": [
-        "Adventure",
-        "Slice of Life",
+        "Fantasy",
+        "Romance",
         "Iyashikei"
       ]
     },
@@ -1303,20 +1317,6 @@
         "Romance",
         "Slice of Life",
         "School",
-        "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt43650300",
-      "type": "series",
-      "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650300.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "genres": [
-        "Fantasy",
-        "Romance",
         "Iyashikei"
       ]
     },
@@ -1420,7 +1420,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt21345982.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2022",
-      "imdbRating": "7.8",
+      "imdbRating": "7.7",
       "genres": [
         "Comedy",
         "Slice of Life",
@@ -1448,7 +1448,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8693220.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2018",
-      "imdbRating": "7.3",
+      "imdbRating": "7.2",
       "genres": [
         "Comedy",
         "Slice of Life",

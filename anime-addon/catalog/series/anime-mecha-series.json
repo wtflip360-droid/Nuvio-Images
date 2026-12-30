@@ -280,7 +280,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0765491.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2005",
-      "imdbRating": "7.8",
+      "imdbRating": "7.7",
       "genres": [
         "Action",
         "Adventure",
@@ -367,7 +367,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5344382.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2015",
-      "imdbRating": "8.0",
+      "imdbRating": "7.9",
       "genres": [
         "Action",
         "Drama",
@@ -384,7 +384,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3957232.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2014",
-      "imdbRating": "7.0",
+      "imdbRating": "6.9",
       "genres": [
         "Action",
         "Ecchi",
@@ -568,7 +568,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2632048.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2013",
-      "imdbRating": "6.8",
+      "imdbRating": "6.7",
       "genres": [
         "Action",
         "Mecha",
@@ -583,7 +583,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41298100.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.8",
+      "imdbRating": "6.9",
       "genres": [
         "Action",
         "Comedy",
@@ -635,7 +635,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13580730.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2021",
-      "imdbRating": "6.3",
+      "imdbRating": "6.2",
       "genres": [
         "Adventure",
         "Mecha",
@@ -704,7 +704,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0374407.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2002",
-      "imdbRating": "7.5",
+      "imdbRating": "7.4",
       "genres": [
         "Action",
         "Drama",
@@ -722,7 +722,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0159193.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "1995",
-      "imdbRating": "7.6",
+      "imdbRating": "7.5",
       "genres": [
         "Action",
         "Adventure",
@@ -795,7 +795,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0280240.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "1999",
-      "imdbRating": "7.4",
+      "imdbRating": "7.5",
       "genres": [
         "Action",
         "Mecha",
@@ -889,7 +889,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5827092.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2016",
-      "imdbRating": "6.9",
+      "imdbRating": "7.0",
       "genres": [
         "Action",
         "Mecha",
@@ -974,7 +974,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5238484.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2015",
-      "imdbRating": "5.4",
+      "imdbRating": "5.3",
       "genres": [
         "Action",
         "Adventure",
@@ -1026,7 +1026,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0112057.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "1994",
-      "imdbRating": "7.2",
+      "imdbRating": "7.3",
       "genres": [
         "Action",
         "Adventure",
@@ -1045,7 +1045,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0189318.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "1999",
-      "imdbRating": "7.9",
+      "imdbRating": "8.0",
       "genres": [
         "Action",
         "Adventure",
@@ -1053,6 +1053,22 @@
         "Mecha",
         "Sci-Fi",
         "Post-Apocalyptic",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt1433670",
+      "type": "series",
+      "name": "Heroic Age",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1433670.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "7.1",
+      "genres": [
+        "Action",
+        "Mecha",
+        "Sci-Fi",
+        "Military",
         "Space"
       ]
     },
@@ -1073,22 +1089,6 @@
         "Mecha",
         "Romance",
         "School"
-      ]
-    },
-    {
-      "id": "tt1433670",
-      "type": "series",
-      "name": "Heroic Age",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1433670.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "7.1",
-      "genres": [
-        "Action",
-        "Mecha",
-        "Sci-Fi",
-        "Military",
-        "Space"
       ]
     },
     {
@@ -1177,11 +1177,26 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2293824.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2012",
-      "imdbRating": "6.7",
+      "imdbRating": "6.6",
       "genres": [
         "Action",
         "Mecha",
         "Sci-Fi",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt3509378",
+      "type": "series",
+      "name": "Broken Blade",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3509378.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Mecha",
         "Military"
       ]
     },
@@ -1199,21 +1214,6 @@
         "Sci-Fi",
         "Military",
         "Space"
-      ]
-    },
-    {
-      "id": "tt3509378",
-      "type": "series",
-      "name": "Broken Blade",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3509378.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "6.9",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Mecha",
-        "Military"
       ]
     },
     {
@@ -1237,7 +1237,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0872309.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2005",
-      "imdbRating": "6.8",
+      "imdbRating": "6.7",
       "genres": [
         "Action",
         "Mecha",
@@ -1457,6 +1457,36 @@
       ]
     },
     {
+      "id": "tt39229727",
+      "type": "series",
+      "name": "SNOWBALL EARTH",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39229727.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Mecha",
+        "Sci-Fi",
+        "Post-Apocalyptic",
+        "Space"
+      ]
+    },
+    {
+      "id": "tt3451870",
+      "type": "series",
+      "name": "Captain Earth",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3451870.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "5.9",
+      "genres": [
+        "Mecha",
+        "Sci-Fi",
+        "Space"
+      ]
+    },
+    {
       "id": "tt3451740",
       "type": "series",
       "name": "Daimidaler: Prince vs. Penguin Empire",
@@ -1469,36 +1499,6 @@
         "Ecchi",
         "Mecha",
         "Isekai"
-      ]
-    },
-    {
-      "id": "tt3451870",
-      "type": "series",
-      "name": "Captain Earth",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3451870.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "6.0",
-      "genres": [
-        "Mecha",
-        "Sci-Fi",
-        "Space"
-      ]
-    },
-    {
-      "id": "tt39229727",
-      "type": "series",
-      "name": "SNOWBALL EARTH",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39229727.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Action",
-        "Mecha",
-        "Sci-Fi",
-        "Post-Apocalyptic",
-        "Space"
       ]
     },
     {
@@ -1543,7 +1543,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5335782.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2016",
-      "imdbRating": "6.4",
+      "imdbRating": "6.3",
       "genres": [
         "Action",
         "Drama",
@@ -1575,7 +1575,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3417880.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2014",
-      "imdbRating": "5.7",
+      "imdbRating": "5.6",
       "genres": [
         "Action",
         "Fantasy",
@@ -1647,7 +1647,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5066664.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2019",
-      "imdbRating": "6.4",
+      "imdbRating": "6.3",
       "genres": [
         "Action",
         "Adventure",
@@ -1663,7 +1663,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32813343.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.9",
+      "imdbRating": "6.8",
       "genres": [
         "Adventure",
         "Fantasy",

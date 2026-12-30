@@ -267,7 +267,7 @@
       "id": "anime-action-movies",
       "type": "movie",
       "name": "Action Movies",
-      "count": 63,
+      "count": 64,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Action.json"
     },
     {
@@ -295,7 +295,7 @@
       "id": "anime-detective-movies",
       "type": "movie",
       "name": "Detective Movies",
-      "count": 13,
+      "count": 12,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Detective.json"
     },
     {
@@ -309,7 +309,7 @@
       "id": "anime-drama-movies",
       "type": "movie",
       "name": "Drama Movies",
-      "count": 89,
+      "count": 90,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Drama.json"
     },
     {
@@ -393,7 +393,7 @@
       "id": "anime-mecha-movies",
       "type": "movie",
       "name": "Mecha Movies",
-      "count": 10,
+      "count": 11,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Mecha.json"
     },
     {
@@ -407,7 +407,7 @@
       "id": "anime-mystery-movies",
       "type": "movie",
       "name": "Mystery Movies",
-      "count": 29,
+      "count": 28,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Mystery.json"
     },
     {
@@ -449,7 +449,7 @@
       "id": "anime-romance-movies",
       "type": "movie",
       "name": "Romance Movies",
-      "count": 44,
+      "count": 43,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Romance.json"
     },
     {
@@ -491,7 +491,7 @@
       "id": "anime-slice-of-life-movies",
       "type": "movie",
       "name": "Slice of Life Movies",
-      "count": 35,
+      "count": 36,
       "upstream": "https://anicat.org/catalog/movie/anicat-top-movies/genre=Slice%20of%20Life.json"
     },
     {

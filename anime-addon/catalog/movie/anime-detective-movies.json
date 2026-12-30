@@ -90,6 +90,20 @@
       ]
     },
     {
+      "id": "tt4954660",
+      "type": "movie",
+      "name": "Detective Conan: The Darkest Nightmare",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4954660.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Detective"
+      ]
+    },
+    {
       "id": "tt19770970",
       "type": "movie",
       "name": "Detective Conan: The Bride of Halloween",
@@ -120,20 +134,6 @@
       ]
     },
     {
-      "id": "tt4954660",
-      "type": "movie",
-      "name": "Detective Conan: The Darkest Nightmare",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4954660.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "7.6",
-      "genres": [
-        "Action",
-        "Mystery",
-        "Detective"
-      ]
-    },
-    {
       "id": "tt8391976",
       "type": "movie",
       "name": "Bungo Stray Dogs: DEAD APPLE",
@@ -147,22 +147,6 @@
         "Mystery",
         "Supernatural",
         "Detective"
-      ]
-    },
-    {
-      "id": "tt3455204",
-      "type": "movie",
-      "name": "Detective Conan: Dimensional Sniper",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3455204.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "7.5",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Mystery",
-        "Detective",
-        "Military"
       ]
     },
     {
@@ -180,17 +164,19 @@
       ]
     },
     {
-      "id": "tt1133559",
+      "id": "tt3455204",
       "type": "movie",
-      "name": "Detective Conan: Magician of the Silver Sky",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1133559.jpg?tag=none",
+      "name": "Detective Conan: Dimensional Sniper",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3455204.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2004",
+      "releaseInfo": "2014",
       "imdbRating": "7.5",
       "genres": [
-        "Adventure",
+        "Action",
+        "Comedy",
         "Mystery",
-        "Detective"
+        "Detective",
+        "Military"
       ]
     }
   ]

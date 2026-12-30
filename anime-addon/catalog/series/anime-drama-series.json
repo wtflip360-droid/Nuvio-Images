@@ -232,7 +232,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0988824.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2007",
-      "imdbRating": "8.5",
+      "imdbRating": "8.4",
       "genres": [
         "Action",
         "Adventure",
@@ -589,7 +589,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13196080.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2021",
-      "imdbRating": "7.7",
+      "imdbRating": "7.6",
       "genres": [
         "Action",
         "Drama",
@@ -622,7 +622,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4574736.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2015",
-      "imdbRating": "7.6",
+      "imdbRating": "7.5",
       "genres": [
         "Comedy",
         "Drama",
@@ -802,21 +802,6 @@
       ]
     },
     {
-      "id": "tt2051178",
-      "type": "series",
-      "name": "Fate/Zero",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2051178.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2011",
-      "imdbRating": "8.3",
-      "genres": [
-        "Action",
-        "Drama",
-        "Fantasy",
-        "Supernatural"
-      ]
-    },
-    {
       "id": "tt26743760",
       "type": "series",
       "name": "The Apothecary Diaries",
@@ -829,6 +814,21 @@
         "Mystery",
         "Historical",
         "Detective"
+      ]
+    },
+    {
+      "id": "tt2051178",
+      "type": "series",
+      "name": "Fate/Zero",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2051178.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.3",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Supernatural"
       ]
     },
     {
@@ -974,7 +974,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt2359704.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2012",
-      "imdbRating": "8.6",
+      "imdbRating": "8.5",
       "genres": [
         "Action",
         "Adventure",
@@ -1042,7 +1042,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11448214.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2020",
-      "imdbRating": "6.6",
+      "imdbRating": "6.5",
       "genres": [
         "Comedy",
         "Drama",
@@ -1121,7 +1121,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1685401.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2010",
-      "imdbRating": "6.9",
+      "imdbRating": "6.8",
       "genres": [
         "Action",
         "Drama",
@@ -1139,7 +1139,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13248076.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2021",
-      "imdbRating": "7.3",
+      "imdbRating": "7.2",
       "genres": [
         "Action",
         "Drama",
@@ -1646,20 +1646,17 @@
       ]
     },
     {
-      "id": "tt14641098",
+      "id": "tt22297712",
       "type": "series",
-      "name": "The Case Study of Vanitas",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt14641098.jpg?tag=none",
+      "name": "My Love Story with Yamada-kun at Lv999",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt22297712.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "7.7",
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
       "genres": [
-        "Action",
+        "Comedy",
         "Drama",
-        "Fantasy",
-        "Mystery",
-        "Supernatural",
-        "Historical"
+        "Romance"
       ]
     }
   ]

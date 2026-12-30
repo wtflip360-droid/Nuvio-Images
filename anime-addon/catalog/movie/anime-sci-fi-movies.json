@@ -234,21 +234,6 @@
       ]
     },
     {
-      "id": "tt7961060",
-      "type": "movie",
-      "name": "Dragon Ball Super: Broly",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7961060.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "8.0",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt0860906",
       "type": "movie",
       "name": "Evangelion: 2.0 You Can (Not) Advance",
@@ -264,6 +249,21 @@
         "Sci-Fi",
         "Military",
         "Post-Apocalyptic"
+      ]
+    },
+    {
+      "id": "tt7961060",
+      "type": "movie",
+      "name": "Dragon Ball Super: Broly",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7961060.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
       ]
     },
     {
@@ -299,21 +299,6 @@
       ]
     },
     {
-      "id": "tt0092067",
-      "type": "movie",
-      "name": "Castle in the Sky",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0092067.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "1986",
-      "imdbRating": "8.0",
-      "genres": [
-        "Adventure",
-        "Fantasy",
-        "Sci-Fi",
-        "Military"
-      ]
-    },
-    {
       "id": "tt0113568",
       "type": "movie",
       "name": "Ghost in the Shell",
@@ -326,6 +311,21 @@
         "Psychological",
         "Sci-Fi",
         "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt0092067",
+      "type": "movie",
+      "name": "Castle in the Sky",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0092067.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1986",
+      "imdbRating": "8.0",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi",
+        "Military"
       ]
     },
     {
@@ -346,6 +346,25 @@
       ]
     },
     {
+      "id": "tt13620226",
+      "type": "movie",
+      "name": "Star☆Twinkle Precure",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13620226.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Sci-Fi",
+        "Space",
+        "School",
+        "Superhero"
+      ]
+    },
+    {
       "id": "tt0094625",
       "type": "movie",
       "name": "Akira",
@@ -363,25 +382,6 @@
         "Cyberpunk",
         "Post-Apocalyptic",
         "Military"
-      ]
-    },
-    {
-      "id": "tt13620226",
-      "type": "movie",
-      "name": "Star☆Twinkle Precure",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13620226.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "7.9",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Mahou Shoujo",
-        "Sci-Fi",
-        "Space",
-        "School",
-        "Superhero"
       ]
     },
     {
@@ -539,18 +539,19 @@
       ]
     },
     {
-      "id": "tt11107074",
+      "id": "tt0107382",
       "type": "movie",
-      "name": "My Hero Academia: Heroes Rising",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11107074.jpg?tag=none",
+      "name": "Legend of the Galactic Heroes: Overture to a New War",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0107382.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2019",
+      "releaseInfo": "1993",
       "imdbRating": "7.8",
       "genres": [
         "Action",
+        "Drama",
         "Sci-Fi",
-        "Superhero",
-        "School"
+        "Military",
+        "Space"
       ]
     },
     {
@@ -572,19 +573,18 @@
       ]
     },
     {
-      "id": "tt0107382",
+      "id": "tt11107074",
       "type": "movie",
-      "name": "Legend of the Galactic Heroes: Overture to a New War",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0107382.jpg?tag=none",
+      "name": "My Hero Academia: Heroes Rising",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11107074.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "1993",
+      "releaseInfo": "2019",
       "imdbRating": "7.8",
       "genres": [
         "Action",
-        "Drama",
         "Sci-Fi",
-        "Military",
-        "Space"
+        "Superhero",
+        "School"
       ]
     },
     {
@@ -620,21 +620,6 @@
       ]
     },
     {
-      "id": "tt0808506",
-      "type": "movie",
-      "name": "The Girl Who Leapt Through Time",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0808506.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "7.7",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Sci-Fi",
-        "School"
-      ]
-    },
-    {
       "id": "tt3331846",
       "type": "movie",
       "name": "STAND BY ME Doraemon",
@@ -646,6 +631,22 @@
         "Adventure",
         "Comedy",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt13288678",
+      "type": "movie",
+      "name": "Mobile Suit Gundam Hathaway",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13288678.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Sci-Fi",
+        "Military"
       ]
     }
   ]

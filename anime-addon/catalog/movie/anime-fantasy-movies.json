@@ -98,23 +98,6 @@
       ]
     },
     {
-      "id": "tt11032374",
-      "type": "movie",
-      "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11032374.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "8.3",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Fantasy",
-        "Mystery",
-        "Supernatural"
-      ]
-    },
-    {
       "id": "tt10068916",
       "type": "movie",
       "name": "Made in Abyss: Dawn of the Deep Soul",
@@ -131,6 +114,23 @@
         "Mystery",
         "Psychological",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt11032374",
+      "type": "movie",
+      "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11032374.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Supernatural"
       ]
     },
     {
@@ -200,22 +200,6 @@
       ]
     },
     {
-      "id": "tt0096283",
-      "type": "movie",
-      "name": "My Neighbor Totoro",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0096283.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "1988",
-      "imdbRating": "8.1",
-      "genres": [
-        "Adventure",
-        "Fantasy",
-        "Slice of Life",
-        "Supernatural",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt27187061",
       "type": "movie",
       "name": "Precure All Stars F",
@@ -234,6 +218,22 @@
         "Isekai",
         "Post-Apocalyptic",
         "Superhero"
+      ]
+    },
+    {
+      "id": "tt0096283",
+      "type": "movie",
+      "name": "My Neighbor Totoro",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0096283.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "8.1",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Slice of Life",
+        "Supernatural",
+        "Iyashikei"
       ]
     },
     {
@@ -319,21 +319,6 @@
       ]
     },
     {
-      "id": "tt7961060",
-      "type": "movie",
-      "name": "Dragon Ball Super: Broly",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7961060.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "8.0",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt2576852",
       "type": "movie",
       "name": "The Tale of The Princess Kaguya",
@@ -346,6 +331,21 @@
         "Fantasy",
         "Romance",
         "Historical"
+      ]
+    },
+    {
+      "id": "tt7961060",
+      "type": "movie",
+      "name": "Dragon Ball Super: Broly",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7961060.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
       ]
     },
     {
@@ -363,6 +363,21 @@
         "Mystery",
         "Supernatural",
         "Historical"
+      ]
+    },
+    {
+      "id": "tt0301083",
+      "type": "movie",
+      "name": "Cardcaptor Sakura the Movie 2: The Sealed Card",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0301083.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Romance"
       ]
     },
     {
@@ -394,6 +409,25 @@
         "Fantasy",
         "Sci-Fi",
         "Military"
+      ]
+    },
+    {
+      "id": "tt13620226",
+      "type": "movie",
+      "name": "Star☆Twinkle Precure",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13620226.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Sci-Fi",
+        "Space",
+        "School",
+        "Superhero"
       ]
     },
     {
@@ -430,21 +464,6 @@
       ]
     },
     {
-      "id": "tt0301083",
-      "type": "movie",
-      "name": "Cardcaptor Sakura the Movie 2: The Sealed Card",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0301083.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2000",
-      "imdbRating": "7.9",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Mahou Shoujo",
-        "Romance"
-      ]
-    },
-    {
       "id": "tt2205948",
       "type": "movie",
       "name": "Puella Magi Madoka Magica the Movie Part 1: Beginnings",
@@ -475,25 +494,6 @@
         "Slice of Life",
         "Supernatural",
         "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt13620226",
-      "type": "movie",
-      "name": "Star☆Twinkle Precure",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13620226.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "7.9",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Mahou Shoujo",
-        "Sci-Fi",
-        "Space",
-        "School",
-        "Superhero"
       ]
     },
     {
@@ -539,22 +539,6 @@
         "Fantasy",
         "Mystery",
         "Supernatural"
-      ]
-    },
-    {
-      "id": "tt9430698",
-      "type": "movie",
-      "name": "One Piece: Stampede",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9430698.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "7.8",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Drama",
-        "Fantasy"
       ]
     },
     {
@@ -701,6 +685,22 @@
         "Psychological",
         "Romance",
         "School"
+      ]
+    },
+    {
+      "id": "tt9430698",
+      "type": "movie",
+      "name": "One Piece: Stampede",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9430698.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.7",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy"
       ]
     },
     {

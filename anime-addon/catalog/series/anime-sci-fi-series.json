@@ -202,7 +202,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4574736.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2015",
-      "imdbRating": "7.6",
+      "imdbRating": "7.5",
       "genres": [
         "Comedy",
         "Drama",
@@ -355,7 +355,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13248076.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2021",
-      "imdbRating": "7.3",
+      "imdbRating": "7.2",
       "genres": [
         "Action",
         "Drama",
@@ -565,7 +565,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5225712.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2016",
-      "imdbRating": "7.1",
+      "imdbRating": "7.0",
       "genres": [
         "Drama",
         "Romance",
@@ -710,7 +710,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6340502.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2017",
-      "imdbRating": "7.5",
+      "imdbRating": "7.4",
       "genres": [
         "Action",
         "Drama",
@@ -1136,7 +1136,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1415054.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2009",
-      "imdbRating": "7.4",
+      "imdbRating": "7.3",
       "genres": [
         "Drama",
         "Mystery",
@@ -1303,7 +1303,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3475064.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2014",
-      "imdbRating": "6.7",
+      "imdbRating": "6.6",
       "genres": [
         "Comedy",
         "Romance",
@@ -1318,7 +1318,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1224144.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2006",
-      "imdbRating": "7.7",
+      "imdbRating": "7.6",
       "genres": [
         "Action",
         "Comedy",
@@ -1433,7 +1433,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6027642.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2016",
-      "imdbRating": "7.1",
+      "imdbRating": "7.0",
       "genres": [
         "Action",
         "Drama",
@@ -1443,24 +1443,6 @@
         "Sci-Fi",
         "Thriller",
         "School"
-      ]
-    },
-    {
-      "id": "tt0765491",
-      "type": "series",
-      "name": "Eureka Seven",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0765491.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2005",
-      "imdbRating": "7.8",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Mecha",
-        "Romance",
-        "Sci-Fi",
-        "Military"
       ]
     },
     {
@@ -1475,6 +1457,24 @@
         "Action",
         "Drama",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0765491",
+      "type": "series",
+      "name": "Eureka Seven",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt0765491.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "7.7",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Mecha",
+        "Romance",
+        "Sci-Fi",
+        "Military"
       ]
     },
     {
@@ -1600,7 +1600,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt28480255.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2024",
-      "imdbRating": "6.7",
+      "imdbRating": "6.6",
       "genres": [
         "Action",
         "Adventure",

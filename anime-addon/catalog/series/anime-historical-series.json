@@ -7,7 +7,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt9335498.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2019",
-      "imdbRating": "8.6",
+      "imdbRating": "8.5",
       "genres": [
         "Action",
         "Adventure",
@@ -259,7 +259,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5556656.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2016",
-      "imdbRating": "7.2",
+      "imdbRating": "7.1",
       "genres": [
         "Action",
         "Drama",
@@ -377,7 +377,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12831098.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2020",
-      "imdbRating": "8.1",
+      "imdbRating": "8.0",
       "genres": [
         "Drama",
         "Mystery",
@@ -445,7 +445,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5225764.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2016",
-      "imdbRating": "7.6",
+      "imdbRating": "7.5",
       "genres": [
         "Action",
         "Adventure",
@@ -638,7 +638,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt18574004.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2022",
-      "imdbRating": "7.2",
+      "imdbRating": "7.1",
       "genres": [
         "Fantasy",
         "Isekai",
@@ -670,7 +670,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1610860.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2010",
-      "imdbRating": "8.2",
+      "imdbRating": "8.1",
       "genres": [
         "Drama",
         "Psychological",
@@ -799,7 +799,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12779780.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2021",
-      "imdbRating": "6.9",
+      "imdbRating": "6.8",
       "genres": [
         "Action",
         "Adventure",
@@ -874,7 +874,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8565136.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2018",
-      "imdbRating": "6.8",
+      "imdbRating": "6.7",
       "genres": [
         "Action",
         "Supernatural",
@@ -1068,7 +1068,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1805647.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2009",
-      "imdbRating": "7.3",
+      "imdbRating": "7.2",
       "genres": [
         "Drama",
         "Psychological",
@@ -1191,21 +1191,6 @@
       ]
     },
     {
-      "id": "tt11714178",
-      "type": "series",
-      "name": "APPARE-RANMAN!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11714178.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "7.0",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Historical"
-      ]
-    },
-    {
       "id": "tt15170340",
       "type": "series",
       "name": "ORIENT",
@@ -1218,6 +1203,21 @@
         "Adventure",
         "Comedy",
         "Fantasy",
+        "Historical"
+      ]
+    },
+    {
+      "id": "tt11714178",
+      "type": "series",
+      "name": "APPARE-RANMAN!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11714178.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
         "Historical"
       ]
     },
@@ -1237,6 +1237,20 @@
       ]
     },
     {
+      "id": "tt39050141",
+      "type": "series",
+      "name": "Love Through A Prism",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39050141.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Historical"
+      ]
+    },
+    {
       "id": "tt10431310",
       "type": "series",
       "name": "To the Abandoned Sacred Beasts",
@@ -1251,20 +1265,6 @@
         "Mystery",
         "Supernatural",
         "Military",
-        "Historical"
-      ]
-    },
-    {
-      "id": "tt39050141",
-      "type": "series",
-      "name": "Love Through A Prism",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt39050141.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "genres": [
-        "Drama",
-        "Romance",
         "Historical"
       ]
     },
@@ -1350,7 +1350,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt12287748.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2020",
-      "imdbRating": "6.6",
+      "imdbRating": "6.5",
       "genres": [
         "Action",
         "Adventure",
@@ -1366,7 +1366,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4219154.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2015",
-      "imdbRating": "6.9",
+      "imdbRating": "6.8",
       "genres": [
         "Comedy",
         "Fantasy",

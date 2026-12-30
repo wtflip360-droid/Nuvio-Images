@@ -171,6 +171,22 @@
         "Military",
         "Space"
       ]
+    },
+    {
+      "id": "tt13288678",
+      "type": "movie",
+      "name": "Mobile Suit Gundam Hathaway",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt13288678.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Sci-Fi",
+        "Military"
+      ]
     }
   ]
 }
