@@ -1158,20 +1158,6 @@
       ]
     },
     {
-      "id": "tt31257225",
-      "type": "movie",
-      "name": "given The Movie: Hiiragi Mix",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31257225.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "8.0",
-      "genres": [
-        "Drama",
-        "Music",
-        "Romance"
-      ]
-    },
-    {
       "id": "tt13620226",
       "type": "movie",
       "name": "Star☆Twinkle Precure",
@@ -1188,6 +1174,20 @@
         "Space",
         "School",
         "Superhero"
+      ]
+    },
+    {
+      "id": "tt31257225",
+      "type": "movie",
+      "name": "given The Movie: Hiiragi Mix",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt31257225.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Music",
+        "Romance"
       ]
     },
     {

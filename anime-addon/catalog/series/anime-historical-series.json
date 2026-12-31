@@ -967,6 +967,21 @@
       ]
     },
     {
+      "id": "tt41293157",
+      "type": "series",
+      "name": "Though I Am an Inept Villainess",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41293157.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Historical"
+      ]
+    },
+    {
       "id": "tt32281073",
       "type": "series",
       "name": "Sword of the Demon Hunter: Kijin Gentosho",
@@ -980,21 +995,6 @@
         "Fantasy",
         "Mystery",
         "Slice of Life",
-        "Historical"
-      ]
-    },
-    {
-      "id": "tt41293157",
-      "type": "series",
-      "name": "Though I Am an Inept Villainess",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt41293157.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Romance",
         "Historical"
       ]
     },

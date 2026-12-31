@@ -1610,20 +1610,6 @@
       ]
     },
     {
-      "id": "tt15018116",
-      "type": "series",
-      "name": "Love of Kill",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15018116.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "6.7",
-      "genres": [
-        "Action",
-        "Psychological",
-        "Romance"
-      ]
-    },
-    {
       "id": "tt43613803",
       "type": "series",
       "name": "Fool Night",
@@ -1638,6 +1624,20 @@
         "Thriller",
         "Post-Apocalyptic",
         "Cyberpunk"
+      ]
+    },
+    {
+      "id": "tt15018116",
+      "type": "series",
+      "name": "Love of Kill",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt15018116.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "6.7",
+      "genres": [
+        "Action",
+        "Psychological",
+        "Romance"
       ]
     },
     {

@@ -1472,22 +1472,6 @@
       ]
     },
     {
-      "id": "tt5321046",
-      "type": "series",
-      "name": "Myriad Colors Phantom World",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5321046.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "6.4",
-      "genres": [
-        "Action",
-        "Ecchi",
-        "Slice of Life",
-        "Supernatural",
-        "School"
-      ]
-    },
-    {
       "id": "tt36034547",
       "type": "series",
       "name": "You and I Are Polar Opposites",
@@ -1501,6 +1485,22 @@
         "Slice of Life",
         "School",
         "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt5321046",
+      "type": "series",
+      "name": "Myriad Colors Phantom World",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5321046.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "6.4",
+      "genres": [
+        "Action",
+        "Ecchi",
+        "Slice of Life",
+        "Supernatural",
+        "School"
       ]
     },
     {

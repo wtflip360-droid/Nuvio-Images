@@ -1111,21 +1111,6 @@
       ]
     },
     {
-      "id": "tt1334722",
-      "type": "series",
-      "name": "Baccano!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1334722.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "8.1",
-      "genres": [
-        "Action",
-        "Mystery",
-        "Supernatural",
-        "Historical"
-      ]
-    },
-    {
       "id": "tt0318871",
       "type": "series",
       "name": "Berserk",
@@ -1141,6 +1126,21 @@
         "Horror",
         "Supernatural",
         "Military"
+      ]
+    },
+    {
+      "id": "tt1334722",
+      "type": "series",
+      "name": "Baccano!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt1334722.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Supernatural",
+        "Historical"
       ]
     },
     {

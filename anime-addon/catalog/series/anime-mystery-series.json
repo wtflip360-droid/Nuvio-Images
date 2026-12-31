@@ -1565,6 +1565,20 @@
       ]
     },
     {
+      "id": "tt32344704",
+      "type": "series",
+      "name": "TOUGEN ANKI",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32344704.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Supernatural"
+      ]
+    },
+    {
       "id": "tt2341219",
       "type": "series",
       "name": "Mysterious Girlfriend X",
@@ -1577,20 +1591,6 @@
         "Mystery",
         "Romance",
         "School"
-      ]
-    },
-    {
-      "id": "tt32344704",
-      "type": "series",
-      "name": "TOUGEN ANKI",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32344704.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "genres": [
-        "Action",
-        "Mystery",
-        "Supernatural"
       ]
     },
     {

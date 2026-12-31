@@ -423,7 +423,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt7088332.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2017",
-      "imdbRating": "6.3",
+      "imdbRating": "6.2",
       "genres": [
         "Adventure",
         "Comedy",
@@ -1566,6 +1566,22 @@
       ]
     },
     {
+      "id": "tt27484853",
+      "type": "series",
+      "name": "Why Raeliana Ended Up at the Duke’s Mansion",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt27484853.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4",
+      "genres": [
+        "Fantasy",
+        "Mystery",
+        "Romance",
+        "Isekai",
+        "Historical"
+      ]
+    },
+    {
       "id": "tt15533960",
       "type": "series",
       "name": "I'm the Villainess, So I'm Taming the Final Boss",
@@ -1580,22 +1596,6 @@
         "Supernatural",
         "Isekai",
         "School"
-      ]
-    },
-    {
-      "id": "tt27484853",
-      "type": "series",
-      "name": "Why Raeliana Ended Up at the Duke’s Mansion",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt27484853.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "7.4",
-      "genres": [
-        "Fantasy",
-        "Mystery",
-        "Romance",
-        "Isekai",
-        "Historical"
       ]
     },
     {
