@@ -81,19 +81,19 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt0088510",
-      "type": "series",
-      "name": "Star Wars: Droids",
-      "releaseInfo": "1985",
-      "poster": "https://images.metahub.space/poster/small/tt0088510/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt0088515",
       "type": "series",
       "name": "Star Wars: Ewoks",
       "releaseInfo": "1985",
       "poster": "https://images.metahub.space/poster/small/tt0088515/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0088510",
+      "type": "series",
+      "name": "Star Wars: Droids",
+      "releaseInfo": "1985",
+      "poster": "https://images.metahub.space/poster/small/tt0088510/img",
       "posterShape": "poster"
     },
     {
