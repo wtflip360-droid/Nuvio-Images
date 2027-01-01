@@ -1116,7 +1116,7 @@
       "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32639706.jpg?tag=none",
       "posterShape": "poster",
       "releaseInfo": "2024",
-      "imdbRating": "8.0",
+      "imdbRating": "8.1",
       "genres": [
         "Romance",
         "Slice of Life",
@@ -1457,21 +1457,6 @@
       ]
     },
     {
-      "id": "tt8993464",
-      "type": "series",
-      "name": "Bloom Into You",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8993464.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "7.8",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
       "id": "tt36034547",
       "type": "series",
       "name": "You and I Are Polar Opposites",
@@ -1485,6 +1470,21 @@
         "Slice of Life",
         "School",
         "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt8993464",
+      "type": "series",
+      "name": "Bloom Into You",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt8993464.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life",
+        "School"
       ]
     },
     {

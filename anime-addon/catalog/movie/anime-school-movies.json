@@ -451,20 +451,6 @@
       ]
     },
     {
-      "id": "tt32263415",
-      "type": "movie",
-      "name": "Oomuro-ke: dear sisters",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32263415.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.8",
-      "genres": [
-        "Comedy",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
       "id": "tt6973828",
       "type": "movie",
       "name": "Sound! Euphonium The Movie — May the melody reach you! —",
@@ -475,6 +461,20 @@
       "genres": [
         "Drama",
         "Music",
+        "Slice of Life",
+        "School"
+      ]
+    },
+    {
+      "id": "tt32263415",
+      "type": "movie",
+      "name": "Oomuro-ke: dear sisters",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32263415.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "genres": [
+        "Comedy",
         "Slice of Life",
         "School"
       ]

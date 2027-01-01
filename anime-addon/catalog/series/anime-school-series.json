@@ -1205,21 +1205,6 @@
       ]
     },
     {
-      "id": "tt6845846",
-      "type": "series",
-      "name": "Akashic Records of Bastard Magic Instructor",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6845846.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "6.8",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Fantasy",
-        "School"
-      ]
-    },
-    {
       "id": "tt5225712",
       "type": "series",
       "name": "Kiznaiver",
@@ -1231,6 +1216,21 @@
         "Drama",
         "Romance",
         "Sci-Fi",
+        "School"
+      ]
+    },
+    {
+      "id": "tt6845846",
+      "type": "series",
+      "name": "Akashic Records of Bastard Magic Instructor",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6845846.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy",
         "School"
       ]
     },
@@ -1286,6 +1286,21 @@
       ]
     },
     {
+      "id": "tt29605391",
+      "type": "series",
+      "name": "WIND BREAKER",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt29605391.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "School"
+      ]
+    },
+    {
       "id": "tt7155052",
       "type": "series",
       "name": "Tsuredure Children",
@@ -1298,21 +1313,6 @@
         "Drama",
         "Romance",
         "Slice of Life",
-        "School"
-      ]
-    },
-    {
-      "id": "tt29605391",
-      "type": "series",
-      "name": "WIND BREAKER",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt29605391.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Drama",
         "School"
       ]
     },

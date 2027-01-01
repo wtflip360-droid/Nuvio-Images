@@ -367,22 +367,6 @@
       ]
     },
     {
-      "id": "tt4958610",
-      "type": "series",
-      "name": "Rokka -Braves of the Six Flowers-",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4958610.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "6.9",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Mystery",
-        "Detective"
-      ]
-    },
-    {
       "id": "tt13884052",
       "type": "series",
       "name": "The Detective Is Already Dead",
@@ -396,6 +380,22 @@
         "Mystery",
         "Romance",
         "Supernatural",
+        "Detective"
+      ]
+    },
+    {
+      "id": "tt4958610",
+      "type": "series",
+      "name": "Rokka -Braves of the Six Flowers-",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt4958610.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Mystery",
         "Detective"
       ]
     },

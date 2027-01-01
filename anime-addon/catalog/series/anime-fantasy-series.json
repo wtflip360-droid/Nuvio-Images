@@ -1235,23 +1235,6 @@
       ]
     },
     {
-      "id": "tt11428630",
-      "type": "series",
-      "name": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11428630.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "7.3",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Fantasy",
-        "Slice of Life",
-        "Isekai"
-      ]
-    },
-    {
       "id": "tt31889371",
       "type": "series",
       "name": "Wistoria: Wand and Sword",
@@ -1266,6 +1249,23 @@
         "Fantasy",
         "School",
         "Adventure"
+      ]
+    },
+    {
+      "id": "tt11428630",
+      "type": "series",
+      "name": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt11428630.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.3",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Slice of Life",
+        "Isekai"
       ]
     },
     {

@@ -1157,6 +1157,20 @@
       ]
     },
     {
+      "id": "tt37421046",
+      "type": "series",
+      "name": "The Guy She Was Interested In Wasn't a Guy At All",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2027",
+      "genres": [
+        "Music",
+        "Romance",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt14323890",
       "type": "series",
       "name": "Do It Yourself!!",
@@ -1198,20 +1212,6 @@
         "Slice of Life",
         "Iyashikei",
         "School"
-      ]
-    },
-    {
-      "id": "tt37421046",
-      "type": "series",
-      "name": "The Guy She Was Interested In Wasn't a Guy At All",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2027",
-      "genres": [
-        "Music",
-        "Romance",
-        "School",
-        "Iyashikei"
       ]
     },
     {
@@ -1275,6 +1275,20 @@
       ]
     },
     {
+      "id": "tt43650300",
+      "type": "series",
+      "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650300.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt30689448",
       "type": "series",
       "name": "Welcome to Japan, Ms. Elf!",
@@ -1289,20 +1303,6 @@
         "Slice of Life",
         "Iyashikei",
         "Isekai"
-      ]
-    },
-    {
-      "id": "tt43650300",
-      "type": "series",
-      "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt43650300.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "genres": [
-        "Fantasy",
-        "Romance",
-        "Iyashikei"
       ]
     },
     {
@@ -1351,22 +1351,6 @@
       ]
     },
     {
-      "id": "tt22297732",
-      "type": "series",
-      "name": "Saint Cecilia & Pastor Lawrence",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt22297732.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "7.3",
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Romance",
-        "Slice of Life",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt39443960",
       "type": "series",
       "name": "The Klutzy Class Monitor and the Girl with the Short Skirt",
@@ -1379,6 +1363,22 @@
         "Romance",
         "Slice of Life",
         "School",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt22297732",
+      "type": "series",
+      "name": "Saint Cecilia & Pastor Lawrence",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt22297732.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "Slice of Life",
         "Iyashikei"
       ]
     },

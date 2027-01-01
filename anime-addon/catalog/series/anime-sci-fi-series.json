@@ -1099,21 +1099,6 @@
       ]
     },
     {
-      "id": "tt5240222",
-      "type": "series",
-      "name": "God Eater",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5240222.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "6.9",
-      "genres": [
-        "Action",
-        "Sci-Fi",
-        "Post-Apocalyptic",
-        "Military"
-      ]
-    },
-    {
       "id": "tt28454008",
       "type": "series",
       "name": "LAZARUS",
@@ -1126,6 +1111,21 @@
         "Sci-Fi",
         "Thriller",
         "Cyberpunk",
+        "Military"
+      ]
+    },
+    {
+      "id": "tt5240222",
+      "type": "series",
+      "name": "God Eater",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt5240222.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Post-Apocalyptic",
         "Military"
       ]
     },
