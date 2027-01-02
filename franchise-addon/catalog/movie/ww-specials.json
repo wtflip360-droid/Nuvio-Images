@@ -55,6 +55,14 @@
       "releaseInfo": "2001",
       "poster": "https://images.metahub.space/poster/medium/tt0301379/img",
       "posterShape": "poster"
+    },
+    {
+      "id": "tt0497106",
+      "type": "movie",
+      "name": "'Harry Potter': Behind the Magic",
+      "releaseInfo": "2005",
+      "poster": "https://images.metahub.space/poster/medium/tt0497106/img",
+      "posterShape": "poster"
     }
   ]
 }
