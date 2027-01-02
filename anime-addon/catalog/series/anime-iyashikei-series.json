@@ -463,21 +463,6 @@
       ]
     },
     {
-      "id": "tt6435350",
-      "type": "series",
-      "name": "Interviews with Monster Girls",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6435350.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "7.3",
-      "genres": [
-        "Slice of Life",
-        "Supernatural",
-        "School",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt0380113",
       "type": "series",
       "name": "Haibane Renmei",
@@ -491,6 +476,21 @@
         "Mystery",
         "Psychological",
         "Slice of Life",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt6435350",
+      "type": "series",
+      "name": "Interviews with Monster Girls",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt6435350.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.3",
+      "genres": [
+        "Slice of Life",
+        "Supernatural",
+        "School",
         "Iyashikei"
       ]
     },
@@ -1142,6 +1142,20 @@
       ]
     },
     {
+      "id": "tt37421046",
+      "type": "series",
+      "name": "The Guy She Was Interested In Wasn't a Guy At All",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2027",
+      "genres": [
+        "Music",
+        "Romance",
+        "School",
+        "Iyashikei"
+      ]
+    },
+    {
       "id": "tt7954970",
       "type": "series",
       "name": "Today's Menu for the Emiya Family",
@@ -1153,20 +1167,6 @@
         "Comedy",
         "Slice of Life",
         "Supernatural",
-        "Iyashikei"
-      ]
-    },
-    {
-      "id": "tt37421046",
-      "type": "series",
-      "name": "The Guy She Was Interested In Wasn't a Guy At All",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37421046.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2027",
-      "genres": [
-        "Music",
-        "Romance",
-        "School",
         "Iyashikei"
       ]
     },
@@ -1261,20 +1261,6 @@
       ]
     },
     {
-      "id": "tt37113118",
-      "type": "series",
-      "name": "Ruri Rocks",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37113118.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.9",
-      "genres": [
-        "Adventure",
-        "Slice of Life",
-        "Iyashikei"
-      ]
-    },
-    {
       "id": "tt43650300",
       "type": "series",
       "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
@@ -1285,6 +1271,20 @@
       "genres": [
         "Fantasy",
         "Romance",
+        "Iyashikei"
+      ]
+    },
+    {
+      "id": "tt37113118",
+      "type": "series",
+      "name": "Ruri Rocks",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37113118.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9",
+      "genres": [
+        "Adventure",
+        "Slice of Life",
         "Iyashikei"
       ]
     },

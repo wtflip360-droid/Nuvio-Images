@@ -1585,17 +1585,19 @@
       ]
     },
     {
-      "id": "tt3957472",
+      "id": "tt37968925",
       "type": "series",
-      "name": "Laughing Under the Clouds",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt3957472.jpg?tag=none",
+      "name": "Sekiro: No Defeat",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt37968925.jpg?tag=none",
       "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "7.0",
+      "releaseInfo": "2027",
+      "imdbRating": "8.2",
       "genres": [
         "Action",
-        "Historical",
-        "Military"
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Historical"
       ]
     }
   ]

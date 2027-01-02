@@ -373,21 +373,6 @@
       ]
     },
     {
-      "id": "tt38650422",
-      "type": "movie",
-      "name": "The Dangers in My Heart: The Movie",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38650422.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
       "id": "tt38491451",
       "type": "movie",
       "name": "Tatsuki Fujimoto 17-26",
@@ -403,6 +388,21 @@
         "Sci-Fi",
         "Slice of Life",
         "Supernatural",
+        "School"
+      ]
+    },
+    {
+      "id": "tt38650422",
+      "type": "movie",
+      "name": "The Dangers in My Heart: The Movie",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt38650422.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
         "School"
       ]
     },
@@ -451,6 +451,20 @@
       ]
     },
     {
+      "id": "tt32263415",
+      "type": "movie",
+      "name": "Oomuro-ke: dear sisters",
+      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32263415.jpg?tag=none",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "School"
+      ]
+    },
+    {
       "id": "tt6973828",
       "type": "movie",
       "name": "Sound! Euphonium The Movie — May the melody reach you! —",
@@ -461,20 +475,6 @@
       "genres": [
         "Drama",
         "Music",
-        "Slice of Life",
-        "School"
-      ]
-    },
-    {
-      "id": "tt32263415",
-      "type": "movie",
-      "name": "Oomuro-ke: dear sisters",
-      "poster": "https://btttr.cc/poster-r/imdb/poster-default/tt32263415.jpg?tag=none",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.8",
-      "genres": [
-        "Comedy",
         "Slice of Life",
         "School"
       ]
